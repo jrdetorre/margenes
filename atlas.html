@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Atlas Estadístico de Madrid (21 Distritos y 131 Barrios) — Márgenes</title>
-  <meta name="description" content="Atlas estadístico interactivo de los 21 distritos y 131 barrios administrativos de Madrid: Padrón 2026, renta disponible INE, densidad comercial, salarios, quintiles y datos electorales." />
+  <meta name="description" content="Atlas estadístico interactivo de los 21 distritos y 131 barrios administrativos de Madrid: Padrón 2026, renta disponible INE, densidad comercial, salarios, quintiles y elecciones generales 29-N 2026 y 23-J 2023." />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -50,7 +50,7 @@
             <div class="eyebrow">Estudio territorial y cuantitativo · INE 28079 · 604,46 km² · 2.462 secciones</div>
             <h1 class="page-title">Atlas Estadístico de Madrid: 21 Distritos y 131 Barrios</h1>
             <p class="page-lead">
-              Padrón Municipal (01/11/2026) · Panel de Indicadores 2026 · INE ADRH &amp; EAES · Elecciones 2023–2026 (incl. Generales 29-N 2026). Base empírica para entrar en los barrios populares contrastando prejuicios con datos reales.
+              Padrón Municipal (01/11/2026) · Panel de Indicadores 2026 · INE ADRH &amp; EAES · <strong>Generales 29-N 2026</strong> (2.462 secciones) y comparativa <strong>23-J 2023</strong>. Base empírica para entrar en los barrios populares contrastando prejuicios con datos reales.
             </p>
           </div>
         </div>
@@ -77,9 +77,9 @@
             <div class="atlas-kpi-sub">Ratio barrios: 4,59× (8.042 – 36.918 €)</div>
           </div>
           <div class="atlas-kpi">
-            <div class="atlas-kpi-label">Generales 29-N 2026</div>
-            <div class="atlas-kpi-val">Part. 82,03 %</div>
-            <div class="atlas-kpi-sub">PP 41,4 % (18 dist.) · PSOE 25,4 % (3 dist.)</div>
+            <div class="atlas-kpi-label">Generales 29-N 2026 (capital)</div>
+            <div class="atlas-kpi-val">Part. 82,03 % <span class="small muted" style="font-family:var(--font-sans); font-weight:400;">(+8,6 vs 23J)</span></div>
+            <div class="atlas-kpi-sub">PP 41,4 · PSOE 25,4 · VOX 13,7 · FA 13,6</div>
           </div>
         </div>
 
@@ -99,18 +99,33 @@
               <div class="atlas-control-group">
                 <label for="dist-metric" class="muted" style="font-weight:700;">Indicador:</label>
                 <select id="dist-metric" class="select-control">
-                  <option value="6">Renta disponible / persona 2023 (€)</option>
-                  <option value="7">Renta neta anual / hogar 2023 (€)</option>
-                  <option value="5">Densidad de población nov. 2026 (hab/ha)</option>
-                  <option value="8">Tasa de paro registrado feb. 2026 (%)</option>
-                  <option value="9">Envejecimiento: población ≥65 años (%)</option>
-                  <option value="10">Población extranjera nov. 2026 (%)</option>
-                  <option value="11">Estudios universitarios ≥25 años (%)</option>
-                  <option value="17">Participación Generales 29-N 2026 (%)</option>
-                  <option value="18">Voto PP Generales 23-J 2023 (%)</option>
-                  <option value="19">Voto PSOE Generales 23-J 2023 (%)</option>
-                  <option value="14">Índice de vulnerabilidad IGUALA (2024)</option>
-                  <option value="12">Esperanza de vida hombres 2024 (años)</option>
+                  <optgroup label="Elecciones Generales 29-N 2026 (últimas)">
+                    <option value="17">Voto PP · 29-N 2026 (%)</option>
+                    <option value="18">Voto PSOE · 29-N 2026 (%)</option>
+                    <option value="20">Voto VOX · 29-N 2026 (%)</option>
+                    <option value="19">Voto Frente Amplio · 29-N 2026 (%)</option>
+                    <option value="16">Participación · 29-N 2026 (%)</option>
+                    <option value="21">Voto SALF · 29-N 2026 (%)</option>
+                    <option value="d_part">Variación participación 29-N vs 23-J (pts)</option>
+                    <option value="d_vox">Variación VOX 29-N vs 23-J (pts)</option>
+                  </optgroup>
+                  <optgroup label="Estructura sociodemográfica y económica">
+                    <option value="6" selected>Renta disponible / persona 2023 (€)</option>
+                    <option value="7">Renta neta anual / hogar 2023 (€)</option>
+                    <option value="5">Densidad de población nov. 2026 (hab/ha)</option>
+                    <option value="8">Tasa de paro registrado feb. 2026 (%)</option>
+                    <option value="9">Envejecimiento: población ≥65 años (%)</option>
+                    <option value="10">Población extranjera nov. 2026 (%)</option>
+                    <option value="11">Estudios universitarios ≥25 años (%)</option>
+                    <option value="14">Índice de vulnerabilidad IGUALA (2024)</option>
+                    <option value="12">Esperanza de vida hombres 2024 (años)</option>
+                  </optgroup>
+                  <optgroup label="Elecciones Generales 23-J 2023 (referencia)">
+                    <option value="24">Voto PP · 23-J 2023 (%)</option>
+                    <option value="25">Voto PSOE · 23-J 2023 (%)</option>
+                    <option value="27">Voto VOX · 23-J 2023 (%)</option>
+                    <option value="26">Voto Sumar · 23-J 2023 (%)</option>
+                  </optgroup>
                 </select>
                 <label for="dist-corona" class="muted" style="font-weight:700;">Macrozona:</label>
                 <select id="dist-corona" class="select-control">
@@ -132,7 +147,13 @@
           </div>
 
           <div class="card">
-            <h2 class="card-title-sans mb-2">Comparativa sintética de los 21 distritos</h2>
+            <div class="atlas-controls">
+              <h2 class="card-title-sans" style="margin:0;">Comparativa de los 21 distritos · Generales 29-N 2026 vs. 23-J 2023</h2>
+              <div class="chip-group" role="group" aria-label="Seleccionar elección en tabla de distritos">
+                <button type="button" class="filter-chip dist-elec-btn" data-elec="2026" aria-pressed="true">29-N 2026</button>
+                <button type="button" class="filter-chip dist-elec-btn" data-elec="2023" aria-pressed="false">23-J 2023</button>
+              </div>
+            </div>
             <div class="table-wrap">
               <table class="data-table">
                 <thead>
@@ -144,9 +165,9 @@
                     <th class="num">Renta/p</th>
                     <th class="num">Paro</th>
                     <th class="num">≥65</th>
-                    <th class="num">Ext.</th>
                     <th class="num">IGUALA</th>
-                    <th class="num">29-N 2026 (Part.)</th>
+                    <th class="num">Part.</th>
+                    <th class="num" id="dist-vote-hdr">29-N 2026 (PP / PSOE / VOX / FA)</th>
                   </tr>
                 </thead>
                 <tbody id="dist-table-body"></tbody>
@@ -160,16 +181,12 @@
           <div class="card">
             <div class="atlas-controls">
               <div class="atlas-control-group">
-                <label for="scatter-preset" class="muted" style="font-weight:700;">Relación estadística:</label>
-                <select id="scatter-preset" class="select-control">
-                  <option value="renta_pp">Renta disponible (€) vs. % Voto PP 23-J (r = +0,927)</option>
-                  <option value="renta_psoe">Renta disponible (€) vs. % Voto PSOE 23-J (r = −0,936)</option>
-                  <option value="renta_part">Renta disponible (€) vs. Participación 23-J % (r = +0,876)</option>
-                  <option value="dens_loc">Densidad (hab/ha) vs. Locales abiertos / km² (ρ = +0,841)</option>
-                  <option value="dens_renta">Densidad (hab/ha) vs. Renta disponible € (r = −0,117)</option>
-                  <option value="dens_vox">Densidad (hab/ha) vs. % Voto VOX 23-J (r parcial = −0,415)</option>
-                  <option value="dens_salf">Densidad (hab/ha) vs. % Voto SALF Eur. 2024 (r parcial = −0,529)</option>
-                </select>
+                <div class="chip-group" role="group" aria-label="Seleccionar vista electoral del gráfico de dispersión">
+                  <button type="button" class="filter-chip sc-mode-btn" data-mode="2026" aria-pressed="true">29-N 2026</button>
+                  <button type="button" class="filter-chip sc-mode-btn" data-mode="2023" aria-pressed="false">23-J 2023</button>
+                  <button type="button" class="filter-chip sc-mode-btn" data-mode="delta" aria-pressed="false">Cambio 2026−2023</button>
+                </div>
+                <select id="scatter-preset" class="select-control" aria-label="Relación estadística"></select>
               </div>
               <label class="atlas-control-group" style="cursor:pointer;">
                 <input id="highlight-margenes" type="checkbox" checked style="accent-color: var(--accent);" />
@@ -187,9 +204,9 @@
             <div class="atlas-controls mt-2" style="margin-bottom:0; padding-top:0.85rem; border-top:1px solid var(--border);">
               <div class="atlas-legend">
                 <span class="legend-item"><span class="legend-swatch" style="border-radius:50%; background:var(--accent); border:1.5px solid var(--ink);"></span>Candidato Márgenes</span>
-                <span class="legend-item"><span class="legend-swatch" style="border-radius:50%; background:var(--muted); opacity:0.45;"></span>Resto de barrios (tamaño = población)</span>
+                <span class="legend-item"><span class="legend-swatch" style="border-radius:50%; background:var(--muted); opacity:0.45;"></span>Resto de barrios · <strong>diámetro proporcional a √población</strong> (7–20 px)</span>
               </div>
-              <span class="small muted">Pasa el cursor o toca cualquier punto para inspeccionar el barrio</span>
+              <span class="small muted">Pasa el cursor o toca cualquier punto para ver 29-N 2026 y 23-J 2023</span>
             </div>
           </div>
         </section>
@@ -216,8 +233,16 @@
           </div>
 
           <div class="card">
-            <h2 class="card-title-sans">Voto y estructura social por quintiles de renta (los 131 barrios)</h2>
-            <p class="small muted mb-2">Agrupación exacta de los 131 barrios en 5 quintiles de igual tamaño (Q1 más modesto → Q5 más alto), ponderados por población. Datos: INE ADRH 2023 y Generales 23-J 2023.</p>
+            <div class="atlas-controls">
+              <div>
+                <h2 class="card-title-sans" style="margin-bottom:0.2rem;">Voto y estructura social por quintiles de renta (los 131 barrios)</h2>
+                <p class="small muted" style="margin:0;">Suma exacta de votos de las 2.462 secciones censales (29-N 2026) y comparación directa con 23-J 2023.</p>
+              </div>
+              <div class="chip-group" role="group" aria-label="Seleccionar elección en quintiles de renta">
+                <button type="button" class="filter-chip q-elec-btn" data-qelec="2026" aria-pressed="true">29-N 2026 (con Δ vs 23-J)</button>
+                <button type="button" class="filter-chip q-elec-btn" data-qelec="2023" aria-pressed="false">23-J 2023</button>
+              </div>
+            </div>
             <div id="quintil-bars" class="bar-list" style="gap:0.9rem;"></div>
           </div>
         </section>
@@ -225,7 +250,7 @@
         <!-- TAB 4: SEXO, EDAD Y VOTO -->
         <section id="tab-demografia" class="atlas-panel hidden">
           <div class="callout">
-            <strong>Nota metodológica sobre el voto por sexo y edad:</strong> en España el voto es secreto y el escrutinio por mesa electoral nunca registra el sexo ni la edad del votante. Los cruces demográficos proceden de encuestas (CIS 3584, 3420, 3465 y estimaciones post-29N de Demócrata, 40dB. y GAD3), complementadas con correlaciones parciales sobre los 131 barrios de Madrid.
+            <strong>Nota metodológica sobre el voto por sexo y edad:</strong> en España el voto es secreto y el escrutinio por mesa electoral nunca registra el sexo ni la edad del votante. Los cruces demográficos proceden de encuestas (CIS 3584, 3420, 3465 y estimaciones post-29N de Demócrata, 40dB. y GAD3), complementadas con correlaciones parciales del <strong>29-N de 2026</strong> sobre los 131 barrios de Madrid.
           </div>
 
           <div class="grid-2">
@@ -254,8 +279,8 @@
           </div>
 
           <div class="card">
-            <h2 class="card-title-sans">Demostración de la falacia ecológica en los 131 barrios de Madrid</h2>
-            <p class="small muted mb-2">Comparación entre correlación bruta (r) y correlación parcial controlando por renta disponible (r | renta). Al aislar la renta, la relación ecológica de mayores y mujeres con PSOE/VOX invierte el signo o se neutraliza, y emerge el peso propio de la baja densidad sobre VOX y SALF.</p>
+            <h2 class="card-title-sans">Demostración de la falacia ecológica en los 131 barrios · Generales 29-N 2026</h2>
+            <p class="small muted mb-2">Comparación entre correlación bruta (r) y correlación parcial controlando por renta disponible (r | renta) sobre los resultados reales del 29-N de 2026. Al aislar la renta, la relación ecológica de mayores y mujeres con PSOE/VOX invierte el signo o se corrige, y emerge el peso propio de la baja densidad sobre VOX y SALF.</p>
             <div id="ecological-list" class="grid-2"></div>
           </div>
         </section>
@@ -263,6 +288,13 @@
         <!-- TAB 5: EXPLORADOR 131 BARRIOS -->
         <section id="tab-explorador" class="atlas-panel hidden">
           <div class="card">
+            <div class="atlas-controls">
+              <div class="chip-group" role="group" aria-label="Seleccionar elección en tabla de barrios">
+                <button type="button" class="filter-chip bar-elec-btn" data-belec="2026" aria-pressed="true">Ver voto 29-N 2026</button>
+                <button type="button" class="filter-chip bar-elec-btn" data-belec="2023" aria-pressed="false">Ver voto 23-J 2023</button>
+              </div>
+              <span class="small muted">29-N 2026: <strong>101</strong> barrios PP · <strong>29</strong> PSOE · <strong>1</strong> Frente Amplio (6 cambios vs. 23-J)</span>
+            </div>
             <div class="atlas-explorer-controls">
               <input id="bar-search" class="input-search" type="search" placeholder="Buscar barrio o distrito..." />
               <select id="bar-dist-filter" class="select-control" aria-label="Filtrar por distrito">
@@ -275,10 +307,13 @@
                 <option value="9_desc">Ordenar: Paro feb. 2026 (mayor → menor)</option>
                 <option value="11_desc">Ordenar: % ≥65 años (mayor → menor)</option>
                 <option value="12_desc">Ordenar: % Extranjeros (mayor → menor)</option>
-                <option value="15_desc">Ordenar: % PP 23-J (mayor → menor)</option>
-                <option value="16_desc">Ordenar: % PSOE 23-J (mayor → menor)</option>
-                <option value="17_desc">Ordenar: % Sumar 23-J (mayor → menor)</option>
-                <option value="18_desc">Ordenar: % VOX 23-J (mayor → menor)</option>
+                <option value="15_desc">Ordenar: % PP 29-N 2026 (mayor → menor)</option>
+                <option value="16_desc">Ordenar: % PSOE 29-N 2026 (mayor → menor)</option>
+                <option value="18_desc">Ordenar: % VOX 29-N 2026 (mayor → menor)</option>
+                <option value="17_desc">Ordenar: % Frente Amplio 29-N (mayor → menor)</option>
+                <option value="14_desc">Ordenar: Participación 29-N 2026 (mayor → menor)</option>
+                <option value="dvox_desc">Ordenar: Subida VOX 26−23 (mayor → menor)</option>
+                <option value="dpart_desc">Ordenar: Subida participación 26−23 (mayor → menor)</option>
               </select>
               <label class="atlas-control-group" style="cursor:pointer;">
                 <input id="bar-only-marg" type="checkbox" style="accent-color: var(--accent);" />
@@ -298,8 +333,8 @@
                     <th class="num">Paro</th>
                     <th class="num">Edad</th>
                     <th class="num">Ext.</th>
-                    <th class="num">Part. 23J</th>
-                    <th class="num">PP / PSOE / SUM / VOX</th>
+                    <th class="num" id="bar-part-hdr">Part. 29-N</th>
+                    <th class="num" id="bar-vote-hdr">29-N 2026 (PP / PSOE / VOX / FA)</th>
                   </tr>
                 </thead>
                 <tbody id="bar-table-body"></tbody>
@@ -332,7 +367,9 @@
 
   <script src="assets/site.js"></script>
   <script>
-    const DATA = {"d":[[1,"Centro","Almendra Central (M-30)",6,143884,275.2,22073,44958,5.33,16.7,32.4,56.8,82.5,88.4,5.89,"PP",32.5,78.9,31.8,28.6,29.0,8.8],[2,"Arganzuela","Almendra Central (M-30)",7,160976,249.1,22728,52857,4.84,22.3,14.7,55.7,84.3,88.6,4.11,"PP",39.1,86.0,38.4,27.1,22.9,9.6],[3,"Retiro","Almendra Central (M-30)",6,119760,219.1,26905,64787,4.24,27.7,12.3,62.0,84.9,88.4,3.87,"PP",51.4,87.0,50.3,21.1,13.7,13.0],[4,"Salamanca","Almendra Central (M-30)",6,147877,274.2,29687,69147,3.78,24.6,20.1,66.0,85.0,89.4,4.09,"PP",57.7,84.2,57.5,16.2,9.1,15.7],[5,"Chamartín","Almendra Central (M-30)",6,149384,162.8,32019,79274,3.8,24.3,13.9,66.5,84.7,88.4,3.97,"PP",59.8,86.9,59.0,15.3,8.8,15.3],[6,"Tetuán","Almendra Central (M-30)",6,171142,318.4,19192,45762,5.3,18.9,25.2,46.1,83.4,88.0,4.69,"PP",42.1,79.9,42.5,26.4,15.8,13.2],[7,"Chamberí","Almendra Central (M-30)",6,142769,305.1,29126,65174,4.0,24.4,18.0,66.7,83.5,88.8,5.59,"PP",53.5,85.3,52.9,19.6,12.0,13.7],[8,"Fuencarral - El Pardo","Periferia Norte-Oeste",8,258855,10.9,23338,62385,4.47,22.4,12.0,52.3,84.5,88.5,3.93,"PP",49.9,86.0,49.7,22.5,11.6,14.1],[9,"Moncloa - Aravaca","Periferia Norte-Oeste",7,128834,27.7,27768,71711,4.09,23.0,14.8,59.5,84.7,88.5,3.65,"PP",51.0,85.7,50.5,20.2,13.1,14.5],[10,"Latina","Periferia Sur-Sureste",7,254550,100.2,15089,38078,6.57,23.4,21.8,29.0,83.4,88.8,4.97,"PP",35.7,80.7,36.7,31.2,18.7,11.1],[11,"Carabanchel","Periferia Sur-Sureste",7,281810,200.6,13449,36350,6.69,18.4,26.4,25.6,82.8,88.2,5.44,"PP",32.8,77.9,34.2,33.2,18.9,11.4],[12,"Usera","Periferia Sur-Sureste",7,155190,199.5,12116,34651,7.13,16.6,29.2,20.6,81.5,86.9,5.93,"PSOE",36.4,75.8,29.1,37.1,19.9,11.5],[13,"Puente de Vallecas","Periferia Sur-Sureste",6,260764,174.2,12056,32666,8.14,18.1,26.1,18.5,81.2,87.7,6.42,"PSOE",39.4,75.5,23.6,40.7,23.3,10.0],[14,"Moratalaz","Periferia Sur-Sureste",6,94725,155.2,17272,42823,6.89,27.5,14.0,34.8,84.2,88.4,5.08,"PP",38.1,82.2,38.4,31.1,17.9,10.7],[15,"Ciudad Lineal","Periferia Este",9,231768,202.8,18790,46937,5.76,23.1,19.1,41.4,84.5,88.6,4.34,"PP",43.3,81.8,43.8,27.1,14.9,12.1],[16,"Hortaleza","Periferia Norte-Oeste",6,212270,76.8,23074,61472,4.77,19.5,14.8,50.8,84.3,88.1,4.09,"PP",48.5,85.3,48.6,23.0,12.7,13.7],[17,"Villaverde","Periferia Sur-Sureste",5,175895,87.1,12130,35011,7.55,16.4,27.7,19.2,82.3,87.7,5.64,"PSOE",38.7,77.0,28.6,39.5,18.0,11.4],[18,"Villa de Vallecas","Periferia Sur-Sureste",3,129503,25.2,15177,39836,6.93,14.6,18.0,30.7,82.5,87.6,5.23,"PP",31.6,81.5,31.1,33.1,21.3,12.1],[19,"Vicálvaro","Periferia Este",4,100371,28.5,15871,42870,6.15,13.7,16.1,33.7,84.5,88.1,4.72,"PP",35.1,83.5,33.8,32.3,19.6,11.8],[20,"San Blas - Canillejas","Periferia Este",8,170242,76.4,16769,44468,6.31,19.1,19.2,33.4,82.5,87.6,4.57,"PP",38.0,81.3,37.9,30.9,17.1,11.9],[21,"Barajas","Periferia Norte-Oeste",5,51316,12.3,22220,58405,4.54,20.3,12.8,48.4,83.5,89.5,3.78,"PP",46.9,85.5,47.2,23.5,13.6,13.5]],"b":[[11,1,"Centro","Palacio","Almendra Central (M-30)",23953,163.0,23770,48025,5.41,45.7,20.8,26.1,58.7,74.3,32.7,28.9,27.3,9.2,3.1,2000,0],[12,1,"Centro","Embajadores","Almendra Central (M-30)",48496,469.1,18177,37741,5.6,42.5,14.4,35.6,50.3,70.3,23.1,29.4,38.1,7.3,2.2,4277,0],[13,1,"Centro","Cortes","Almendra Central (M-30)",10897,184.1,24671,49485,4.38,44.6,18.3,32.6,62.8,72.1,37.2,27.1,24.2,9.9,3.6,3911,0],[14,1,"Centro","Justicia","Almendra Central (M-30)",18245,246.8,28051,57745,4.55,44.1,16.9,31.0,63.5,71.9,44.4,25.6,18.2,10.1,3.8,4385,0],[15,1,"Centro","Universidad","Almendra Central (M-30)",34013,358.8,22689,45078,4.84,43.5,16.5,31.2,59.0,72.3,32.4,29.8,27.3,8.8,3.1,4226,0],[16,1,"Centro","Sol","Almendra Central (M-30)",8280,185.9,21020,44128,3.83,42.6,16.2,39.3,57.0,69.0,36.0,26.9,23.9,11.6,3.8,8361,0],[21,2,"Arganzuela","Imperial","Almendra Central (M-30)",24854,256.8,23591,54669,4.46,46.3,24.0,13.8,56.9,80.0,40.5,26.1,21.0,10.7,3.0,895,0],[22,2,"Arganzuela","Acacias","Almendra Central (M-30)",36220,337.4,24444,56322,4.62,48.2,28.9,10.6,57.1,80.1,38.9,27.8,22.2,9.2,2.8,1337,0],[23,2,"Arganzuela","Chopera","Almendra Central (M-30)",20614,363.1,18830,43195,5.61,45.8,22.9,18.0,45.6,75.0,33.8,29.0,26.7,8.8,2.7,1382,1],[24,2,"Arganzuela","Legazpi","Almendra Central (M-30)",20078,141.9,25356,63915,3.78,42.2,15.0,9.6,64.6,80.2,41.5,26.1,20.1,10.4,4.0,498,0],[25,2,"Arganzuela","Delicias","Almendra Central (M-30)",29692,281.5,22273,53067,4.65,43.9,19.0,15.5,56.1,78.4,38.9,26.7,22.6,9.4,3.5,981,1],[26,2,"Arganzuela","Palos de la Frontera","Almendra Central (M-30)",26140,403.1,21157,45803,4.9,45.9,22.2,19.6,53.7,75.8,36.1,27.1,25.7,9.2,3.1,2590,1],[27,2,"Arganzuela","Atocha","Almendra Central (M-30)",3378,45.9,21254,55671,3.23,37.4,8.1,31.7,55.1,77.3,38.0,27.1,21.8,10.7,5.5,408,0],[31,3,"Retiro","Pacífico","Almendra Central (M-30)",34092,449.6,23449,52842,4.66,47.9,27.5,13.4,57.9,79.4,44.5,24.6,17.1,11.8,3.9,2155,0],[32,3,"Retiro","Adelfas","Almendra Central (M-30)",19253,300.5,24543,58194,4.32,46.0,24.6,10.9,57.5,79.2,44.9,24.4,17.2,11.6,3.6,857,0],[33,3,"Retiro","Estrella","Almendra Central (M-30)",22864,223.0,27595,71559,3.6,49.1,32.2,7.3,64.0,83.1,54.5,19.1,11.8,13.0,3.5,586,0],[34,3,"Retiro","Ibiza","Almendra Central (M-30)",21674,440.5,26761,62317,4.2,46.8,26.2,17.8,63.4,77.3,51.5,20.8,12.5,13.3,4.1,3218,0],[35,3,"Retiro","Los Jerónimos","Almendra Central (M-30)",6757,35.4,31815,84768,3.09,47.5,26.1,17.5,65.6,77.8,56.9,14.8,9.3,17.4,4.5,428,0],[36,3,"Retiro","Niño Jesús","Almendra Central (M-30)",15120,235.0,31955,84112,2.93,47.2,28.2,8.6,70.4,83.2,58.4,16.1,8.9,15.0,4.7,1144,0],[41,4,"Salamanca","Recoletos","Almendra Central (M-30)",15137,173.4,36397,95138,2.48,46.5,25.8,24.6,72.5,78.4,67.7,8.8,3.5,19.0,4.8,4710,0],[42,4,"Salamanca","Goya","Almendra Central (M-30)",29853,387.6,28823,66270,3.53,45.9,24.8,22.1,67.3,77.8,58.5,16.0,8.3,15.7,4.6,3761,0],[43,4,"Salamanca","Fuente del Berro","Almendra Central (M-30)",21613,253.5,23926,54409,4.38,46.2,24.9,17.8,59.1,77.5,48.4,23.3,13.7,12.5,4.5,1295,0],[44,4,"Salamanca","Guindalera","Almendra Central (M-30)",43360,270.5,25573,59568,4.01,45.6,23.9,15.8,64.0,79.7,53.1,19.1,12.0,13.9,4.8,1384,1],[45,4,"Salamanca","Lista","Almendra Central (M-30)",21057,404.8,28960,66700,3.61,45.6,24.7,21.1,67.5,79.6,59.6,14.8,7.5,16.6,5.3,3497,0],[46,4,"Salamanca","Castellana","Almendra Central (M-30)",16857,218.0,34843,88867,2.66,44.9,24.1,25.0,69.9,80.9,67.1,7.8,3.7,20.6,5.0,3545,0],[51,5,"Chamartín","El Viso","Almendra Central (M-30)",17478,102.3,35797,96456,2.37,44.2,22.9,14.3,70.6,83.6,68.8,7.7,3.0,19.5,5.0,1062,0],[52,5,"Chamartín","Prosperidad","Almendra Central (M-30)",37059,356.3,24830,55947,4.49,46.9,26.7,14.2,61.0,79.2,51.4,21.3,13.1,12.2,4.5,1881,1],[53,5,"Chamartín","Ciudad Jardín","Almendra Central (M-30)",19041,249.8,24765,56896,4.37,45.6,24.2,16.3,60.9,78.3,48.9,22.3,14.9,12.1,3.9,1827,0],[54,5,"Chamartín","Hispanoamérica","Almendra Central (M-30)",32348,188.9,31917,80976,3.51,45.5,25.2,11.0,68.8,82.0,62.1,12.8,6.8,16.7,5.7,1271,0],[55,5,"Chamartín","Nueva España","Almendra Central (M-30)",25602,143.0,34371,92935,2.98,43.0,21.2,14.0,73.0,83.5,66.8,10.3,4.9,16.6,5.1,831,0],[56,5,"Chamartín","Castilla","Almendra Central (M-30)",17856,82.6,28189,70736,3.64,43.6,23.3,15.3,68.5,80.1,58.7,15.4,8.4,16.1,5.6,512,0],[61,6,"Tetuán","Bellas Vistas","Almendra Central (M-30)",31203,436.3,16653,41152,4.94,42.9,18.2,28.3,42.7,68.2,36.5,30.8,19.9,10.7,3.9,1851,1],[62,6,"Tetuán","Cuatro Caminos","Almendra Central (M-30)",36361,306.8,24540,56443,4.03,44.7,22.2,20.4,59.1,76.8,52.6,20.2,10.9,14.4,4.7,3080,0],[63,6,"Tetuán","Castillejos","Almendra Central (M-30)",21637,307.0,26447,58273,4.55,45.6,23.9,20.9,60.4,76.7,54.0,18.1,9.7,16.3,5.0,3152,0],[64,6,"Tetuán","Almenara","Almendra Central (M-30)",24578,245.9,16415,39983,7.03,43.1,18.3,22.9,37.1,69.2,36.5,30.5,17.0,14.0,4.8,1109,1],[65,6,"Tetuán","Valdeacederas","Almendra Central (M-30)",29703,255.3,15348,37436,5.36,41.5,14.6,28.9,36.9,66.1,33.5,32.0,20.2,11.8,4.8,886,0],[66,6,"Tetuán","Berruguete","Almendra Central (M-30)",27660,455.6,15679,38427,5.19,42.4,16.7,29.2,38.3,68.2,34.9,31.1,20.2,11.5,3.6,1721,1],[71,7,"Chamberí","Gaztambide","Almendra Central (M-30)",24255,478.9,26058,57141,3.93,45.5,24.7,18.4,66.0,78.9,49.6,21.3,13.3,13.9,4.3,3724,0],[72,7,"Chamberí","Arapiles","Almendra Central (M-30)",25130,434.6,25893,56121,4.1,45.4,24.1,17.7,63.3,78.4,47.5,23.5,15.2,11.9,3.8,3018,0],[73,7,"Chamberí","Trafalgar","Almendra Central (M-30)",25284,413.2,26431,56014,3.79,44.9,22.0,21.5,66.1,77.6,46.5,23.9,15.9,11.7,4.1,3782,0],[74,7,"Chamberí","Almagro","Almendra Central (M-30)",19330,206.1,33425,86678,3.03,46.5,26.1,20.2,68.0,80.5,62.6,13.2,6.9,15.6,4.1,2602,0],[75,7,"Chamberí","Ríos Rosas","Almendra Central (M-30)",28228,289.4,29358,66143,3.62,45.0,23.4,17.3,67.6,77.8,55.3,18.4,10.8,13.8,4.5,2134,0],[76,7,"Chamberí","Vallehermoso","Almendra Central (M-30)",20542,192.1,30728,73576,3.12,46.7,27.3,12.5,70.1,82.0,57.8,15.6,8.9,16.1,4.3,1201,0],[81,8,"Fuencarral - El Pardo","El Pardo","Periferia Norte-Oeste",3481,0.2,18296,43098,4.62,46.9,25.4,6.5,31.5,74.3,45.3,18.2,10.7,23.5,8.8,1,0],[82,8,"Fuencarral - El Pardo","Fuentelarreina","Periferia Norte-Oeste",3620,26.2,36195,104774,2.56,44.3,25.4,7.6,71.4,85.3,69.0,8.1,2.9,18.9,4.8,24,0],[83,8,"Fuencarral - El Pardo","Peñagrande","Periferia Norte-Oeste",45604,157.9,22816,58355,4.74,47.4,28.7,10.3,46.8,78.4,47.1,25.8,12.9,12.2,4.0,358,0],[84,8,"Fuencarral - El Pardo","Pilar","Periferia Norte-Oeste",46991,344.7,17793,41799,5.22,48.1,27.7,16.6,37.8,73.4,42.1,29.7,14.9,10.9,3.5,1278,1],[85,8,"Fuencarral - El Pardo","La Paz","Periferia Norte-Oeste",31865,147.9,26477,68059,4.01,51.3,38.2,6.9,56.9,82.8,53.8,22.5,9.7,12.1,3.8,423,0],[86,8,"Fuencarral - El Pardo","Valverde","Periferia Norte-Oeste",69049,76.9,20138,56095,4.64,39.4,13.0,17.4,51.9,76.3,47.0,23.3,13.2,14.3,5.9,253,1],[87,8,"Fuencarral - El Pardo","Mirasierra","Periferia Norte-Oeste",38245,54.7,29407,86457,3.26,40.3,18.0,6.0,69.7,84.5,57.1,14.6,8.1,18.6,6.2,96,0],[88,8,"Fuencarral - El Pardo","El Goloso","Periferia Norte-Oeste",20000,7.5,27155,82549,3.01,37.1,10.1,7.8,70.7,81.9,57.1,14.1,8.8,18.1,7.7,23,0],[91,9,"Moncloa - Aravaca","Casa de Campo","Periferia Norte-Oeste",13880,7.9,23494,52900,5.95,47.6,25.8,15.2,55.1,77.5,40.2,25.8,21.3,10.6,3.4,40,0],[92,9,"Moncloa - Aravaca","Argüelles","Periferia Norte-Oeste",25422,335.6,28664,65987,3.47,46.1,24.7,20.6,66.7,77.8,51.8,19.4,12.5,14.7,3.9,2795,0],[93,9,"Moncloa - Aravaca","Ciudad Universitaria","Periferia Norte-Oeste",17526,12.3,30310,76855,2.93,45.2,25.4,12.9,68.9,80.8,55.9,17.7,10.4,14.3,4.1,81,0],[94,9,"Moncloa - Aravaca","Valdezarza","Periferia Norte-Oeste",32013,229.1,18383,44802,4.95,46.2,25.2,14.4,41.5,74.3,38.9,29.6,18.8,10.7,3.5,479,1],[95,9,"Moncloa - Aravaca","Valdemarín","Periferia Norte-Oeste",7873,23.8,36918,104762,2.44,38.3,13.5,9.7,75.2,86.7,69.9,5.2,1.6,22.8,5.7,62,0],[96,9,"Moncloa - Aravaca","El Plantío","Periferia Norte-Oeste",3249,9.1,25350,76325,2.62,41.6,20.5,11.0,69.9,83.6,65.1,9.2,4.2,20.5,5.8,107,0],[97,9,"Moncloa - Aravaca","Aravaca","Periferia Norte-Oeste",28871,49.4,30206,83047,3.19,41.8,19.1,13.1,66.5,84.1,56.9,15.0,9.1,17.4,5.3,128,0],[101,10,"Latina","Los Cármenes","Periferia Sur-Sureste",18688,144.6,14416,38240,7.89,43.6,18.8,21.2,28.5,68.3,31.9,33.7,20.9,11.4,3.9,254,1],[102,10,"Latina","Puerta del Ángel","Periferia Sur-Sureste",46555,338.5,15310,37197,6.35,43.9,19.1,26.0,35.3,69.1,33.5,31.6,22.7,10.0,3.0,1201,1],[103,10,"Latina","Lucero","Periferia Sur-Sureste",38674,230.3,14814,38305,6.14,45.1,21.6,23.9,29.3,70.1,35.0,31.6,19.7,11.4,3.2,542,1],[104,10,"Latina","Aluche","Periferia Sur-Sureste",69497,243.9,15162,38111,6.07,47.9,27.7,21.2,27.4,72.6,39.6,31.1,17.3,9.8,3.0,717,1],[105,10,"Latina","Campamento","Periferia Sur-Sureste",21083,23.0,14656,39377,6.06,44.9,22.6,26.0,28.8,72.1,44.3,24.3,14.1,14.9,4.2,48,1],[106,10,"Latina","Cuatro Vientos","Periferia Sur-Sureste",7505,13.8,17516,45071,5.55,38.7,8.6,18.2,39.7,73.8,37.0,29.0,17.6,13.8,6.7,32,0],[107,10,"Latina","Águilas","Periferia Sur-Sureste",52548,145.6,15144,37212,6.24,48.3,27.2,16.2,24.4,73.4,35.6,32.6,18.1,11.5,3.6,336,1],[111,11,"Carabanchel","Comillas","Periferia Sur-Sureste",24252,364.1,15403,36535,6.41,45.6,22.5,23.1,33.5,70.0,35.0,30.6,21.6,10.5,3.5,1383,0],[112,11,"Carabanchel","Opañel","Periferia Sur-Sureste",36549,330.1,14134,36456,5.96,44.2,19.6,28.0,28.9,68.7,34.9,32.0,20.1,11.1,3.4,1315,1],[113,11,"Carabanchel","San Isidro","Periferia Sur-Sureste",43195,227.4,13288,34893,7.71,43.5,18.7,26.9,26.4,64.7,31.5,34.3,21.3,11.0,2.9,703,1],[114,11,"Carabanchel","Vista Alegre","Periferia Sur-Sureste",51089,321.5,12736,34851,6.31,44.6,21.6,29.4,22.4,65.0,36.2,33.1,17.3,11.2,3.3,1500,1],[115,11,"Carabanchel","Puerta Bonita","Periferia Sur-Sureste",39635,246.4,11651,33635,6.8,42.3,16.9,31.1,19.9,63.9,32.4,36.2,17.3,11.8,3.3,622,1],[116,11,"Carabanchel","Buenavista","Periferia Sur-Sureste",53345,95.0,14879,40809,5.59,41.5,14.1,19.1,29.0,71.6,34.9,32.2,18.6,12.0,4.7,325,0],[117,11,"Carabanchel","Abrantes","Periferia Sur-Sureste",33745,215.7,12515,36178,6.51,42.7,17.5,27.6,21.9,66.1,34.4,34.3,17.0,12.0,3.8,469,0],[121,12,"Usera","Orcasitas","Periferia Sur-Sureste",23936,176.5,13337,36585,7.58,44.2,19.6,13.5,18.0,68.7,26.0,38.1,21.3,11.9,4.0,262,1],[122,12,"Usera","Orcasur","Periferia Sur-Sureste",15333,110.5,11656,34638,9.15,41.5,15.4,24.6,19.3,59.7,24.9,40.1,18.6,13.8,3.5,218,1],[123,12,"Usera","San Fermín","Periferia Sur-Sureste",25009,169.5,12044,34500,7.83,42.2,15.8,25.0,19.9,64.0,29.4,37.5,18.2,12.7,4.2,327,0],[124,12,"Usera","Almendrales","Periferia Sur-Sureste",25098,321.7,12826,36701,5.91,41.7,14.8,32.8,24.9,63.5,32.2,35.9,19.2,10.9,3.9,1120,1],[125,12,"Usera","Moscardó","Periferia Sur-Sureste",29357,323.0,12693,34536,6.04,43.2,17.8,32.9,25.3,66.4,32.7,32.5,22.1,10.4,3.2,1416,1],[126,12,"Usera","Zofío","Periferia Sur-Sureste",15684,202.6,11493,33565,6.63,42.7,17.4,32.5,17.8,63.5,27.0,39.7,20.9,10.2,3.5,492,1],[127,12,"Usera","Pradolongo","Periferia Sur-Sureste",20773,189.6,9910,30335,5.94,41.2,14.6,44.0,14.8,57.5,30.2,39.0,16.8,10.7,3.0,769,0],[131,13,"Puente de Vallecas","Entrevías","Periferia Sur-Sureste",38189,63.9,10790,30388,9.49,42.3,18.2,23.9,11.6,60.0,19.2,45.9,21.5,11.2,4.1,114,1],[132,13,"Puente de Vallecas","San Diego","Periferia Sur-Sureste",52473,490.4,10252,28881,7.28,39.4,12.1,38.1,18.8,58.7,22.8,41.4,23.5,9.7,2.8,1660,1],[133,13,"Puente de Vallecas","Palomeras Bajas","Periferia Sur-Sureste",42353,245.7,13967,37176,7.36,44.5,19.8,20.9,22.6,70.1,22.7,39.2,27.5,8.2,2.8,511,1],[134,13,"Puente de Vallecas","Palomeras Sureste","Periferia Sur-Sureste",45181,145.3,13353,35288,7.57,44.3,20.6,18.0,19.0,67.9,23.2,41.2,22.5,10.7,4.0,372,0],[135,13,"Puente de Vallecas","Portazgo","Periferia Sur-Sureste",30438,244.4,11817,31366,8.39,44.2,21.3,22.0,16.4,63.9,24.5,40.6,22.2,10.4,3.2,712,0],[136,13,"Puente de Vallecas","Numancia","Periferia Sur-Sureste",52130,281.9,12136,32287,7.47,43.1,18.8,29.2,20.7,63.7,27.9,37.6,21.8,10.0,3.0,825,1],[141,14,"Moratalaz","Pavones","Periferia Sur-Sureste",9180,90.9,16403,42075,7.03,48.0,28.5,15.7,30.0,70.0,33.1,34.3,19.8,10.3,4.1,193,0],[142,14,"Moratalaz","Horcajo","Periferia Sur-Sureste",6343,85.0,19542,56430,6.86,43.6,16.6,9.0,47.4,76.4,38.6,29.9,17.8,11.0,4.3,137,0],[143,14,"Moratalaz","Marroquina","Periferia Sur-Sureste",26225,146.5,20036,48415,6.42,50.5,31.8,9.4,40.5,77.4,42.9,28.5,16.2,10.5,3.2,470,1],[144,14,"Moratalaz","Media Legua","Periferia Sur-Sureste",17669,176.9,17680,43338,7.38,48.3,29.5,13.8,35.6,72.5,40.5,29.0,17.3,11.5,3.6,444,0],[145,14,"Moratalaz","Fontarrón","Periferia Sur-Sureste",18057,187.2,13983,35719,6.98,46.0,22.9,19.7,26.7,67.2,32.1,35.1,19.6,11.1,4.0,346,1],[146,14,"Moratalaz","Vinateros","Periferia Sur-Sureste",17251,290.5,15632,37009,5.99,48.5,27.1,16.2,31.7,71.8,36.3,33.0,19.0,9.8,3.2,571,1],[151,15,"Ciudad Lineal","Ventas","Periferia Este",52738,164.9,15254,37510,5.96,45.7,22.2,22.1,32.8,68.3,36.7,32.4,18.1,10.8,3.7,531,1],[152,15,"Ciudad Lineal","Pueblo Nuevo","Periferia Este",65843,283.9,14782,38607,6.15,45.4,22.1,22.8,29.4,68.4,36.9,33.3,16.7,10.9,3.6,1017,1],[153,15,"Ciudad Lineal","Quintana","Periferia Este",26980,373.1,16290,39597,5.79,45.1,21.4,23.6,38.4,70.3,38.6,29.7,17.7,11.8,3.8,1853,1],[154,15,"Ciudad Lineal","La Concepción","Periferia Este",22633,255.5,19248,44507,5.32,46.0,23.5,17.6,46.0,73.1,43.8,25.4,16.9,12.0,3.9,1200,0],[155,15,"Ciudad Lineal","San Pascual","Periferia Este",19101,181.4,22329,52645,5.5,47.6,27.7,13.2,48.9,76.8,47.6,25.2,14.0,11.2,4.5,778,1],[156,15,"Ciudad Lineal","San Juan Bautista","Periferia Este",13264,131.2,28260,71341,4.36,45.0,22.9,13.6,66.8,81.6,54.2,19.8,11.5,12.7,4.2,600,0],[157,15,"Ciudad Lineal","Colina","Periferia Este",6947,124.1,27706,67412,4.35,44.9,22.4,14.6,65.5,81.2,52.6,21.1,11.2,12.8,4.7,654,0],[158,15,"Ciudad Lineal","Atalaya","Periferia Este",1688,67.8,33140,86333,3.5,45.3,24.1,12.4,71.0,80.4,66.5,14.6,6.4,11.0,3.4,245,0],[159,15,"Ciudad Lineal","Costillares","Periferia Este",22574,158.2,29377,79297,3.79,45.8,25.6,7.9,68.3,82.0,62.5,12.6,6.0,17.6,5.3,509,0],[161,16,"Hortaleza","Palomas","Periferia Norte-Oeste",7127,66.7,34774,98118,3.54,42.5,18.8,11.6,70.6,83.8,62.4,12.8,5.4,17.9,6.2,183,0],[162,16,"Hortaleza","Piovera","Periferia Norte-Oeste",15460,49.2,34949,98575,3.19,42.7,19.5,18.5,70.2,81.4,62.2,14.4,6.8,15.1,5.8,125,0],[163,16,"Hortaleza","Canillas","Periferia Norte-Oeste",40574,160.8,19994,49140,5.36,48.4,29.0,13.4,39.8,75.9,42.3,28.7,16.1,10.8,3.7,599,1],[164,16,"Hortaleza","Pinar del Rey","Periferia Norte-Oeste",53997,202.6,16824,41018,5.9,47.4,26.5,16.4,33.7,72.9,40.2,30.0,15.8,11.9,4.1,603,1],[165,16,"Hortaleza","Apóstol Santiago","Periferia Norte-Oeste",15744,130.6,18213,47663,6.09,46.1,23.4,13.8,39.0,73.2,41.1,26.4,14.6,15.5,5.1,219,1],[166,16,"Hortaleza","Valdefuentes","Periferia Norte-Oeste",79368,46.6,25293,71662,3.48,36.8,9.2,14.1,69.6,81.1,56.5,16.0,9.8,15.8,7.0,106,0],[171,17,"Villaverde","Villaverde Alto - Casco Histórico de Villaverde","Periferia Sur-Sureste",53073,57.4,11511,33273,7.92,41.6,16.2,29.8,16.1,63.5,27.1,41.6,17.4,11.6,3.9,311,1],[172,17,"Villaverde","San Cristóbal","Periferia Sur-Sureste",20325,187.8,8042,28240,8.16,37.0,10.0,44.1,10.9,50.9,21.7,49.2,15.0,10.9,3.3,245,1],[173,17,"Villaverde","Butarque","Periferia Sur-Sureste",23541,36.9,13620,39054,6.15,38.5,10.2,18.8,26.9,71.2,27.3,36.2,21.1,12.8,5.6,52,0],[174,17,"Villaverde","Los Rosales","Periferia Sur-Sureste",40038,259.9,12703,36616,7.18,43.6,18.3,25.8,19.2,66.9,28.5,39.4,17.8,10.9,3.9,636,0],[175,17,"Villaverde","Ángeles","Periferia Sur-Sureste",38918,201.1,13515,35733,6.84,44.4,21.9,23.5,22.8,69.3,32.8,36.4,17.8,10.9,3.7,418,0],[181,18,"Villa de Vallecas","Casco Histórico de Vallecas","Periferia Sur-Sureste",44091,10.2,11951,32330,8.66,41.7,17.0,23.7,16.0,63.8,25.3,39.4,21.6,11.1,4.0,71,1],[182,18,"Villa de Vallecas","Santa Eugenia","Periferia Sur-Sureste",24005,115.4,17041,44771,6.96,48.1,29.4,12.8,28.5,75.6,36.0,33.0,17.5,11.6,4.3,252,1],[183,18,"Villa de Vallecas","Ensanche de Vallecas","Periferia Sur-Sureste",61407,96.8,16757,42838,5.55,36.8,7.0,16.0,43.3,73.9,32.2,28.8,23.1,13.2,6.2,145,0],[191,19,"Vicálvaro","Casco Histórico de Vicálvaro","Periferia Este",37469,17.4,12291,32707,7.81,43.9,19.9,24.5,18.2,64.2,30.8,37.7,17.2,11.9,4.4,56,1],[192,19,"Vicálvaro","Valdebernardo","Periferia Este",17310,67.7,17593,49196,7.73,45.7,20.4,11.0,36.5,76.4,29.9,35.3,22.9,9.8,4.0,133,0],[193,19,"Vicálvaro","Valderrivas","Periferia Este",17885,278.1,18168,50969,4.48,40.4,9.1,5.4,44.9,81.5,37.6,28.8,19.9,11.0,4.8,163,0],[194,19,"Vicálvaro","El Cañaveral","Periferia Este",27707,26.2,19187,49613,3.49,32.4,4.2,14.9,51.7,79.9,40.6,21.8,19.4,15.4,10.2,25,0],[201,20,"San Blas - Canillejas","Simancas","Periferia Este",31303,137.5,15675,40528,6.26,42.6,16.3,25.2,33.0,66.8,36.9,31.3,17.4,12.2,4.6,1125,1],[202,20,"San Blas - Canillejas","Hellín","Periferia Este",10401,188.9,11986,31930,7.74,43.4,19.7,23.5,19.4,64.1,26.4,39.2,20.5,11.1,4.6,162,1],[203,20,"San Blas - Canillejas","Amposta","Periferia Este",10475,282.9,10787,29558,9.05,41.6,16.6,30.2,15.7,57.8,26.9,40.0,17.8,12.4,3.1,578,1],[204,20,"San Blas - Canillejas","Arcos","Periferia Este",26523,203.2,14493,39733,6.61,43.4,17.8,16.7,25.3,68.5,32.2,34.9,18.4,12.2,5.0,301,1],[205,20,"San Blas - Canillejas","Rosas","Periferia Este",30338,32.6,19981,54543,4.97,45.9,20.2,7.6,41.6,79.3,39.3,29.6,18.4,10.5,4.4,99,0],[206,20,"San Blas - Canillejas","Rejas","Periferia Este",18731,37.3,19155,48981,4.83,40.9,13.5,21.9,47.9,73.3,45.7,23.5,14.9,13.7,6.3,196,0],[207,20,"San Blas - Canillejas","Canillejas","Periferia Este",30854,193.1,15070,39548,6.47,45.4,23.4,22.8,27.0,69.2,38.5,31.4,15.9,12.2,4.1,626,1],[208,20,"San Blas - Canillejas","El Salvador","Periferia Este",11617,61.8,26077,66674,5.1,47.7,26.8,11.9,53.7,80.0,48.0,24.9,12.9,12.5,4.9,178,0],[211,21,"Barajas","Alameda de Osuna","Periferia Norte-Oeste",20087,98.9,24417,64316,4.4,47.2,27.6,8.0,56.6,81.7,50.2,22.8,13.1,12.1,4.0,209,0],[212,21,"Barajas","Aeropuerto","Periferia Norte-Oeste",1988,0.7,12420,33236,5.73,41.3,15.1,26.8,17.6,61.2,30.0,33.9,13.8,20.0,11.2,28,0],[213,21,"Barajas","Casco Histórico de Barajas","Periferia Norte-Oeste",8979,163.4,15952,37694,4.67,43.7,19.3,26.9,28.4,69.9,38.8,28.7,14.4,15.4,5.3,783,1],[214,21,"Barajas","Timón","Periferia Norte-Oeste",12563,26.2,19498,51725,4.56,41.5,14.4,11.1,42.8,76.0,40.8,26.2,16.7,13.8,6.2,78,0],[215,21,"Barajas","Corralejos","Periferia Norte-Oeste",7699,16.5,29312,81929,3.57,41.7,13.3,7.8,68.7,80.8,58.2,15.9,9.5,14.6,7.7,94,0]]};
+    // d: [0:cod,1:name,2:corona,3:nbar,4:pob,5:dens,6:rp,7:rh,8:paro,9:p65,10:ext,11:univ,12:evh,13:evm,14:iguala, 15:g26_gan,16:g26_part,17:g26_pp,18:g26_psoe,19:g26_fa,20:g26_vox,21:g26_salf,22:g26_pod, 23:g23_part,24:g23_pp,25:g23_psoe,26:g23_sum,27:g23_vox]
+    // b: [0:cb,1:cd,2:dist,3:barrio,4:corona,5:pob,6:dens,7:rp,8:rh,9:paro,10:edad,11:p65,12:ext,13:univ, 14:g26_part,15:g26_pp,16:g26_psoe,17:g26_fa,18:g26_vox,19:g26_salf,20:g26_pod,21:g26_gan, 22:g23_part,23:g23_pp,24:g23_psoe,25:g23_sum,26:g23_vox, 27:loc_km2,28:is_marg]
+    const DATA = {"d":[[1,"Centro","Almendra Central (M-30)",6,143884,275.2,22073,44958,5.33,16.7,32.4,56.8,82.5,88.4,5.89,"PP",78.9,32.5,26.7,24.7,10.0,0.73,1.7,71.8,31.8,28.6,29.0,8.8],[2,"Arganzuela","Almendra Central (M-30)",7,160976,249.1,22728,52857,4.84,22.3,14.7,55.7,84.3,88.6,4.11,"PP",86.0,39.1,23.6,20.8,10.4,0.72,1.23,78.4,38.4,27.1,22.9,9.6],[3,"Retiro","Almendra Central (M-30)",6,119760,219.1,26905,64787,4.24,27.7,12.3,62.0,84.9,88.4,3.87,"PP",87.0,51.4,18.1,12.2,13.2,0.71,0.73,80.1,50.3,21.1,13.7,13.0],[4,"Salamanca","Almendra Central (M-30)",6,147877,274.2,29687,69147,3.78,24.6,20.1,66.0,85.0,89.4,4.09,"PP",84.2,57.7,14.0,7.9,16.1,0.73,0.54,79.0,57.5,16.2,9.1,15.7],[5,"Chamartín","Almendra Central (M-30)",6,149384,162.8,32019,79274,3.8,24.3,13.9,66.5,84.7,88.4,3.97,"PP",86.9,59.8,13.0,7.6,15.3,0.66,0.42,81.0,59.0,15.3,8.8,15.3],[6,"Tetuán","Almendra Central (M-30)",6,171142,318.4,19192,45762,5.3,18.9,25.2,46.1,83.4,88.0,4.69,"PP",79.9,42.1,24.9,13.4,14.0,0.98,0.98,71.2,42.5,26.4,15.8,13.2],[7,"Chamberí","Almendra Central (M-30)",6,142769,305.1,29126,65174,4.0,24.4,18.0,66.7,83.5,88.8,5.59,"PP",85.3,53.5,16.7,10.8,14.0,0.63,0.59,79.1,52.9,19.6,12.0,13.7],[8,"Fuencarral - El Pardo","Periferia Norte-Oeste",8,258855,10.9,23338,62385,4.47,22.4,12.0,52.3,84.5,88.5,3.93,"PP",86.0,49.9,19.5,9.6,15.4,0.98,0.75,78.7,49.7,22.5,11.6,14.1],[9,"Moncloa - Aravaca","Periferia Norte-Oeste",7,128834,27.7,27768,71711,4.09,23.0,14.8,59.5,84.7,88.5,3.65,"PP",85.7,51.0,17.8,11.8,14.5,0.7,0.75,79.2,50.5,20.2,13.1,14.5],[10,"Latina","Periferia Sur-Sureste",7,254550,100.2,15089,38078,6.57,23.4,21.8,29.0,83.4,88.8,4.97,"PP",80.7,35.7,30.0,16.0,12.2,1.12,1.34,71.5,36.7,31.2,18.7,11.1],[11,"Carabanchel","Periferia Sur-Sureste",7,281810,200.6,13449,36350,6.69,18.4,26.4,25.6,82.8,88.2,5.44,"PP",77.9,32.8,32.7,15.6,12.8,1.24,1.29,67.2,34.2,33.2,18.9,11.4],[12,"Usera","Periferia Sur-Sureste",7,155190,199.5,12116,34651,7.13,16.6,29.2,20.6,81.5,86.9,5.93,"PSOE",75.8,28.6,36.4,15.1,13.3,1.52,1.4,64.1,29.1,37.1,19.9,11.5],[13,"Puente de Vallecas","Periferia Sur-Sureste",6,260764,174.2,12056,32666,8.14,18.1,26.1,18.5,81.2,87.7,6.42,"PSOE",75.5,24.1,39.4,17.0,12.7,1.58,1.91,64.4,23.6,40.7,23.3,10.0],[14,"Moratalaz","Periferia Sur-Sureste",6,94725,155.2,17272,42823,6.89,27.5,14.0,34.8,84.2,88.4,5.08,"PP",82.2,38.1,28.8,15.0,12.1,1.01,1.18,72.9,38.4,31.1,17.9,10.7],[15,"Ciudad Lineal","Periferia Este",9,231768,202.8,18790,46937,5.76,23.1,19.1,41.4,84.5,88.6,4.34,"PP",81.8,43.3,24.9,12.6,13.4,1.04,1.01,72.5,43.8,27.1,14.9,12.1],[16,"Hortaleza","Periferia Norte-Oeste",6,212270,76.8,23074,61472,4.77,19.5,14.8,50.8,84.3,88.1,4.09,"PP",85.3,48.5,20.0,10.3,15.6,1.14,0.74,77.2,48.6,23.0,12.7,13.7],[17,"Villaverde","Periferia Sur-Sureste",5,175895,87.1,12130,35011,7.55,16.4,27.7,19.2,82.3,87.7,5.64,"PSOE",77.0,28.3,38.7,12.9,13.6,1.61,1.28,65.7,28.6,39.5,18.0,11.4],[18,"Villa de Vallecas","Periferia Sur-Sureste",3,129503,25.2,15177,39836,6.93,14.6,18.0,30.7,82.5,87.6,5.23,"PP",81.5,31.6,30.1,15.9,15.4,1.7,1.36,70.9,31.1,33.1,21.3,12.1],[19,"Vicálvaro","Periferia Este",4,100371,28.5,15871,42870,6.15,13.7,16.1,33.7,84.5,88.1,4.72,"PP",83.5,35.1,27.6,14.8,15.2,1.75,1.06,73.2,33.8,32.3,19.6,11.8],[20,"San Blas - Canillejas","Periferia Este",8,170242,76.4,16769,44468,6.31,19.1,19.2,33.4,82.5,87.6,4.57,"PP",81.3,38.0,28.0,13.2,14.3,1.35,1.09,71.2,37.9,30.9,17.1,11.9],[21,"Barajas","Periferia Norte-Oeste",5,51316,12.3,22220,58405,4.54,20.3,12.8,48.4,83.5,89.5,3.78,"PP",85.5,46.9,20.7,11.3,15.1,1.26,0.83,77.8,47.2,23.5,13.6,13.5]],"b":[[11,1,"Centro","Palacio","Almendra Central (M-30)",23953,163.0,23770,48025,5.41,45.7,20.8,26.1,58.7,80.7,34.1,26.4,23.6,9.9,0.71,1.48,"PP",74.3,32.7,28.9,27.3,9.2,2000,0],[12,1,"Centro","Embajadores","Almendra Central (M-30)",48496,469.1,18177,37741,5.6,42.5,14.4,35.6,50.3,78.2,23.9,28.9,31.8,8.6,0.67,2.54,"FA",70.3,23.1,29.4,38.1,7.3,4277,0],[13,1,"Centro","Cortes","Almendra Central (M-30)",10897,184.1,24671,49485,4.38,44.6,18.3,32.6,62.8,78.2,37.5,25.1,21.4,11.1,0.67,0.93,"PP",72.1,37.2,27.1,24.2,9.9,3911,0],[14,1,"Centro","Justicia","Almendra Central (M-30)",18245,246.8,28051,57745,4.55,44.1,16.9,31.0,63.5,78.0,45.2,23.0,15.5,11.1,0.79,0.97,"PP",71.9,44.4,25.6,18.2,10.1,4385,0],[15,1,"Centro","Universidad","Almendra Central (M-30)",34013,358.8,22689,45078,4.84,43.5,16.5,31.2,59.0,79.8,33.2,26.8,23.4,10.3,0.78,1.52,"PP",72.3,32.4,29.8,27.3,8.8,4226,0],[16,1,"Centro","Sol","Almendra Central (M-30)",8280,185.9,21020,44128,3.83,42.6,16.2,39.3,57.0,75.5,36.2,25.5,20.1,12.5,0.97,1.2,"PP",69.0,36.0,26.9,23.9,11.6,8361,0],[21,2,"Arganzuela","Imperial","Almendra Central (M-30)",24854,256.8,23591,54669,4.46,46.3,24.0,13.8,56.9,86.8,41.6,22.2,19.5,10.8,0.75,1.21,"PP",80.0,40.5,26.1,21.0,10.7,895,0],[22,2,"Arganzuela","Acacias","Almendra Central (M-30)",36220,337.4,24444,56322,4.62,48.2,28.9,10.6,57.1,87.3,40.4,23.9,20.5,9.5,0.61,1.14,"PP",80.1,38.9,27.8,22.2,9.2,1337,0],[23,2,"Arganzuela","Chopera","Almendra Central (M-30)",20614,363.1,18830,43195,5.61,45.8,22.9,18.0,45.6,83.6,32.9,27.4,24.1,9.7,0.67,1.55,"PP",75.0,33.8,29.0,26.7,8.8,1382,1],[24,2,"Arganzuela","Legazpi","Almendra Central (M-30)",20078,141.9,25356,63915,3.78,42.2,15.0,9.6,64.6,88.3,42.6,21.0,18.1,11.7,0.78,1.04,"PP",80.2,41.5,26.1,20.1,10.4,498,0],[25,2,"Arganzuela","Delicias","Almendra Central (M-30)",29692,281.5,22273,53067,4.65,43.9,19.0,15.5,56.1,86.2,39.2,23.1,20.9,10.8,0.79,1.13,"PP",78.4,38.9,26.7,22.6,9.4,981,1],[26,2,"Arganzuela","Palos de la Frontera","Almendra Central (M-30)",26140,403.1,21157,45803,4.9,45.9,22.2,19.6,53.7,83.2,36.5,24.4,22.8,10.2,0.81,1.41,"PP",75.8,36.1,27.1,25.7,9.2,2590,1],[27,2,"Arganzuela","Atocha","Almendra Central (M-30)",3378,45.9,21254,55671,3.23,37.4,8.1,31.7,55.1,86.1,40.2,22.6,15.3,15.2,0.7,1.08,"PP",77.3,38.0,27.1,21.8,10.7,408,0],[31,3,"Retiro","Pacífico","Almendra Central (M-30)",34092,449.6,23449,52842,4.66,47.9,27.5,13.4,57.9,86.4,45.7,21.4,14.8,12.3,0.8,0.9,"PP",79.4,44.5,24.6,17.1,11.8,2155,0],[32,3,"Retiro","Adelfas","Almendra Central (M-30)",19253,300.5,24543,58194,4.32,46.0,24.6,10.9,57.5,87.2,45.4,21.1,14.8,12.8,0.77,0.86,"PP",79.2,44.9,24.4,17.2,11.6,857,0],[33,3,"Retiro","Estrella","Almendra Central (M-30)",22864,223.0,27595,71559,3.6,49.1,32.2,7.3,64.0,88.9,55.9,16.3,10.4,12.8,0.58,0.58,"PP",83.1,54.5,19.1,11.8,13.0,586,0],[34,3,"Retiro","Ibiza","Almendra Central (M-30)",21674,440.5,26761,62317,4.2,46.8,26.2,17.8,63.4,85.0,52.5,17.4,11.0,13.9,0.69,0.73,"PP",77.3,51.5,20.8,12.5,13.3,3218,0],[35,3,"Retiro","Los Jerónimos","Almendra Central (M-30)",6757,35.4,31815,84768,3.09,47.5,26.1,17.5,65.6,83.4,58.8,12.4,8.8,15.4,0.94,0.79,"PP",77.8,56.9,14.8,9.3,17.4,428,0],[36,3,"Retiro","Niño Jesús","Almendra Central (M-30)",15120,235.0,31955,84112,2.93,47.2,28.2,8.6,70.4,88.8,59.6,13.0,8.5,14.4,0.55,0.41,"PP",83.2,58.4,16.1,8.9,15.0,1144,0],[41,4,"Salamanca","Recoletos","Almendra Central (M-30)",15137,173.4,36397,95138,2.48,46.5,25.8,24.6,72.5,81.3,68.3,8.1,3.1,17.8,0.56,0.15,"PP",78.4,67.7,8.8,3.5,19.0,4710,0],[42,4,"Salamanca","Goya","Almendra Central (M-30)",29853,387.6,28823,66270,3.53,45.9,24.8,22.1,67.3,82.5,58.9,14.2,6.3,16.6,0.72,0.52,"PP",77.8,58.5,16.0,8.3,15.7,3761,0],[43,4,"Salamanca","Fuente del Berro","Almendra Central (M-30)",21613,253.5,23926,54409,4.38,46.2,24.9,17.8,59.1,84.4,49.6,20.1,12.1,12.9,0.92,0.81,"PP",77.5,48.4,23.3,13.7,12.5,1295,0],[44,4,"Salamanca","Guindalera","Almendra Central (M-30)",43360,270.5,25573,59568,4.01,45.6,23.9,15.8,64.0,86.0,53.5,15.8,10.6,14.7,0.76,0.64,"PP",79.7,53.1,19.1,12.0,13.9,1384,1],[45,4,"Salamanca","Lista","Almendra Central (M-30)",21057,404.8,28960,66700,3.61,45.6,24.7,21.1,67.5,84.1,59.6,12.7,6.5,17.3,0.72,0.54,"PP",79.6,59.6,14.8,7.5,16.6,3497,0],[46,4,"Salamanca","Castellana","Almendra Central (M-30)",16857,218.0,34843,88867,2.66,44.9,24.1,25.0,69.9,84.1,67.1,6.8,2.8,20.9,0.52,0.21,"PP",80.9,67.1,7.8,3.7,20.6,3545,0],[51,5,"Chamartín","El Viso","Almendra Central (M-30)",17478,102.3,35797,96456,2.37,44.2,22.9,14.3,70.6,87.5,70.0,6.6,3.1,17.5,0.43,0.2,"PP",83.6,68.8,7.7,3.0,19.5,1062,0],[52,5,"Chamartín","Prosperidad","Almendra Central (M-30)",37059,356.3,24830,55947,4.49,46.9,26.7,14.2,61.0,86.1,51.9,17.9,11.4,13.4,0.76,0.64,"PP",79.2,51.4,21.3,13.1,12.2,1881,1],[53,5,"Chamartín","Ciudad Jardín","Almendra Central (M-30)",19041,249.8,24765,56896,4.37,45.6,24.2,16.3,60.9,84.9,49.6,19.6,12.7,12.9,0.7,0.63,"PP",78.3,48.9,22.3,14.9,12.1,1827,0],[54,5,"Chamartín","Hispanoamérica","Almendra Central (M-30)",32348,188.9,31917,80976,3.51,45.5,25.2,11.0,68.8,87.8,63.0,10.6,5.9,16.4,0.73,0.3,"PP",82.0,62.1,12.8,6.8,16.7,1271,0],[55,5,"Chamartín","Nueva España","Almendra Central (M-30)",25602,143.0,34371,92935,2.98,43.0,21.2,14.0,73.0,88.3,67.8,8.7,4.0,16.4,0.46,0.25,"PP",83.5,66.8,10.3,4.9,16.6,831,0],[56,5,"Chamartín","Castilla","Almendra Central (M-30)",17856,82.6,28189,70736,3.64,43.6,23.3,15.3,68.5,86.8,59.7,12.8,6.6,16.4,0.78,0.45,"PP",80.1,58.7,15.4,8.4,16.1,512,0],[61,6,"Tetuán","Bellas Vistas","Almendra Central (M-30)",31203,436.3,16653,41152,4.94,42.9,18.2,28.3,42.7,78.3,37.0,28.9,16.8,11.2,0.85,1.28,"PP",68.2,36.5,30.8,19.9,10.7,1851,1],[62,6,"Tetuán","Cuatro Caminos","Almendra Central (M-30)",36361,306.8,24540,56443,4.03,44.7,22.2,20.4,59.1,83.6,53.2,17.7,9.6,14.6,0.79,0.64,"PP",76.8,52.6,20.2,10.9,14.4,3080,0],[63,6,"Tetuán","Castillejos","Almendra Central (M-30)",21637,307.0,26447,58273,4.55,45.6,23.9,20.9,60.4,83.5,54.9,16.0,8.3,16.3,0.79,0.64,"PP",76.7,54.0,18.1,9.7,16.3,3152,0],[64,6,"Tetuán","Almenara","Almendra Central (M-30)",24578,245.9,16415,39983,7.03,43.1,18.3,22.9,37.1,78.0,35.1,29.4,13.2,15.9,1.28,1.24,"PP",69.2,36.5,30.5,17.0,14.0,1109,1],[65,6,"Tetuán","Valdeacederas","Almendra Central (M-30)",29703,255.3,15348,37436,5.36,41.5,14.6,28.9,36.9,77.0,33.3,29.5,16.9,13.7,1.28,1.08,"PP",66.1,33.5,32.0,20.2,11.8,886,0],[66,6,"Tetuán","Berruguete","Almendra Central (M-30)",27660,455.6,15679,38427,5.19,42.4,16.7,29.2,38.3,78.1,33.9,30.7,16.7,12.7,1.0,1.16,"PP",68.2,34.9,31.1,20.2,11.5,1721,1],[71,7,"Chamberí","Gaztambide","Almendra Central (M-30)",24255,478.9,26058,57141,3.93,45.5,24.7,18.4,66.0,85.4,49.8,17.7,12.9,14.5,0.59,0.64,"PP",78.9,49.6,21.3,13.3,13.9,3724,0],[72,7,"Chamberí","Arapiles","Almendra Central (M-30)",25130,434.6,25893,56121,4.1,45.4,24.1,17.7,63.3,84.8,48.2,19.8,13.8,12.4,0.71,0.7,"PP",78.4,47.5,23.5,15.2,11.9,3018,0],[73,7,"Chamberí","Trafalgar","Almendra Central (M-30)",25284,413.2,26431,56014,3.79,44.9,22.0,21.5,66.1,84.0,47.7,20.1,14.3,12.4,0.62,0.8,"PP",77.6,46.5,23.9,15.9,11.7,3782,0],[74,7,"Chamberí","Almagro","Almendra Central (M-30)",19330,206.1,33425,86678,3.03,46.5,26.1,20.2,68.0,85.0,62.3,12.3,5.7,16.0,0.48,0.4,"PP",80.5,62.6,13.2,6.9,15.6,2602,0],[75,7,"Chamberí","Ríos Rosas","Almendra Central (M-30)",28228,289.4,29358,66143,3.62,45.0,23.4,17.3,67.6,85.7,55.9,16.2,9.1,13.9,0.74,0.57,"PP",77.8,55.3,18.4,10.8,13.8,2134,0],[76,7,"Chamberí","Vallehermoso","Almendra Central (M-30)",20542,192.1,30728,73576,3.12,46.7,27.3,12.5,70.1,87.3,59.2,13.0,7.9,15.1,0.58,0.39,"PP",82.0,57.8,15.6,8.9,16.1,1201,0],[81,8,"Fuencarral - El Pardo","El Pardo","Periferia Norte-Oeste",3481,0.2,18296,43098,4.62,46.9,25.4,6.5,31.5,83.2,43.8,17.3,8.4,24.0,2.25,0.73,"PP",74.3,45.3,18.2,10.7,23.5,1,0],[82,8,"Fuencarral - El Pardo","Fuentelarreina","Periferia Norte-Oeste",3620,26.2,36195,104774,2.56,44.3,25.4,7.6,71.4,89.1,70.2,6.0,2.8,17.7,0.69,0.04,"PP",85.3,69.0,8.1,2.9,18.9,24,0],[83,8,"Fuencarral - El Pardo","Peñagrande","Periferia Norte-Oeste",45604,157.9,22816,58355,4.74,47.4,28.7,10.3,46.8,86.0,47.9,22.8,10.6,13.2,0.85,0.84,"PP",78.4,47.1,25.8,12.9,12.2,358,0],[84,8,"Fuencarral - El Pardo","Pilar","Periferia Norte-Oeste",46991,344.7,17793,41799,5.22,48.1,27.7,16.6,37.8,82.2,41.8,27.1,11.8,13.4,0.96,1.1,"PP",73.4,42.1,29.7,14.9,10.9,1278,1],[85,8,"Fuencarral - El Pardo","La Paz","Periferia Norte-Oeste",31865,147.9,26477,68059,4.01,51.3,38.2,6.9,56.9,88.8,54.3,19.4,8.7,12.5,0.81,0.59,"PP",82.8,53.8,22.5,9.7,12.1,423,0],[86,8,"Fuencarral - El Pardo","Valverde","Periferia Norte-Oeste",69049,76.9,20138,56095,4.64,39.4,13.0,17.4,51.9,84.8,46.9,20.1,10.5,16.1,1.27,0.89,"PP",76.3,47.0,23.3,13.2,14.3,253,1],[87,8,"Fuencarral - El Pardo","Mirasierra","Periferia Norte-Oeste",38245,54.7,29407,86457,3.26,40.3,18.0,6.0,69.7,89.8,58.5,11.5,7.0,18.8,0.75,0.39,"PP",84.5,57.1,14.6,8.1,18.6,96,0],[88,8,"Fuencarral - El Pardo","El Goloso","Periferia Norte-Oeste",20000,7.5,27155,82549,3.01,37.1,10.1,7.8,70.7,87.2,55.6,11.2,7.9,19.5,1.03,0.44,"PP",81.9,57.1,14.1,8.8,18.1,23,0],[91,9,"Moncloa - Aravaca","Casa de Campo","Periferia Norte-Oeste",13880,7.9,23494,52900,5.95,47.6,25.8,15.2,55.1,83.4,40.8,21.7,20.7,10.9,0.75,0.78,"PP",77.5,40.2,25.8,21.3,10.6,40,0],[92,9,"Moncloa - Aravaca","Argüelles","Periferia Norte-Oeste",25422,335.6,28664,65987,3.47,46.1,24.7,20.6,66.7,84.3,51.4,17.3,11.9,14.7,0.64,0.73,"PP",77.8,51.8,19.4,12.5,14.7,2795,0],[93,9,"Moncloa - Aravaca","Ciudad Universitaria","Periferia Norte-Oeste",17526,12.3,30310,76855,2.93,45.2,25.4,12.9,68.9,86.8,57.0,15.1,9.5,13.6,0.75,0.69,"PP",80.8,55.9,17.7,10.4,14.3,81,0],[94,9,"Moncloa - Aravaca","Valdezarza","Periferia Norte-Oeste",32013,229.1,18383,44802,4.95,46.2,25.2,14.4,41.5,83.4,38.5,27.0,16.6,11.8,0.92,1.06,"PP",74.3,38.9,29.6,18.8,10.7,479,1],[95,9,"Moncloa - Aravaca","Valdemarín","Periferia Norte-Oeste",7873,23.8,36918,104762,2.44,38.3,13.5,9.7,75.2,89.9,70.0,4.5,1.5,22.0,0.51,0.15,"PP",86.7,69.9,5.2,1.6,22.8,62,0],[96,9,"Moncloa - Aravaca","El Plantío","Periferia Norte-Oeste",3249,9.1,25350,76325,2.62,41.6,20.5,11.0,69.9,88.2,66.6,7.6,2.6,20.0,0.5,0.2,"PP",83.6,65.1,9.2,4.2,20.5,107,0],[97,9,"Moncloa - Aravaca","Aravaca","Periferia Norte-Oeste",28871,49.4,30206,83047,3.19,41.8,19.1,13.1,66.5,88.8,59.1,12.3,7.5,16.9,0.51,0.69,"PP",84.1,56.9,15.0,9.1,17.4,128,0],[101,10,"Latina","Los Cármenes","Periferia Sur-Sureste",18688,144.6,14416,38240,7.89,43.6,18.8,21.2,28.5,78.0,31.2,31.6,18.1,13.2,1.37,1.26,"PSOE",68.3,31.9,33.7,20.9,11.4,254,1],[102,10,"Latina","Puerta del Ángel","Periferia Sur-Sureste",46555,338.5,15310,37197,6.35,43.9,19.1,26.0,35.3,79.1,31.6,30.0,20.9,10.7,1.2,1.68,"PP",69.1,33.5,31.6,22.7,10.0,1201,1],[103,10,"Latina","Lucero","Periferia Sur-Sureste",38674,230.3,14814,38305,6.14,45.1,21.6,23.9,29.3,78.9,34.2,30.6,16.7,12.1,1.16,1.44,"PP",70.1,35.0,31.6,19.7,11.4,542,1],[104,10,"Latina","Aluche","Periferia Sur-Sureste",69497,243.9,15162,38111,6.07,47.9,27.7,21.2,27.4,81.8,38.1,30.3,14.8,11.2,0.95,1.23,"PP",72.6,39.6,31.1,17.3,9.8,717,1],[105,10,"Latina","Campamento","Periferia Sur-Sureste",21083,23.0,14656,39377,6.06,44.9,22.6,26.0,28.8,80.4,41.7,25.9,11.7,14.9,0.9,1.22,"PP",72.1,44.3,24.3,14.1,14.9,48,1],[106,10,"Latina","Cuatro Vientos","Periferia Sur-Sureste",7505,13.8,17516,45071,5.55,38.7,8.6,18.2,39.7,81.8,36.8,24.7,14.0,16.9,2.1,0.91,"PP",73.8,37.0,29.0,17.6,13.8,32,0],[107,10,"Latina","Águilas","Periferia Sur-Sureste",52548,145.6,15144,37212,6.24,48.3,27.2,16.2,24.4,82.6,35.9,30.8,14.3,12.9,1.12,1.28,"PP",73.4,35.6,32.6,18.1,11.5,336,1],[111,11,"Carabanchel","Comillas","Periferia Sur-Sureste",24252,364.1,15403,36535,6.41,45.6,22.5,23.1,33.5,79.5,33.4,29.4,20.4,11.0,0.97,1.35,"PP",70.0,35.0,30.6,21.6,10.5,1383,0],[112,11,"Carabanchel","Opañel","Periferia Sur-Sureste",36549,330.1,14134,36456,5.96,44.2,19.6,28.0,28.9,79.5,32.9,31.2,17.9,12.1,1.19,1.3,"PP",68.7,34.9,32.0,20.1,11.1,1315,1],[113,11,"Carabanchel","San Isidro","Periferia Sur-Sureste",43195,227.4,13288,34893,7.71,43.5,18.7,26.9,26.4,76.1,30.0,33.9,17.9,12.0,1.13,1.56,"PSOE",64.7,31.5,34.3,21.3,11.0,703,1],[114,11,"Carabanchel","Vista Alegre","Periferia Sur-Sureste",51089,321.5,12736,34851,6.31,44.6,21.6,29.4,22.4,76.1,33.5,35.4,13.5,12.3,1.13,1.35,"PSOE",65.0,36.2,33.1,17.3,11.2,1500,1],[115,11,"Carabanchel","Puerta Bonita","Periferia Sur-Sureste",39635,246.4,11651,33635,6.8,42.3,16.9,31.1,19.9,74.0,30.7,36.8,13.3,13.4,1.32,1.22,"PSOE",63.9,32.4,36.2,17.3,11.8,622,1],[116,11,"Carabanchel","Buenavista","Periferia Sur-Sureste",53345,95.0,14879,40809,5.59,41.5,14.1,19.1,29.0,82.2,35.4,28.6,14.9,14.2,1.46,1.05,"PP",71.6,34.9,32.2,18.6,12.0,325,0],[117,11,"Carabanchel","Abrantes","Periferia Sur-Sureste",33745,215.7,12515,36178,6.51,42.7,17.5,27.6,21.9,77.4,32.2,35.1,12.7,13.9,1.31,1.3,"PSOE",66.1,34.4,34.3,17.0,12.0,469,0],[121,12,"Usera","Orcasitas","Periferia Sur-Sureste",23936,176.5,13337,36585,7.58,44.2,19.6,13.5,18.0,80.0,27.7,35.5,14.3,14.9,2.06,1.44,"PSOE",68.7,26.0,38.1,21.3,11.9,262,1],[122,12,"Usera","Orcasur","Periferia Sur-Sureste",15333,110.5,11656,34638,9.15,41.5,15.4,24.6,19.3,71.8,26.0,37.1,13.1,16.4,2.14,1.59,"PSOE",59.7,24.9,40.1,18.6,13.8,218,1],[123,12,"Usera","San Fermín","Periferia Sur-Sureste",25009,169.5,12044,34500,7.83,42.2,15.8,25.0,19.9,76.7,28.9,37.2,13.2,14.7,1.7,1.05,"PSOE",64.0,29.4,37.5,18.2,12.7,327,0],[124,12,"Usera","Almendrales","Periferia Sur-Sureste",25098,321.7,12826,36701,5.91,41.7,14.8,32.8,24.9,74.9,31.5,35.3,15.1,12.4,0.97,1.32,"PSOE",63.5,32.2,35.9,19.2,10.9,1120,1],[125,12,"Usera","Moscardó","Periferia Sur-Sureste",29357,323.0,12693,34536,6.04,43.2,17.8,32.9,25.3,77.0,29.9,32.8,19.3,11.0,1.28,1.77,"PSOE",66.4,32.7,32.5,22.1,10.4,1416,1],[126,12,"Usera","Zofío","Periferia Sur-Sureste",15684,202.6,11493,33565,6.63,42.7,17.4,32.5,17.8,75.6,27.0,39.5,15.6,11.9,1.23,1.35,"PSOE",63.5,27.0,39.7,20.9,10.2,492,1],[127,12,"Usera","Pradolongo","Periferia Sur-Sureste",20773,189.6,9910,30335,5.94,41.2,14.6,44.0,14.8,70.4,27.6,41.5,13.3,12.3,1.11,1.24,"PSOE",57.5,30.2,39.0,16.8,10.7,769,0],[131,13,"Puente de Vallecas","Entrevías","Periferia Sur-Sureste",38189,63.9,10790,30388,9.49,42.3,18.2,23.9,11.6,73.1,19.7,43.7,13.8,15.2,2.26,2.09,"PSOE",60.0,19.2,45.9,21.5,11.2,114,1],[132,13,"Puente de Vallecas","San Diego","Periferia Sur-Sureste",52473,490.4,10252,28881,7.28,39.4,12.1,38.1,18.8,71.1,22.2,42.3,17.0,11.7,1.49,1.91,"PSOE",58.7,22.8,41.4,23.5,9.7,1660,1],[133,13,"Puente de Vallecas","Palomeras Bajas","Periferia Sur-Sureste",42353,245.7,13967,37176,7.36,44.5,19.8,20.9,22.6,79.2,24.2,37.2,21.1,10.7,1.08,2.15,"PSOE",70.1,22.7,39.2,27.5,8.2,511,1],[134,13,"Puente de Vallecas","Palomeras Sureste","Periferia Sur-Sureste",45181,145.3,13353,35288,7.57,44.3,20.6,18.0,19.0,78.7,24.9,37.6,16.4,13.8,1.86,1.75,"PSOE",67.9,23.2,41.2,22.5,10.7,372,0],[135,13,"Puente de Vallecas","Portazgo","Periferia Sur-Sureste",30438,244.4,11817,31366,8.39,44.2,21.3,22.0,16.4,74.9,24.6,39.4,15.8,13.6,1.64,1.93,"PSOE",63.9,24.5,40.6,22.2,10.4,712,0],[136,13,"Puente de Vallecas","Numancia","Periferia Sur-Sureste",52130,281.9,12136,32287,7.47,43.1,18.8,29.2,20.7,74.8,27.4,37.8,16.7,12.0,1.29,1.69,"PSOE",63.7,27.9,37.6,21.8,10.0,825,1],[141,14,"Moratalaz","Pavones","Periferia Sur-Sureste",9180,90.9,16403,42075,7.03,48.0,28.5,15.7,30.0,79.3,33.6,31.7,15.6,12.4,1.17,1.34,"PP",70.0,33.1,34.3,19.8,10.3,193,0],[142,14,"Moratalaz","Horcajo","Periferia Sur-Sureste",6343,85.0,19542,56430,6.86,43.6,16.6,9.0,47.4,85.5,40.0,24.4,15.9,12.8,1.16,0.73,"PP",76.4,38.6,29.9,17.8,11.0,137,0],[143,14,"Moratalaz","Marroquina","Periferia Sur-Sureste",26225,146.5,20036,48415,6.42,50.5,31.8,9.4,40.5,85.2,42.8,26.3,14.1,11.4,0.69,1.1,"PP",77.4,42.9,28.5,16.2,10.5,470,1],[144,14,"Moratalaz","Media Legua","Periferia Sur-Sureste",17669,176.9,17680,43338,7.38,48.3,29.5,13.8,35.6,81.3,39.8,27.7,14.4,12.6,1.05,1.19,"PP",72.5,40.5,29.0,17.3,11.5,444,0],[145,14,"Moratalaz","Fontarrón","Periferia Sur-Sureste",18057,187.2,13983,35719,6.98,46.0,22.9,19.7,26.7,78.3,31.4,33.5,15.8,13.0,1.33,1.18,"PSOE",67.2,32.1,35.1,19.6,11.1,346,1],[146,14,"Moratalaz","Vinateros","Periferia Sur-Sureste",17251,290.5,15632,37009,5.99,48.5,27.1,16.2,31.7,82.2,36.0,30.0,16.0,11.6,1.07,1.38,"PP",71.8,36.3,33.0,19.0,9.8,571,1],[151,15,"Ciudad Lineal","Ventas","Periferia Este",52738,164.9,15254,37510,5.96,45.7,22.2,22.1,32.8,78.9,36.0,30.2,14.8,12.5,1.25,1.25,"PP",68.3,36.7,32.4,18.1,10.8,531,1],[152,15,"Ciudad Lineal","Pueblo Nuevo","Periferia Este",65843,283.9,14782,38607,6.15,45.4,22.1,22.8,29.4,79.1,36.3,31.5,13.2,12.7,1.1,1.26,"PP",68.4,36.9,33.3,16.7,10.9,1017,1],[153,15,"Ciudad Lineal","Quintana","Periferia Este",26980,373.1,16290,39597,5.79,45.1,21.4,23.6,38.4,79.7,37.9,27.4,15.4,13.1,1.12,1.1,"PP",70.3,38.6,29.7,17.7,11.8,1853,1],[154,15,"Ciudad Lineal","La Concepción","Periferia Este",22633,255.5,19248,44507,5.32,46.0,23.5,17.6,46.0,82.7,42.7,22.7,14.4,14.0,1.06,1.1,"PP",73.1,43.8,25.4,16.9,12.0,1200,0],[155,15,"Ciudad Lineal","San Pascual","Periferia Este",19101,181.4,22329,52645,5.5,47.6,27.7,13.2,48.9,85.1,47.3,21.9,12.7,12.5,0.91,0.88,"PP",76.8,47.6,25.2,14.0,11.2,778,1],[156,15,"Ciudad Lineal","San Juan Bautista","Periferia Este",13264,131.2,28260,71341,4.36,45.0,22.9,13.6,66.8,87.7,55.6,15.6,10.3,13.4,0.66,0.72,"PP",81.6,54.2,19.8,11.5,12.7,600,0],[157,15,"Ciudad Lineal","Colina","Periferia Este",6947,124.1,27706,67412,4.35,44.9,22.4,14.6,65.5,88.1,54.6,16.7,10.0,13.9,0.96,0.69,"PP",81.2,52.6,21.1,11.2,12.8,654,0],[158,15,"Ciudad Lineal","Atalaya","Periferia Este",1688,67.8,33140,86333,3.5,45.3,24.1,12.4,71.0,86.8,67.8,10.6,5.3,12.9,0.38,0.28,"PP",80.4,66.5,14.6,6.4,11.0,245,0],[159,15,"Ciudad Lineal","Costillares","Periferia Este",22574,158.2,29377,79297,3.79,45.8,25.6,7.9,68.3,88.1,63.6,10.5,5.1,16.9,0.78,0.28,"PP",82.0,62.5,12.6,6.0,17.6,509,0],[161,16,"Hortaleza","Palomas","Periferia Norte-Oeste",7127,66.7,34774,98118,3.54,42.5,18.8,11.6,70.6,89.3,64.6,9.8,4.5,16.9,0.46,0.26,"PP",83.8,62.4,12.8,5.4,17.9,183,0],[162,16,"Hortaleza","Piovera","Periferia Norte-Oeste",15460,49.2,34949,98575,3.19,42.7,19.5,18.5,70.2,87.2,61.8,12.2,6.2,15.3,0.63,0.41,"PP",81.4,62.2,14.4,6.8,15.1,125,0],[163,16,"Hortaleza","Canillas","Periferia Norte-Oeste",40574,160.8,19994,49140,5.36,48.4,29.0,13.4,39.8,84.0,43.1,25.4,13.3,12.5,0.95,0.91,"PP",75.9,42.3,28.7,16.1,10.8,599,1],[164,16,"Hortaleza","Pinar del Rey","Periferia Norte-Oeste",53997,202.6,16824,41018,5.9,47.4,26.5,16.4,33.7,81.9,39.3,27.8,12.4,14.1,1.34,1.08,"PP",72.9,40.2,30.0,15.8,11.9,603,1],[165,16,"Hortaleza","Apóstol Santiago","Periferia Norte-Oeste",15744,130.6,18213,47663,6.09,46.1,23.4,13.8,39.0,82.7,42.4,23.4,12.0,15.8,1.49,1.05,"PP",73.2,41.1,26.4,14.6,15.5,219,1],[166,16,"Hortaleza","Valdefuentes","Periferia Norte-Oeste",79368,46.6,25293,71662,3.48,36.8,9.2,14.1,69.6,88.5,55.3,13.0,8.1,18.3,1.21,0.44,"PP",81.1,56.5,16.0,9.8,15.8,106,0],[171,17,"Villaverde","Villaverde Alto - Casco Histórico de Villaverde","Periferia Sur-Sureste",53073,57.4,11511,33273,7.92,41.6,16.2,29.8,16.1,74.6,26.1,41.8,11.9,13.6,1.82,1.36,"PSOE",63.5,27.1,41.6,17.4,11.6,311,1],[172,17,"Villaverde","San Cristóbal","Periferia Sur-Sureste",20325,187.8,8042,28240,8.16,37.0,10.0,44.1,10.9,66.2,19.7,54.9,8.0,11.0,1.7,1.51,"PSOE",50.9,21.7,49.2,15.0,10.9,245,1],[173,17,"Villaverde","Butarque","Periferia Sur-Sureste",23541,36.9,13620,39054,6.15,38.5,10.2,18.8,26.9,81.9,28.9,32.2,15.7,16.0,1.99,1.09,"PSOE",71.2,27.3,36.2,21.1,12.8,52,0],[174,17,"Villaverde","Los Rosales","Periferia Sur-Sureste",40038,259.9,12703,36616,7.18,43.6,18.3,25.8,19.2,78.3,29.2,37.8,13.5,12.9,1.37,1.18,"PSOE",66.9,28.5,39.4,17.8,10.9,636,0],[175,17,"Villaverde","Ángeles","Periferia Sur-Sureste",38918,201.1,13515,35733,6.84,44.4,21.9,23.5,22.8,79.7,32.2,35.2,13.1,13.4,1.37,1.33,"PSOE",69.3,32.8,36.4,17.8,10.9,418,0],[181,18,"Villa de Vallecas","Casco Histórico de Vallecas","Periferia Sur-Sureste",44091,10.2,11951,32330,8.66,41.7,17.0,23.7,16.0,75.7,25.7,37.5,16.2,13.8,1.75,1.72,"PSOE",63.8,25.3,39.4,21.6,11.1,71,1],[182,18,"Villa de Vallecas","Santa Eugenia","Periferia Sur-Sureste",24005,115.4,17041,44771,6.96,48.1,29.4,12.8,28.5,84.3,36.4,29.7,13.3,14.4,1.18,1.13,"PP",75.6,36.0,33.0,17.5,11.6,252,1],[183,18,"Villa de Vallecas","Ensanche de Vallecas","Periferia Sur-Sureste",61407,96.8,16757,42838,5.55,36.8,7.0,16.0,43.3,84.4,33.1,25.5,16.9,16.9,1.91,1.23,"PP",73.9,32.2,28.8,23.1,13.2,145,0],[191,19,"Vicálvaro","Casco Histórico de Vicálvaro","Periferia Este",37469,17.4,12291,32707,7.81,43.9,19.9,24.5,18.2,75.4,31.2,34.9,12.7,14.7,1.82,1.11,"PSOE",64.2,30.8,37.7,17.2,11.9,56,1],[192,19,"Vicálvaro","Valdebernardo","Periferia Este",17310,67.7,17593,49196,7.73,45.7,20.4,11.0,36.5,85.3,32.2,30.5,19.3,11.2,1.0,1.32,"PP",76.4,29.9,35.3,22.9,9.8,133,0],[193,19,"Vicálvaro","Valderrivas","Periferia Este",17885,278.1,18168,50969,4.48,40.4,9.1,5.4,44.9,90.0,39.4,24.2,16.5,12.8,1.23,0.98,"PP",81.5,37.6,28.8,19.9,11.0,163,0],[194,19,"Vicálvaro","El Cañaveral","Periferia Este",27707,26.2,19187,49613,3.49,32.4,4.2,14.9,51.7,88.4,38.8,19.3,12.4,21.2,2.7,0.85,"PP",79.9,40.6,21.8,19.4,15.4,25,0],[201,20,"San Blas - Canillejas","Simancas","Periferia Este",31303,137.5,15675,40528,6.26,42.6,16.3,25.2,33.0,78.8,36.2,29.4,13.2,14.9,1.59,1.05,"PP",66.8,36.9,31.3,17.4,12.2,1125,1],[202,20,"San Blas - Canillejas","Hellín","Periferia Este",10401,188.9,11986,31930,7.74,43.4,19.7,23.5,19.4,75.6,27.3,36.9,14.3,14.1,1.73,1.69,"PSOE",64.1,26.4,39.2,20.5,11.1,162,1],[203,20,"San Blas - Canillejas","Amposta","Periferia Este",10475,282.9,10787,29558,9.05,41.6,16.6,30.2,15.7,70.7,26.1,40.5,11.5,15.0,1.98,1.52,"PSOE",57.8,26.9,40.0,17.8,12.4,578,1],[204,20,"San Blas - Canillejas","Arcos","Periferia Este",26523,203.2,14493,39733,6.61,43.4,17.8,16.7,25.3,79.7,32.2,31.8,13.4,14.8,1.41,1.17,"PP",68.5,32.2,34.9,18.4,12.2,301,1],[205,20,"San Blas - Canillejas","Rosas","Periferia Este",30338,32.6,19981,54543,4.97,45.9,20.2,7.6,41.6,87.7,41.1,24.4,15.9,12.0,1.05,0.96,"PP",79.3,39.3,29.6,18.4,10.5,99,0],[206,20,"San Blas - Canillejas","Rejas","Periferia Este",18731,37.3,19155,48981,4.83,40.9,13.5,21.9,47.9,82.4,45.0,20.5,10.6,17.6,1.6,0.82,"PP",73.3,45.7,23.5,14.9,13.7,196,0],[207,20,"San Blas - Canillejas","Canillejas","Periferia Este",30854,193.1,15070,39548,6.47,45.4,23.4,22.8,27.0,79.2,38.1,29.6,11.7,14.6,1.35,1.14,"PP",69.2,38.5,31.4,15.9,12.2,626,1],[208,20,"San Blas - Canillejas","El Salvador","Periferia Este",11617,61.8,26077,66674,5.1,47.7,26.8,11.9,53.7,87.2,48.0,21.5,11.5,13.6,0.65,0.94,"PP",80.0,48.0,24.9,12.9,12.5,178,0],[211,21,"Barajas","Alameda de Osuna","Periferia Norte-Oeste",20087,98.9,24417,64316,4.4,47.2,27.6,8.0,56.6,88.2,50.3,19.5,11.6,13.4,0.88,0.68,"PP",81.7,50.2,22.8,13.1,12.1,209,0],[212,21,"Barajas","Aeropuerto","Periferia Norte-Oeste",1988,0.7,12420,33236,5.73,41.3,15.1,26.8,17.6,72.2,28.4,30.8,10.3,22.9,2.69,1.99,"PSOE",61.2,30.0,33.9,13.8,20.0,28,0],[213,21,"Barajas","Casco Histórico de Barajas","Periferia Norte-Oeste",8979,163.4,15952,37694,4.67,43.7,19.3,26.9,28.4,78.7,36.1,27.4,11.6,17.7,2.22,1.11,"PP",69.9,38.8,28.7,14.4,15.4,783,1],[214,21,"Barajas","Timón","Periferia Norte-Oeste",12563,26.2,19498,51725,4.56,41.5,14.4,11.1,42.8,85.0,41.5,22.9,13.1,15.7,1.3,1.01,"PP",76.0,40.8,26.2,16.7,13.8,78,0],[215,21,"Barajas","Corralejos","Periferia Norte-Oeste",7699,16.5,29312,81929,3.57,41.7,13.3,7.8,68.7,88.8,58.7,13.0,7.5,15.0,1.15,0.49,"PP",80.8,58.2,15.9,9.5,14.6,94,0]]};
 
     const CORONA_COLOR = {
       "Almendra Central (M-30)": "var(--chart-1)",
@@ -342,6 +379,7 @@
     };
 
     const fmtNum = (n, dec = 0) => Number(n).toLocaleString("es-ES", { minimumFractionDigits: dec, maximumFractionDigits: dec });
+    const fmtSigned = (n, dec = 1) => (n > 0 ? "+" : n < 0 ? "−" : "") + fmtNum(Math.abs(n), dec);
 
     // Pestañas
     const tabBtns = document.querySelectorAll(".tab-btn");
@@ -362,42 +400,63 @@
     });
 
     // TAB 1: Distritos
-    const METRIC_META = {
-      6: { unit: " €", dec: 0 },
-      7: { unit: " €", dec: 0 },
-      5: { unit: " hab/ha", dec: 1 },
-      8: { unit: " %", dec: 2 },
-      9: { unit: " %", dec: 1 },
-      10: { unit: " %", dec: 1 },
-      11: { unit: " %", dec: 1 },
-      17: { unit: " %", dec: 1 },
-      18: { unit: " %", dec: 1 },
-      19: { unit: " %", dec: 1 },
-      14: { unit: "", dec: 2 },
-      12: { unit: " años", dec: 1 }
+    let distElec = "2026";
+    const DIST_METRICS = {
+      6: { fn: r => r[6], unit: " €", dec: 0 },
+      7: { fn: r => r[7], unit: " €", dec: 0 },
+      5: { fn: r => r[5], unit: " hab/ha", dec: 1 },
+      8: { fn: r => r[8], unit: " %", dec: 2 },
+      9: { fn: r => r[9], unit: " %", dec: 1 },
+      10: { fn: r => r[10], unit: " %", dec: 1 },
+      11: { fn: r => r[11], unit: " %", dec: 1 },
+      12: { fn: r => r[12], unit: " años", dec: 1, base: 78 },
+      14: { fn: r => r[14], unit: "", dec: 2 },
+      16: { fn: r => r[16], unit: " %", dec: 1 },
+      17: { fn: r => r[17], unit: " %", dec: 1 },
+      18: { fn: r => r[18], unit: " %", dec: 1 },
+      19: { fn: r => r[19], unit: " %", dec: 1 },
+      20: { fn: r => r[20], unit: " %", dec: 1 },
+      21: { fn: r => r[21], unit: " %", dec: 2 },
+      24: { fn: r => r[24], unit: " %", dec: 1 },
+      25: { fn: r => r[25], unit: " %", dec: 1 },
+      26: { fn: r => r[26], unit: " %", dec: 1 },
+      27: { fn: r => r[27], unit: " %", dec: 1 },
+      d_part: { fn: r => +(r[16] - r[23]).toFixed(1), unit: " pts", dec: 1, signed: true },
+      d_vox: { fn: r => +(r[20] - r[27]).toFixed(1), unit: " pts", dec: 1, signed: true }
     };
 
     function renderDistritos() {
-      const idx = Number(document.getElementById("dist-metric").value);
+      const mKey = document.getElementById("dist-metric").value;
       const corona = document.getElementById("dist-corona").value;
-      const meta = METRIC_META[idx];
-      const list = DATA.d.filter(r => corona === "ALL" || r[2] === corona).slice().sort((a, b) => b[idx] - a[idx]);
-      const maxVal = Math.max(...list.map(r => r[idx]));
-      const minVal = idx === 12 ? 78 : 0;
+      const meta = DIST_METRICS[mKey];
+      const list = DATA.d.filter(r => corona === "ALL" || r[2] === corona).slice().sort((a, b) => meta.fn(b) - meta.fn(a));
+      const vals = list.map(meta.fn);
+      const maxVal = Math.max(...vals, 0.1);
+      const minVal = meta.base ?? Math.min(0, ...vals);
 
       document.getElementById("dist-bars").innerHTML = list.map(r => {
-        const pct = Math.max(2, ((r[idx] - minVal) / (maxVal - minVal)) * 100);
+        const v = meta.fn(r);
+        const pct = Math.max(2, ((v - minVal) / (maxVal - minVal || 1)) * 100);
+        const labelVal = meta.signed ? fmtSigned(v, meta.dec) + meta.unit : fmtNum(v, meta.dec) + meta.unit;
         return `
           <div class="bar-row">
             <div class="bar-label" title="${r[1]}">${String(r[0]).padStart(2, "0")} · ${r[1]}</div>
             <div class="bar-track">
               <div class="bar-fill" style="width:${pct.toFixed(1)}%; background:${CORONA_COLOR[r[2]]};"></div>
             </div>
-            <div class="bar-val">${fmtNum(r[idx], meta.dec)}${meta.unit}</div>
+            <div class="bar-val">${labelVal}</div>
           </div>`;
       }).join("");
 
-      document.getElementById("dist-table-body").innerHTML = list.map(r => `
+      document.getElementById("dist-vote-hdr").textContent = distElec === "2026"
+        ? "29-N 2026 (PP / PSOE / VOX / FA)"
+        : "23-J 2023 (PP / PSOE / VOX / SUM)";
+      document.getElementById("dist-table-body").innerHTML = list.map(r => {
+        const part = distElec === "2026" ? r[16] : r[23];
+        const vStr = distElec === "2026"
+          ? `${r[17]} / ${r[18]} / ${r[20]} / ${r[19]}`
+          : `${r[24]} / ${r[25]} / ${r[27]} / ${r[26]}`;
+        return `
         <tr>
           <td style="font-weight:700; white-space:nowrap;">${String(r[0]).padStart(2, "0")} ${r[1]}</td>
           <td class="muted" style="white-space:nowrap;">${r[2].replace("Almendra Central (M-30)", "Almendra").replace("Periferia ", "")}</td>
@@ -406,26 +465,65 @@
           <td class="num"><strong>${fmtNum(r[6])} €</strong></td>
           <td class="num">${fmtNum(r[8], 2)} %</td>
           <td class="num">${fmtNum(r[9], 1)} %</td>
-          <td class="num">${fmtNum(r[10], 1)} %</td>
           <td class="num">${fmtNum(r[14], 2)}</td>
-          <td class="num"><strong>${r[15]}</strong> ${fmtNum(r[16], 1)}% <span class="muted">(${fmtNum(r[17], 1)}%)</span></td>
-        </tr>`).join("");
+          <td class="num">${fmtNum(part, 1)} %</td>
+          <td class="num mono">${vStr}</td>
+        </tr>`;
+      }).join("");
     }
     document.getElementById("dist-metric").addEventListener("change", renderDistritos);
     document.getElementById("dist-corona").addEventListener("change", renderDistritos);
+    document.querySelectorAll(".dist-elec-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        distElec = btn.dataset.elec;
+        document.querySelectorAll(".dist-elec-btn").forEach(b => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+        renderDistritos();
+      });
+    });
 
-    // TAB 2: Scatter 131 barrios
-    const SCATTER_PRESETS = {
-      renta_pp: { xIdx: 7, yIdx: 15, xLab: "Renta disponible / persona (€)", yLab: "% Voto PP (Generales 23-J)", cap: "Correlación r = +0,927 (ρ = +0,919). Ajuste casi lineal a lo largo de los 131 barrios; destaca la anomalía de Campamento (renta 14.656 €, PP 44,3 %)." },
-      renta_psoe: { xIdx: 7, yIdx: 16, xLab: "Renta disponible / persona (€)", yLab: "% Voto PSOE (Generales 23-J)", cap: "Correlación r = −0,936 (ρ = −0,949). Relación inversa casi especular: de San Cristóbal (49,2 %) y Entrevías (45,9 %) a Valdemarín (5,2 %)." },
-      renta_part: { xIdx: 7, yIdx: 14, xLab: "Renta disponible / persona (€)", yLab: "Participación electoral 23-J (%)", cap: "Correlación r = +0,876 (ρ = +0,917). Brecha de participación de 35,8 puntos entre San Cristóbal (50,9 %) y Valdemarín (86,7 %)." },
-      dens_loc: { xIdx: 6, yIdx: 20, xLab: "Densidad de población (hab/ha)", yLab: "Locales abiertos / km² (2026)", cap: "Correlación Spearman ρ = +0,841 (r = +0,598). La ciudad compacta sostiene la malla comercial a pie de calle frente a los desarrollos de baja densidad." },
-      dens_renta: { xIdx: 6, yIdx: 7, xLab: "Densidad de población (hab/ha)", yLab: "Renta disponible / persona (€)", cap: "Correlación casi nula (r = −0,117). Conviven barrios hiperdensos populares (San Diego, Berruguete) e hiperdensos acomodados (Gaztambide, Ibiza, Lista)." },
-      dens_vox: { xIdx: 6, yIdx: 18, xLab: "Densidad de población (hab/ha)", yLab: "% Voto VOX (Generales 23-J)", cap: "Correlación parcial controlando por renta r = −0,415. A igual nivel de renta, los barrios de baja densidad (PAU, chalets, colonias) votan más a VOX." },
-      dens_salf: { xIdx: 6, yIdx: 19, xLab: "Densidad de población (hab/ha)", yLab: "% Voto SALF (Europeas 9-J 2024)", cap: "Correlación parcial controlando por renta r = −0,529. Máximos en barrios dispersos y PAU jóvenes (Aeropuerto 11,2 %, El Cañaveral 10,2 %, El Pardo 8,8 %)." }
+    // TAB 2: Dispersión 131 barrios (29-N 2026, 23-J 2023 y Cambio 2026−2023)
+    const SCATTER_MODES = {
+      "2026": [
+        { id: "r_pp26", label: "Renta disp. (€) vs. % PP 29-N (r = +0,943)", xFn: r => r[7], yFn: r => r[15], xLab: "Renta disponible / persona (€)", yLab: "% Voto PP (Generales 29-N 2026)", cap: "Correlación r = +0,943 (ρ = +0,939). Aún más estrecha que en 2023 (+0,927): de 19,7 % en San Cristóbal y Entrevías al 70,2 % en Fuentelarreina." },
+        { id: "r_psoe26", label: "Renta disp. (€) vs. % PSOE 29-N (r = −0,941)", xFn: r => r[7], yFn: r => r[16], xLab: "Renta disponible / persona (€)", yLab: "% Voto PSOE (Generales 29-N 2026)", cap: "Correlación r = −0,941 (ρ = −0,962). Máximo histórico en San Cristóbal (54,9 %, +5,7 pts sobre 2023) frente al 4,5 % en Valdemarín." },
+        { id: "r_vox26", label: "Renta disp. (€) vs. % VOX 29-N (r = +0,319)", xFn: r => r[7], yFn: r => r[18], xLab: "Renta disponible / persona (€)", yLab: "% Voto VOX (Generales 29-N 2026)", cap: "Correlación r = +0,319 (frente a +0,567 en 2023): VOX avanzó con fuerza en barrios populares y PAU jóvenes (El Cañaveral 21,2 %, Entrevías 15,2 %)." },
+        { id: "r_fa26", label: "Renta disp. (€) vs. % Frente Amplio 29-N (r = −0,568)", xFn: r => r[7], yFn: r => r[17], xLab: "Renta disponible / persona (€)", yLab: "% Voto Frente Amplio (Generales 29-N 2026)", cap: "Correlación r = −0,568. Picos en barrios urbanos densos de renta media-baja y media: Embajadores (31,8 %, ganador del barrio), Chopera (24,1 %), Palacio (23,6 %)." },
+        { id: "r_part26", label: "Renta disp. (€) vs. Participación 29-N % (r = +0,782)", xFn: r => r[7], yFn: r => r[14], xLab: "Renta disponible / persona (€)", yLab: "Participación 29-N 2026 (%)", cap: "Correlación r = +0,782 (ρ = +0,821). De San Cristóbal (66,2 %, +15,3 pts) a Valderrivas (90,0 %) y Valdemarín (89,9 %)." },
+        { id: "r_salf26", label: "Renta disp. (€) vs. % SALF 29-N (r = −0,714)", xFn: r => r[7], yFn: r => r[19], xLab: "Renta disponible / persona (€)", yLab: "% Voto SALF (Generales 29-N 2026)", cap: "Giro completo respecto a las europeas de 2024: el 29-N 2026 SALF correlacionó en negativo con la renta (r = −0,714, ρ = −0,818; máx. 2,7 % en El Cañaveral y Aeropuerto)." },
+        { id: "d_vox26", label: "Densidad (hab/ha) vs. % VOX 29-N (r parcial = −0,495)", xFn: r => r[6], yFn: r => r[18], xLab: "Densidad de población (hab/ha)", yLab: "% Voto VOX (Generales 29-N 2026)", cap: "Efecto morfología urbana puro (r bruto = −0,503; r parcial | renta = −0,495): a igual renta, los barrios de baja densidad votan mucho más a VOX." },
+        { id: "d_loc", label: "Densidad (hab/ha) vs. Locales abiertos / km² (ρ = +0,841)", xFn: r => r[6], yFn: r => r[27], xLab: "Densidad de población (hab/ha)", yLab: "Locales abiertos / km² (2026)", cap: "Correlación Spearman ρ = +0,841 (r = +0,598). La ciudad compacta sostiene la malla comercial a pie de calle frente a los desarrollos de baja densidad." },
+        { id: "d_renta", label: "Densidad (hab/ha) vs. Renta disp. € (r = −0,117)", xFn: r => r[6], yFn: r => r[7], xLab: "Densidad de población (hab/ha)", yLab: "Renta disponible / persona (€)", cap: "Correlación casi nula (r = −0,117). Conviven barrios hiperdensos populares (San Diego, Berruguete) e hiperdensos acomodados (Gaztambide, Ibiza, Lista)." }
+      ],
+      "2023": [
+        { id: "r_pp23", label: "Renta disp. (€) vs. % PP 23-J (r = +0,927)", xFn: r => r[7], yFn: r => r[23], xLab: "Renta disponible / persona (€)", yLab: "% Voto PP (Generales 23-J 2023)", cap: "Correlación r = +0,927 en las generales de julio de 2023 (de Entrevías 19,2 % a Valdemarín 69,9 %)." },
+        { id: "r_psoe23", label: "Renta disp. (€) vs. % PSOE 23-J (r = −0,936)", xFn: r => r[7], yFn: r => r[24], xLab: "Renta disponible / persona (€)", yLab: "% Voto PSOE (Generales 23-J 2023)", cap: "Correlación r = −0,936 en julio de 2023 (de San Cristóbal 49,2 % a Valdemarín 5,2 %)." },
+        { id: "r_vox23", label: "Renta disp. (€) vs. % VOX 23-J (r = +0,567)", xFn: r => r[7], yFn: r => r[26], xLab: "Renta disponible / persona (€)", yLab: "% Voto VOX (Generales 23-J 2023)", cap: "En 2023 VOX mostraba una correlación mucho más positiva con la renta (+0,567) antes del avance de 2026 en barrios populares." },
+        { id: "r_sum23", label: "Renta disp. (€) vs. % Sumar 23-J (r = −0,708)", xFn: r => r[7], yFn: r => r[25], xLab: "Renta disponible / persona (€)", yLab: "% Voto Sumar (Generales 23-J 2023)", cap: "Correlación r = −0,708 en julio de 2023 (máximo del 38,1 % en Embajadores y 27,5 % en Palomeras Bajas)." },
+        { id: "r_part23", label: "Renta disp. (€) vs. Participación 23-J % (r = +0,876)", xFn: r => r[7], yFn: r => r[22], xLab: "Renta disponible / persona (€)", yLab: "Participación 23-J 2023 (%)", cap: "En 2023 la brecha de participación por renta era mucho mayor: de San Cristóbal (50,9 %) a Valdemarín (86,7 %)." }
+      ],
+      "delta": [
+        { id: "r_dvox", label: "Renta disp. (€) vs. Δ VOX 2026−2023 (r = −0,664)", xFn: r => r[7], yFn: r => +(r[18] - r[26]).toFixed(2), xLab: "Renta disponible / persona (€)", yLab: "Variación VOX: 29-N 2026 − 23-J 2023 (pts)", zeroLine: true, cap: "Hallazgo clave del 29-N (r = −0,664): VOX creció sobre todo en barrios de menor renta y PAU jóvenes (El Cañaveral +5,8 pts, Entrevías +4,0 pts) y cayó en los más ricos (El Viso −2,0 pts)." },
+        { id: "r_dpart", label: "Renta disp. (€) vs. Δ Participación 2026−2023 (r = −0,932)", xFn: r => r[7], yFn: r => +(r[14] - r[22]).toFixed(2), xLab: "Renta disponible / persona (€)", yLab: "Variación Participación: 29-N − 23-J (pts)", cap: "Ajuste casi perfecto (r = −0,932): el mayor salto de movilización ocurrió en los barrios más modestos (San Cristóbal +15,3 pts, Entrevías +13,1 pts) frente a Recoletos (+3,0 pts)." },
+        { id: "r_dpp", label: "Renta disp. (€) vs. Δ PP 2026−2023 (r = +0,478)", xFn: r => r[7], yFn: r => +(r[15] - r[23]).toFixed(2), xLab: "Renta disponible / persona (€)", yLab: "Variación PP: 29-N 2026 − 23-J 2023 (pts)", zeroLine: true, cap: "El PP ganó décimas en los barrios de mayor renta (Q3–Q5) y retrocedió ligeramente en barrios del sur (Vista Alegre −2,7 pts, Moscardó −2,8 pts)." },
+        { id: "r_dpsoe", label: "Renta disp. (€) vs. Δ PSOE 2026−2023 (r = −0,359)", xFn: r => r[7], yFn: r => +(r[16] - r[24]).toFixed(2), xLab: "Renta disponible / persona (€)", yLab: "Variación PSOE: 29-N 2026 − 23-J 2023 (pts)", zeroLine: true, cap: "El PSOE resistió mejor en los barrios más modestos (subiendo +5,7 pts en San Cristóbal y +2,3 pts en Vista Alegre) y cayó más en renta media-alta (Q3–Q4)." }
+      ]
     };
 
+    let scMode = "2026";
     let scatterPoints = [];
+    function populateScatterPresets() {
+      const sel = document.getElementById("scatter-preset");
+      sel.innerHTML = SCATTER_MODES[scMode].map((p, i) => `<option value="${i}">${p.label}</option>`).join("");
+    }
+    document.querySelectorAll(".sc-mode-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        scMode = btn.dataset.mode;
+        document.querySelectorAll(".sc-mode-btn").forEach(b => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+        populateScatterPresets();
+        drawScatter();
+      });
+    });
+
     function getThemeColor(varName, fallback) {
       return getComputedStyle(document.documentElement).getPropertyValue(varName).trim() || fallback;
     }
@@ -442,8 +540,8 @@
       const ctx = canvas.getContext("2d");
       ctx.scale(dpr, dpr);
 
-      const presetKey = document.getElementById("scatter-preset").value;
-      const preset = SCATTER_PRESETS[presetKey];
+      const presetIdx = Number(document.getElementById("scatter-preset").value) || 0;
+      const preset = SCATTER_MODES[scMode][presetIdx];
       const hlMarg = document.getElementById("highlight-margenes").checked;
       document.getElementById("scatter-caption").textContent = preset.cap;
 
@@ -451,12 +549,14 @@
       const plotW = W - pad.l - pad.r;
       const plotH = H - pad.t - pad.b;
 
-      const xs = DATA.b.map(r => r[preset.xIdx]);
-      const ys = DATA.b.map(r => r[preset.yIdx]);
+      const xs = DATA.b.map(preset.xFn);
+      const ys = DATA.b.map(preset.yFn);
       const xMin = 0;
       const xMax = Math.max(...xs) * 1.06;
-      const yMin = 0;
-      const yMax = Math.max(...ys) * 1.08;
+      const rawYMin = Math.min(...ys);
+      const rawYMax = Math.max(...ys);
+      const yMin = rawYMin < 0 ? Math.floor(rawYMin - 0.8) : 0;
+      const yMax = rawYMax > 0 ? rawYMax * 1.08 : 1;
 
       const fg = getThemeColor("--ink", "#1C1B19");
       const muted = getThemeColor("--muted", "#6E685F");
@@ -484,7 +584,16 @@
         const py = pad.t + plotH - (i / 4) * plotH;
         ctx.beginPath(); ctx.moveTo(pad.l, py); ctx.lineTo(W - pad.r, py); ctx.stroke();
         ctx.textAlign = "right"; ctx.textBaseline = "middle";
-        ctx.fillText(fmtNum(yv, yMax < 25 ? 1 : 0), pad.l - 8, py);
+        ctx.fillText(fmtNum(yv, (yMax - yMin) < 15 ? 1 : 0), pad.l - 8, py);
+      }
+      if (preset.zeroLine && yMin < 0 && yMax > 0) {
+        const py0 = pad.t + plotH - ((0 - yMin) / (yMax - yMin)) * plotH;
+        ctx.save();
+        ctx.strokeStyle = fg;
+        ctx.setLineDash([4, 4]);
+        ctx.globalAlpha = 0.5;
+        ctx.beginPath(); ctx.moveTo(pad.l, py0); ctx.lineTo(W - pad.r, py0); ctx.stroke();
+        ctx.restore();
       }
       for (let i = 0; i <= 4; i++) {
         const xv = xMin + (xMax - xMin) * (i / 4);
@@ -505,12 +614,12 @@
       ctx.restore();
 
       scatterPoints = [];
-      const sortedPts = DATA.b.slice().sort((a, b) => a[21] - b[21]);
+      const sortedPts = DATA.b.slice().sort((a, b) => a[28] - b[28]);
       for (const r of sortedPts) {
-        const px = pad.l + ((r[preset.xIdx] - xMin) / (xMax - xMin)) * plotW;
-        const py = pad.t + plotH - ((r[preset.yIdx] - yMin) / (yMax - yMin)) * plotH;
-        const rad = Math.max(3.8, Math.min(10, Math.sqrt(r[5]) / 26));
-        const isM = r[21] === 1;
+        const px = pad.l + ((preset.xFn(r) - xMin) / (xMax - xMin)) * plotW;
+        const py = pad.t + plotH - ((preset.yFn(r) - yMin) / (yMax - yMin)) * plotH;
+        const rad = Math.max(3.5, Math.min(10, Math.sqrt(r[5]) / 26));
+        const isM = r[28] === 1;
         scatterPoints.push({ px, py, rad, r });
 
         ctx.beginPath();
@@ -546,20 +655,22 @@
       }
       if (!hit) { tooltip.classList.add("hidden"); return; }
       const r = hit.r;
+      const dvox = +(r[18] - r[26]).toFixed(1);
+      const dpart = +(r[14] - r[22]).toFixed(1);
       tooltip.innerHTML = `
-        <div style="font-weight:700; color:#FAF8F4;">${r[3]} ${r[21] ? '<span style="color:#D46A4E;">· Márgenes</span>' : ''}</div>
-        <div style="color:#BDB6AA;">${r[2]} · ${fmtNum(r[5])} hab.</div>
+        <div style="font-weight:700; color:#FAF8F4;">${r[3]} ${r[28] ? '<span style="color:#D46A4E;">· Márgenes</span>' : ''}</div>
+        <div style="color:#BDB6AA;">${r[2]} · ${fmtNum(r[5])} hab. · Renta ${fmtNum(r[7])} €</div>
         <div class="tooltip-grid">
-          <span style="color:#BDB6AA;">Renta/p:</span><span style="text-align:right; font-weight:700;">${fmtNum(r[7])} €</span>
-          <span style="color:#BDB6AA;">Densidad:</span><span style="text-align:right;">${fmtNum(r[6], 1)} hab/ha</span>
-          <span style="color:#BDB6AA;">Paro feb.26:</span><span style="text-align:right;">${fmtNum(r[9], 2)} %</span>
-          <span style="color:#BDB6AA;">Locales/km²:</span><span style="text-align:right;">${fmtNum(r[20])}</span>
-          <span style="color:#BDB6AA;">23-J PP/PSOE:</span><span style="text-align:right;">${r[15]}% / ${r[16]}%</span>
-          <span style="color:#BDB6AA;">SUM/VOX/SALF:</span><span style="text-align:right;">${r[17]}% / ${r[18]}% / ${r[19]}%</span>
+          <span style="color:#FAF8F4; font-weight:700;">29-N 2026 (Part.):</span><span style="text-align:right; font-weight:700;">${r[14]}% (${fmtSigned(dpart, 1)})</span>
+          <span style="color:#BDB6AA;">PP / PSOE:</span><span style="text-align:right;">${r[15]}% / ${r[16]}%</span>
+          <span style="color:#BDB6AA;">VOX / FA / SALF:</span><span style="text-align:right;">${r[18]}% / ${r[17]}% / ${r[19]}%</span>
+          <span style="color:#BDB6AA;">23-J (PP/PS/VX/SM):</span><span style="text-align:right; color:#BDB6AA;">${r[23]}/${r[24]}/${r[26]}/${r[25]}</span>
+          <span style="color:#BDB6AA;">ΔVOX 26−23:</span><span style="text-align:right; font-weight:700;">${fmtSigned(dvox, 1)} pts</span>
+          <span style="color:#BDB6AA;">Densidad / Loc.:</span><span style="text-align:right; color:#BDB6AA;">${fmtNum(r[6], 1)}/ha · ${fmtNum(r[27])}/km²</span>
         </div>`;
       tooltip.classList.remove("hidden");
-      const tx = Math.min(window.innerWidth - 280, e.clientX + 14);
-      const ty = Math.max(12, e.clientY - 76);
+      const tx = Math.min(window.innerWidth - 285, e.clientX + 14);
+      const ty = Math.max(12, e.clientY - 88);
       tooltip.style.left = tx + "px";
       tooltip.style.top = ty + "px";
     }
@@ -571,6 +682,55 @@
     window.addEventListener("resize", drawScatter);
 
     // TAB 3: Salarios, Intradistrito, Quintiles
+    let qElec = "2026";
+    function renderQuintiles() {
+      const q26 = [
+        { q: "Q1 (8.042–13.620 €)", pob: "821.584 hab.", part: 75.7, dpart: "+11,7", pp: 27.9, psoe: 37.6, vox: 13.4, dvox: "+2,2", izq2: 14.6, salf: 1.56 },
+        { q: "Q2 (13.967–16.824 €)", pob: "919.800 hab.", part: 80.2, dpart: "+10,0", pp: 35.0, psoe: 30.0, vox: 13.1, dvox: "+1,8", izq2: 15.6, salf: 1.24 },
+        { q: "Q3 (17.041–22.816 €)", pob: "672.084 hab.", part: 84.0, dpart: "+8,5", pp: 40.1, psoe: 24.7, vox: 13.1, dvox: "+1,8", izq2: 15.9, salf: 1.07 },
+        { q: "Q4 (23.449–27.706 €)", pob: "654.638 hab.", part: 86.1, dpart: "+6,8", pp: 49.4, psoe: 18.7, vox: 13.6, dvox: "+0,8", izq2: 12.9, salf: 0.80 },
+        { q: "Q5 (28.051–36.918 €)", pob: "473.779 hab.", part: 86.4, dpart: "+5,5", pp: 60.4, psoe: 12.3, vox: 16.2, dvox: "−0,1", izq2: 6.9, salf: 0.65 }
+      ];
+      const q23 = [
+        { q: "Q1 (8.042–13.620 €)", pob: "821.584 hab.", part: 64.0, pp: 28.3, psoe: 38.5, vox: 11.2, izq2: 19.7 },
+        { q: "Q2 (13.967–16.824 €)", pob: "919.800 hab.", part: 70.2, pp: 35.5, psoe: 31.8, vox: 11.4, izq2: 19.1 },
+        { q: "Q3 (17.041–22.816 €)", pob: "672.084 hab.", part: 75.5, pp: 39.6, psoe: 27.6, vox: 11.3, izq2: 19.4 },
+        { q: "Q4 (23.449–27.706 €)", pob: "654.638 hab.", part: 79.3, pp: 49.0, psoe: 21.9, vox: 12.8, izq2: 14.5 },
+        { q: "Q5 (28.051–36.918 €)", pob: "473.779 hab.", part: 81.0, pp: 59.5, psoe: 14.6, vox: 16.3, izq2: 8.1 }
+      ];
+      const list = qElec === "2026" ? q26 : q23;
+      const izq2Lbl = qElec === "2026" ? "Frente Amplio" : "Sumar";
+      document.getElementById("quintil-bars").innerHTML = `
+        <div class="atlas-legend mb-1">
+          <span class="legend-item"><span class="legend-swatch" style="background:var(--chart-1)"></span>PP</span>
+          <span class="legend-item"><span class="legend-swatch" style="background:var(--chart-4)"></span>PSOE</span>
+          <span class="legend-item"><span class="legend-swatch" style="background:var(--chart-2)"></span>VOX</span>
+          <span class="legend-item"><span class="legend-swatch" style="background:var(--chart-5)"></span>${izq2Lbl}</span>
+        </div>` + list.map(x => `
+        <div style="display:grid; gap:0.3rem; font-size:0.82rem;">
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.5rem;">
+            <span><strong>${x.q}</strong> <span class="muted">· ${x.pob}</span></span>
+            <span class="muted">
+              Part. <strong>${fmtNum(x.part, 1)}%</strong>${x.dpart ? ` (${x.dpart})` : ""}
+              ${x.dvox ? ` · ΔVOX <strong>${x.dvox}</strong> · SALF ${fmtNum(x.salf, 2)}%` : ""}
+            </span>
+          </div>
+          <div class="stacked-bar">
+            <div class="stacked-seg" style="width:${x.pp}%; background:var(--chart-1);" title="PP ${x.pp}%">${x.pp >= 14 ? x.pp + '%' : ''}</div>
+            <div class="stacked-seg" style="width:${x.psoe}%; background:var(--chart-4);" title="PSOE ${x.psoe}%">${x.psoe >= 12 ? x.psoe + '%' : ''}</div>
+            <div class="stacked-seg" style="width:${x.vox}%; background:var(--chart-2);" title="VOX ${x.vox}%">${x.vox >= 10 ? x.vox + '%' : ''}</div>
+            <div class="stacked-seg" style="width:${x.izq2}%; background:var(--chart-5);" title="${izq2Lbl} ${x.izq2}%">${x.izq2 >= 10 ? x.izq2 + '%' : ''}</div>
+          </div>
+        </div>`).join("");
+    }
+    document.querySelectorAll(".q-elec-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        qElec = btn.dataset.qelec;
+        document.querySelectorAll(".q-elec-btn").forEach(b => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+        renderQuintiles();
+      });
+    });
+
     function renderSalariosTab() {
       const salData = [
         ["P10 (10 % menor salario)", 13728, "var(--chart-4)"],
@@ -610,35 +770,10 @@
           </div>
         </div>`).join("");
 
-      const quintiles = [
-        { q: "Q1 (8.042–13.620 €)", pob: "821.584 hab.", part: 64.0, pp: 28.3, psoe: 38.5, sum: 19.7, vox: 11.2, paro: 7.42 },
-        { q: "Q2 (13.967–16.824 €)", pob: "919.800 hab.", part: 70.2, pp: 35.5, psoe: 31.8, sum: 19.1, vox: 11.4, paro: 6.10 },
-        { q: "Q3 (17.041–22.816 €)", pob: "672.084 hab.", part: 75.5, pp: 39.6, psoe: 27.6, sum: 19.4, vox: 11.3, paro: 5.23 },
-        { q: "Q4 (23.449–27.706 €)", pob: "654.638 hab.", part: 79.3, pp: 49.0, psoe: 21.9, sum: 14.5, vox: 12.8, paro: 4.18 },
-        { q: "Q5 (28.051–36.918 €)", pob: "473.779 hab.", part: 81.0, pp: 59.5, psoe: 14.6, sum: 8.1, vox: 16.3, paro: 3.31 }
-      ];
-      document.getElementById("quintil-bars").innerHTML = `
-        <div class="atlas-legend mb-1">
-          <span class="legend-item"><span class="legend-swatch" style="background:var(--chart-1)"></span>PP</span>
-          <span class="legend-item"><span class="legend-swatch" style="background:var(--chart-4)"></span>PSOE</span>
-          <span class="legend-item"><span class="legend-swatch" style="background:var(--chart-5)"></span>Sumar</span>
-          <span class="legend-item"><span class="legend-swatch" style="background:var(--chart-2)"></span>VOX</span>
-        </div>` + quintiles.map(x => `
-        <div style="display:grid; gap:0.3rem; font-size:0.82rem;">
-          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.5rem;">
-            <span><strong>${x.q}</strong> <span class="muted">· ${x.pob}</span></span>
-            <span class="muted">Paro ${fmtNum(x.paro, 2)}% · Part. 23-J <strong>${fmtNum(x.part, 1)}%</strong></span>
-          </div>
-          <div class="stacked-bar">
-            <div class="stacked-seg" style="width:${x.pp}%; background:var(--chart-1);" title="PP ${x.pp}%">${x.pp >= 14 ? x.pp + '%' : ''}</div>
-            <div class="stacked-seg" style="width:${x.psoe}%; background:var(--chart-4);" title="PSOE ${x.psoe}%">${x.psoe >= 12 ? x.psoe + '%' : ''}</div>
-            <div class="stacked-seg" style="width:${x.sum}%; background:var(--chart-5);" title="Sumar ${x.sum}%">${x.sum >= 10 ? x.sum + '%' : ''}</div>
-            <div class="stacked-seg" style="width:${x.vox}%; background:var(--chart-2);" title="VOX ${x.vox}%">${x.vox >= 10 ? x.vox + '%' : ''}</div>
-          </div>
-        </div>`).join("");
+      renderQuintiles();
     }
 
-    // TAB 4: Demografía y falacia ecológica
+    // TAB 4: Demografía y falacia ecológica (29-N 2026)
     function renderDemografiaTab() {
       const ages = [
         ["85+ años", 4.00], ["75–84 años", 6.90], ["65–74 años", 9.72],
@@ -686,10 +821,10 @@
         </div>`).join("");
 
       const eco = [
-        ["% ≥65 años vs. PSOE", "−0,271", "+0,115", "Invierte el signo: al descontar la renta de Retiro/Salamanca/Chamberí, los barrios más envejecidos votan más al PSOE."],
-        ["% ≥65 años vs. VOX / SALF", "+0,011 / −0,351", "−0,227 / −0,479", "A igual renta, el envejecimiento reduce con fuerza el voto a VOX y sobre todo a SALF."],
-        ["% Mujeres vs. VOX / SALF", "+0,145 / −0,219", "−0,096 / −0,357", "Al controlar por renta, desaparece el espejismo ecológico y aflora el sesgo masculino hacia VOX y SALF."],
-        ["Densidad (hab/ha) vs. VOX / SALF", "−0,406 / −0,537", "−0,415 / −0,529", "Efecto urbano puro e independiente de la renta: la baja densidad (PAU, chalets) vota mucho más a VOX y SALF."]
+        ["% ≥65 años vs. PSOE (29-N 2026)", "−0,276", "+0,108", "Invierte el signo: al descontar la renta de Retiro/Salamanca/Chamberí, los barrios más envejecidos votan más al PSOE."],
+        ["% ≥65 años vs. VOX / SALF (29-N)", "−0,207 / −0,484", "−0,350 / −0,376", "A igual renta, el envejecimiento reduce con mucha fuerza el voto a VOX y a SALF el 29-N de 2026."],
+        ["% Mujeres vs. VOX / SALF (29-N)", "−0,013 / −0,473", "−0,155 / −0,307", "Al aislar la renta, aflora claramente el menor voto femenino hacia VOX y SALF (y desaparece el espejismo en PSOE: de −0,382 a −0,064)."],
+        ["Densidad (hab/ha) vs. VOX / SALF (29-N)", "−0,503 / −0,272", "−0,495 / −0,511", "Efecto urbano puro e independiente de la renta: la baja densidad (PAU jóvenes, chalets) dispara el voto a VOX y SALF; la alta densidad impulsa a Frente Amplio (+0,383)."]
       ];
       document.getElementById("ecological-list").innerHTML = eco.map(([t, raw, part, desc]) => `
         <div class="eco-card">
@@ -703,6 +838,7 @@
     }
 
     // TAB 5: Explorador 131 barrios
+    let barElec = "2026";
     const distSel = document.getElementById("bar-dist-filter");
     DATA.d.forEach(d => {
       const opt = document.createElement("option");
@@ -710,25 +846,41 @@
       opt.textContent = `${String(d[0]).padStart(2, "0")} · ${d[1]}`;
       distSel.appendChild(opt);
     });
+    document.querySelectorAll(".bar-elec-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        barElec = btn.dataset.belec;
+        document.querySelectorAll(".bar-elec-btn").forEach(b => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+        renderBarriosTable();
+      });
+    });
 
     function renderBarriosTable() {
       const q = document.getElementById("bar-search").value.trim().toLowerCase();
       const df = document.getElementById("bar-dist-filter").value;
       const onlyM = document.getElementById("bar-only-marg").checked;
-      const [sIdx, sDir] = document.getElementById("bar-sort").value.split("_");
-      const idx = Number(sIdx);
+      const [sKey, sDir] = document.getElementById("bar-sort").value.split("_");
+      const getSortVal = r => sKey === "dvox" ? (r[18] - r[26]) : sKey === "dpart" ? (r[14] - r[22]) : r[Number(sKey)];
 
       const list = DATA.b.filter(r => {
         if (df !== "ALL" && String(r[1]) !== df) return false;
-        if (onlyM && r[21] !== 1) return false;
+        if (onlyM && r[28] !== 1) return false;
         if (q && !(r[3].toLowerCase().includes(q) || r[2].toLowerCase().includes(q))) return false;
         return true;
-      }).sort((a, b) => sDir === "asc" ? a[idx] - b[idx] : b[idx] - a[idx]);
+      }).sort((a, b) => sDir === "asc" ? getSortVal(a) - getSortVal(b) : getSortVal(b) - getSortVal(a));
 
+      document.getElementById("bar-part-hdr").textContent = barElec === "2026" ? "Part. 29-N" : "Part. 23-J";
+      document.getElementById("bar-vote-hdr").textContent = barElec === "2026"
+        ? "29-N 2026 (PP / PSOE / VOX / FA)"
+        : "23-J 2023 (PP / PSOE / VOX / SUM)";
       document.getElementById("bar-count").textContent = `Mostrando ${list.length} de 131 barrios administrativos.`;
-      document.getElementById("bar-table-body").innerHTML = list.map(r => `
+      document.getElementById("bar-table-body").innerHTML = list.map(r => {
+        const part = barElec === "2026" ? r[14] : r[22];
+        const vStr = barElec === "2026"
+          ? `${r[15]} / ${r[16]} / ${r[18]} / ${r[17]}`
+          : `${r[23]} / ${r[24]} / ${r[26]} / ${r[25]}`;
+        return `
         <tr>
-          <td style="font-weight:700; white-space:nowrap;">${r[3]} ${r[21] ? '<span class="marg-tag" title="Candidato Márgenes">M</span>' : ''}</td>
+          <td style="font-weight:700; white-space:nowrap;">${r[3]} ${r[28] ? '<span class="marg-tag" title="Candidato Márgenes">M</span>' : ''}</td>
           <td class="muted" style="white-space:nowrap;">${r[2]}</td>
           <td class="num">${fmtNum(r[5])}</td>
           <td class="num">${fmtNum(r[6], 1)}</td>
@@ -736,15 +888,18 @@
           <td class="num">${fmtNum(r[9], 2)} %</td>
           <td class="num">${fmtNum(r[10], 1)}</td>
           <td class="num">${fmtNum(r[12], 1)} %</td>
-          <td class="num">${fmtNum(r[14], 1)} %</td>
-          <td class="num mono">${r[15]} / ${r[16]} / ${r[17]} / ${r[18]}</td>
-        </tr>`).join("");
+          <td class="num">${fmtNum(part, 1)} %</td>
+          <td class="num mono">${vStr}</td>
+        </tr>`;
+      }).join("");
     }
     ["bar-search", "bar-dist-filter", "bar-sort", "bar-only-marg"].forEach(id => {
       document.getElementById(id).addEventListener("input", renderBarriosTable);
       document.getElementById(id).addEventListener("change", renderBarriosTable);
     });
 
+    // Inicialización
+    populateScatterPresets();
     renderDistritos();
     renderSalariosTab();
     renderDemografiaTab();
