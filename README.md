@@ -4,7 +4,7 @@ Sitio web estático de presentación y documentación del proyecto fotográfico 
 
 ## Contenido del sitio
 
-- `index.html` — Planteamiento editorial, dispositivo del libro (*Imagen → Contexto → Preguntas*), trabajo de campo, gramática visual (Leica M · 28 / 35 / 50 mm · película ECN-2) y calendario en dos etapas.
+- `index.html` — Planteamiento editorial, dispositivo del libro (*Imagen → Contexto → Preguntas*), trabajo de campo, gramática visual (Leica M · 28 / 35 / 50 mm · película Vision3) y calendario en dos etapas.
 - `arquetipos.html` — Marco humano en campo (espectro continuo y cinco modos operativos), 7 arquetipos territoriales, catálogo filtrable de los 23 barrios candidatos y plan de 6 oleadas.
 - `taxonomia.html` — Taxonomía codificada de 7 familias y 38 subtipos de establecimientos y espacios de encuentro.
 - `atlas.html` — Atlas Estadístico interactivo de Madrid (21 distritos y 131 barrios: Padrón 2026, renta INE, densidad comercial, salarios, quintiles y datos electorales).
