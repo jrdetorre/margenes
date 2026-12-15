@@ -261,18 +261,28 @@
             </div>
 
             <div class="card">
-              <h2 class="card-title-sans">Gradiente por edad y sexo (CIS 3584 · oct. 2026, intención directa España)</h2>
-              <p class="small muted mb-2">Muestra n = 45.074. Leer como gradiente relativo entre grupos (la estimación global del CIS subestimó al PP respecto al escrutinio real del 29-N).</p>
-              <div id="cis-age-bars" class="bar-list" style="gap:0.75rem;"></div>
+              <div class="atlas-controls" style="margin-bottom:0.55rem;">
+                <h2 class="card-title-sans" style="margin:0;">Gradiente por edad y sexo (CIS 3584 · oct. 2026, intención directa España)</h2>
+                <div class="chip-group" role="group" aria-label="Filtrar CIS 3584 por sexo">
+                  <button type="button" class="filter-chip cis-sex-btn" data-sex="Ambos" aria-pressed="true">Ambos</button>
+                  <button type="button" class="filter-chip cis-sex-btn" data-sex="Hombre" aria-pressed="false">Hombres</button>
+                  <button type="button" class="filter-chip cis-sex-btn" data-sex="Mujer" aria-pressed="false">Mujeres</button>
+                </div>
+              </div>
+              <p id="cis-sex-summary" class="small muted mb-2"></p>
+              <div id="cis-age-bars" class="bar-list" style="gap:0.65rem;"></div>
+              <p class="small muted mt-2" style="font-size:0.76rem; margin-bottom:0;">
+                Microdatos oficiales CIS 3584 (<em>INTENCIONGR</em> ponderada con <em>PESO</em>). Leer como gradiente relativo entre grupos (la estimación global del CIS subestimó al PP respecto al escrutinio real del 29-N).
+              </p>
               <hr class="divider" />
               <div class="grid-2" style="gap:0.75rem;">
                 <div class="eco-card">
                   <strong>Hombres (ajuste post-29N)</strong>
-                  <p class="small muted mt-1">Mayor peso de PP (~31–35 %) y VOX (~18–19 %); menor voto al PSOE (~23–24 %).</p>
+                  <p class="small muted mt-1">Mayor peso de PP (~31–35 %) y VOX (~18–19 %); menor voto al PSOE (~23–24 %). En 18–34 años, VOX supera el 26–28 % en intención directa CIS.</p>
                 </div>
                 <div class="eco-card">
                   <strong>Mujeres (ajuste post-29N)</strong>
-                  <p class="small muted mt-1">Brecha de ~10 pts a favor del PSOE (~33–34 %); PP (~31 %); menor voto a VOX (~13–14 %).</p>
+                  <p class="small muted mt-1">Brecha de ~10 pts a favor del PSOE (~33–34 %); PP (~31 %); menor voto a VOX (~13–14 %) y mayor respaldo a Frente Amplio entre 18–34 años.</p>
                 </div>
               </div>
             </div>
@@ -774,6 +784,97 @@
     }
 
     // TAB 4: Demografía y falacia ecológica (29-N 2026)
+    // Microdatos oficiales CIS 3584 (INTENCIONGR ponderada con PESO, n = 45.074)
+    let cisSex = "Ambos";
+    const CIS_3584 = {
+      Ambos: {
+        label: "Ambos sexos",
+        total: [28.7, 17.2, 15.0, 3.3, 45074],
+        rows: [
+          ["18–24 años", 19.0, 12.2, 22.1, 4.5, 2752],
+          ["25–34 años", 18.8, 11.6, 21.4, 5.9, 5472],
+          ["35–44 años", 21.4, 13.8, 22.9, 3.8, 7345],
+          ["45–54 años", 24.9, 19.2, 17.5, 3.1, 10171],
+          ["55–64 años", 31.7, 18.5, 11.4, 2.8, 9341],
+          ["65–74 años", 40.9, 18.1, 6.9, 2.7, 6662],
+          ["75+ años", 41.5, 23.4, 4.9, 1.5, 3331]
+        ]
+      },
+      Hombre: {
+        label: "Hombres",
+        total: [25.7, 17.0, 18.5, 3.6, 23316],
+        rows: [
+          ["18–24 años", 13.8, 12.9, 28.2, 3.1, 1562],
+          ["25–34 años", 14.2, 11.4, 26.4, 4.6, 3006],
+          ["35–44 años", 19.3, 12.8, 26.8, 4.1, 3833],
+          ["45–54 años", 23.4, 18.2, 20.2, 3.4, 5193],
+          ["55–64 años", 30.9, 18.1, 13.9, 3.4, 4717],
+          ["65–74 años", 38.5, 18.7, 8.3, 3.2, 3292],
+          ["75+ años", 38.2, 26.2, 6.1, 2.8, 1713]
+        ]
+      },
+      Mujer: {
+        label: "Mujeres",
+        total: [31.6, 17.4, 11.7, 3.1, 21758],
+        rows: [
+          ["18–24 años", 24.6, 11.5, 15.7, 6.0, 1190],
+          ["25–34 años", 23.6, 11.8, 16.3, 7.2, 2466],
+          ["35–44 años", 23.4, 14.8, 18.9, 3.6, 3512],
+          ["45–54 años", 26.4, 20.3, 14.9, 2.7, 4978],
+          ["55–64 años", 32.5, 18.9, 9.1, 2.1, 4624],
+          ["65–74 años", 42.9, 17.6, 5.6, 2.2, 3370],
+          ["75+ años", 43.7, 21.6, 4.1, 0.7, 1618]
+        ]
+      }
+    };
+
+    function renderCisSexBars() {
+      const grp = CIS_3584[cisSex];
+      const [tPsoe, tPp, tVox, tFa, tN] = grp.total;
+      document.getElementById("cis-sex-summary").innerHTML =
+        `<strong>${grp.label}</strong> (n = ${fmtNum(tN)}) · Total directo: PSOE <strong>${fmtNum(tPsoe, 1)} %</strong> · PP <strong>${fmtNum(tPp, 1)} %</strong> · VOX <strong>${fmtNum(tVox, 1)} %</strong> · FA <strong>${fmtNum(tFa, 1)} %</strong>`;
+      const scale = v => Math.max(1.2, (v / 45) * 72).toFixed(1);
+      document.getElementById("cis-age-bars").innerHTML = `
+        <div class="atlas-legend mb-1">
+          <span class="legend-item"><span class="legend-swatch" style="background:var(--chart-4)"></span>PSOE</span>
+          <span class="legend-item"><span class="legend-swatch" style="background:var(--chart-1)"></span>PP</span>
+          <span class="legend-item"><span class="legend-swatch" style="background:var(--chart-2)"></span>VOX</span>
+          <span class="legend-item"><span class="legend-swatch" style="background:var(--chart-5)"></span>Frente Amplio</span>
+        </div>` + grp.rows.map(([lbl, psoe, pp, vox, fa, n]) => `
+        <div class="cis-group">
+          <div>
+            <strong>${lbl}</strong>
+            <div class="mono muted" style="font-size:0.7rem;">n=${fmtNum(n)}</div>
+          </div>
+          <div class="cis-lines" style="gap:0.18rem;">
+            <div class="cis-line">
+              <div class="cis-bar" style="width:${scale(psoe)}%; flex-shrink:0; height:7px; background:var(--chart-4); transition:width 0.25s ease;"></div>
+              <span class="mono muted" style="white-space:nowrap; font-size:0.74rem;">PSOE ${fmtNum(psoe, 1)}%</span>
+            </div>
+            <div class="cis-line">
+              <div class="cis-bar" style="width:${scale(pp)}%; flex-shrink:0; height:7px; background:var(--chart-1); transition:width 0.25s ease;"></div>
+              <span class="mono muted" style="white-space:nowrap; font-size:0.74rem;">PP ${fmtNum(pp, 1)}%</span>
+            </div>
+            <div class="cis-line">
+              <div class="cis-bar" style="width:${scale(vox)}%; flex-shrink:0; height:7px; background:var(--chart-2); transition:width 0.25s ease;"></div>
+              <span class="mono muted" style="white-space:nowrap; font-size:0.74rem;">VOX ${fmtNum(vox, 1)}%</span>
+            </div>
+            <div class="cis-line">
+              <div class="cis-bar" style="width:${scale(fa)}%; flex-shrink:0; height:6px; background:var(--chart-5); transition:width 0.25s ease;"></div>
+              <span class="mono muted" style="white-space:nowrap; font-size:0.72rem;">FA ${fmtNum(fa, 1)}%</span>
+            </div>
+          </div>
+        </div>`).join("");
+    }
+
+    document.querySelectorAll(".cis-sex-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        cisSex = btn.dataset.sex;
+        document.querySelectorAll(".cis-sex-btn").forEach(b => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+        renderCisSexBars();
+      });
+    });
+
     function renderDemografiaTab() {
       const ages = [
         ["85+ años", 4.00], ["75–84 años", 6.90], ["65–74 años", 9.72],
@@ -789,36 +890,7 @@
           <div class="bar-val">${fmtNum(pct, 2)} %</div>
         </div>`).join("");
 
-      const cisAges = [
-        ["18–24 años", 19.0, 12.2, 22.1],
-        ["25–34 años", 18.8, 11.6, 21.4],
-        ["35–44 años", 21.4, 13.8, 22.9],
-        ["45–54 años", 24.9, 19.3, 17.5],
-        ["55–64 años", 31.7, 18.5, 11.4],
-        ["65–74 años", 40.9, 18.1, 7.0],
-        ["75+ años", 41.5, 23.4, 4.0]
-      ];
-      document.getElementById("cis-age-bars").innerHTML = `
-        <div class="atlas-legend mb-1">
-          <span class="legend-item"><span class="legend-swatch" style="background:var(--chart-4)"></span>PSOE</span>
-          <span class="legend-item"><span class="legend-swatch" style="background:var(--chart-1)"></span>PP</span>
-          <span class="legend-item"><span class="legend-swatch" style="background:var(--chart-2)"></span>VOX</span>
-        </div>` + cisAges.map(([lbl, psoe, pp, vox]) => `
-        <div class="cis-group">
-          <strong>${lbl}</strong>
-          <div class="cis-lines">
-            <div class="cis-line">
-              <div class="cis-bar" style="width:${(psoe/45*100).toFixed(1)}%; background:var(--chart-4);"></div>
-              <span class="mono muted">PSOE ${psoe}%</span>
-            </div>
-            <div class="cis-line">
-              <div class="cis-bar" style="width:${(pp/45*100).toFixed(1)}%; background:var(--chart-1);"></div>
-              <span class="mono muted">PP ${pp}%</span>
-              <div class="cis-bar" style="width:${(vox/45*100).toFixed(1)}%; background:var(--chart-2); margin-left:0.4rem;"></div>
-              <span class="mono muted">VOX ${vox}%</span>
-            </div>
-          </div>
-        </div>`).join("");
+      renderCisSexBars();
 
       const eco = [
         ["% ≥65 años vs. PSOE (29-N 2026)", "−0,276", "+0,108", "Invierte el signo: al descontar la renta de Retiro/Salamanca/Chamberí, los barrios más envejecidos votan más al PSOE."],
