@@ -89,15 +89,95 @@
         </div>
 
         <div class="continuum-panel">
-          <div class="continuum-header">
-            <span class="card-kicker" style="margin:0;">Un espectro continuo de significados · No dos categorías separadas</span>
-            <span class="continuum-mid-label">Extremo ← puntos intermedios → Extremo</span>
-          </div>
+          <div class="continuum-diagram-wrap">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 272" role="img" aria-label="Diagrama del espectro continuo de Márgenes: entre Estar en los márgenes y Vivir al margen, la mirada del libro observa los puntos intermedios donde en un mismo lugar y hora conviven personas en situaciones distintas">
+              <defs>
+                <linearGradient id="continuumGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#B54A32" />
+                  <stop offset="35%" stop-color="#A86952" />
+                  <stop offset="65%" stop-color="#6B655D" />
+                  <stop offset="100%" stop-color="#1C1B19" />
+                </linearGradient>
+                <linearGradient id="zoneFill" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#B54A32" stop-opacity="0.06" />
+                  <stop offset="50%" stop-color="#B54A32" stop-opacity="0.09" />
+                  <stop offset="100%" stop-color="#1C1B19" stop-opacity="0.06" />
+                </linearGradient>
+              </defs>
 
-          <div class="continuum-axis" aria-hidden="true">
-            <span class="continuum-dot left"></span>
-            <div class="continuum-bar"></div>
-            <span class="continuum-dot right"></span>
+              <rect x="0.5" y="0.5" width="959" height="271" rx="8" fill="#FAF8F4" stroke="#DDD5C7" stroke-width="1" />
+
+              <text x="480" y="29" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.2" fill="#B54A32">LA MIRADA DEL LIBRO</text>
+              <text x="480" y="48" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-style="italic" font-size="14.5" fill="#3D3A35">Observación centrada en el continuo de puntos intermedios</text>
+
+              <line x1="480" y1="56" x2="480" y2="69" stroke="#B54A32" stroke-width="1.2" stroke-dasharray="2.5 2.5" />
+              <polygon points="476.5,67 483.5,67 480,72" fill="#B54A32" />
+
+              <rect x="266" y="76" width="428" height="92" rx="4" fill="url(#zoneFill)" />
+              <g stroke="#B54A32" stroke-width="1.8" fill="none" stroke-linecap="square">
+                <path d="M 266 90 L 266 76 L 282 76" />
+                <path d="M 678 76 L 694 76 L 694 90" />
+                <path d="M 266 154 L 266 168 L 282 168" />
+                <path d="M 678 168 L 694 168 L 694 154" />
+              </g>
+
+              <text x="480" y="99" text-anchor="middle" font-family="Lato, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.8" fill="#7A746B">ESPECTRO CONTINUO · SIN ETIQUETAS CERRADAS</text>
+
+              <rect x="218" y="120" width="524" height="5" rx="2.5" fill="url(#continuumGrad)" />
+
+              <g stroke="#968E82" stroke-width="1" opacity="0.45">
+                <line x1="252" y1="115" x2="252" y2="120" />
+                <line x1="290" y1="115" x2="290" y2="120" />
+                <line x1="328" y1="115" x2="328" y2="120" />
+                <line x1="366" y1="115" x2="366" y2="120" />
+                <line x1="404" y1="115" x2="404" y2="120" />
+                <line x1="442" y1="115" x2="442" y2="120" />
+                <line x1="480" y1="113" x2="480" y2="120" />
+                <line x1="518" y1="115" x2="518" y2="120" />
+                <line x1="556" y1="115" x2="556" y2="120" />
+                <line x1="594" y1="115" x2="594" y2="120" />
+                <line x1="632" y1="115" x2="632" y2="120" />
+                <line x1="670" y1="115" x2="670" y2="120" />
+                <line x1="708" y1="115" x2="708" y2="120" />
+              </g>
+
+              <circle cx="218" cy="122.5" r="11" fill="#B54A32" opacity="0.14" />
+              <circle cx="218" cy="122.5" r="6.5" fill="#B54A32" stroke="#FAF8F4" stroke-width="2" />
+              <g text-anchor="end">
+                <text x="196" y="92" font-family="Lato, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#B54A32">EXTREMO</text>
+                <text x="196" y="114" font-family="'Playfair Display', Georgia, serif" font-size="17" font-weight="700" fill="#B54A32">Estar en</text>
+                <text x="196" y="135" font-family="'Playfair Display', Georgia, serif" font-size="17" font-weight="700" fill="#B54A32">los márgenes</text>
+                <text x="196" y="154" font-family="Lato, sans-serif" font-size="11" fill="#5C5852">Límite material o laboral</text>
+                <text x="196" y="169" font-family="Lato, sans-serif" font-size="11" fill="#5C5852">que estrecha opciones</text>
+              </g>
+
+              <circle cx="742" cy="122.5" r="11" fill="#1C1B19" opacity="0.12" />
+              <circle cx="742" cy="122.5" r="6.5" fill="#1C1B19" stroke="#FAF8F4" stroke-width="2" />
+              <g text-anchor="start">
+                <text x="764" y="92" font-family="Lato, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#1C1B19">EXTREMO</text>
+                <text x="764" y="114" font-family="'Playfair Display', Georgia, serif" font-size="17" font-weight="700" fill="#1C1B19">Vivir</text>
+                <text x="764" y="135" font-family="'Playfair Display', Georgia, serif" font-size="17" font-weight="700" fill="#1C1B19">al margen</text>
+                <text x="764" y="154" font-family="Lato, sans-serif" font-size="11" fill="#5C5852">Arraigo vecinal y cercanía</text>
+                <text x="764" y="169" font-family="Lato, sans-serif" font-size="11" fill="#5C5852">frente a la homogeneización</text>
+              </g>
+
+              <g fill="none" stroke="#8C8479" stroke-width="1.25" stroke-dasharray="3 3">
+                <path d="M 314 128 C 314 182, 462 178, 480 202" />
+                <path d="M 418 128 C 418 175, 472 182, 480 202" />
+                <path d="M 538 128 C 538 175, 488 182, 480 202" />
+                <path d="M 642 128 C 642 182, 498 178, 480 202" />
+              </g>
+
+              <circle cx="314" cy="122.5" r="5.5" fill="#B54A32" stroke="#FFFFFF" stroke-width="2" />
+              <circle cx="418" cy="122.5" r="5.5" fill="#9E6852" stroke="#FFFFFF" stroke-width="2" />
+              <circle cx="538" cy="122.5" r="5.5" fill="#686159" stroke="#FFFFFF" stroke-width="2" />
+              <circle cx="642" cy="122.5" r="5.5" fill="#2B2926" stroke="#FFFFFF" stroke-width="2" />
+
+              <circle cx="480" cy="202" r="4.5" fill="#B54A32" />
+              <rect x="210" y="212" width="540" height="46" rx="6" fill="#F3EFE6" stroke="#DFD7CA" stroke-width="1" />
+              <text x="480" y="230" text-anchor="middle" font-family="Lato, sans-serif" font-size="11.5" font-weight="700" fill="#1C1B19">Un mismo lugar y una misma hora</text>
+              <text x="480" y="248" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-style="italic" font-size="12.5" fill="#4A4640">En una misma barra, mesa de restaurante o casa conviven personas en puntos muy distintos</text>
+            </svg>
           </div>
 
           <div class="continuum-poles">
@@ -116,10 +196,6 @@
                 Quienes sostienen o eligen el arraigo vecinal, la escala caminable y el comercio cercano frente a la homogeneización de las franquicias y la vida en urbanizaciones dormitorio a 20–30 km de la ciudad.
               </p>
             </article>
-          </div>
-
-          <div class="continuum-bridge">
-            <strong>La vida cotidiana habita casi siempre en los puntos intermedios.</strong> Asumimos que no vamos a encontrar extremos puros, y que en un mismo sitio y a la misma hora —compartiendo una misma mesa de restaurante, una barra o incluso una misma casa— conviven personas situadas en puntos completamente diferentes de este espectro continuo.
           </div>
         </div>
 
