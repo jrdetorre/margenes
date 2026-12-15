@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explorador de Prospección (Looker Studio) — Márgenes</title>
+  <meta name="description" content="Panel interactivo de Looker Studio del proyecto fotográfico Márgenes: exploración de 460 establecimientos y puntos de encuentro prospectados en 23 barrios de Madrid." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-title">Márgenes<span class="brand-dot" aria-hidden="true"></span></span>
+        <span class="brand-sub">Madrid · Proyecto fotográfico</span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-links">
+          <li><a href="index.html">El Proyecto</a></li>
+          <li><a href="arquetipos.html">Arquetipos</a></li>
+          <li><a href="taxonomia.html">Taxonomía</a></li>
+          <li><a href="atlas.html">Atlas Madrid</a></li>
+          <li><a href="dashboard.html" aria-current="page">Looker Studio</a></li>
+          <li><a href="referentes.html">Referentes</a></li>
+        </ul>
+      </nav>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="mobile-menu" role="navigation" aria-label="Menú móvil">
+      <a href="index.html">El Proyecto</a>
+      <a href="arquetipos.html">Arquetipos y 23 Barrios</a>
+      <a href="taxonomia.html">Taxonomía de Espacios</a>
+      <a href="atlas.html">Atlas Estadístico de Madrid</a>
+      <a href="dashboard.html" aria-current="page">Explorador Looker Studio</a>
+      <a href="referentes.html">Referentes y Bibliografía</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <div class="page-header-row">
+          <div>
+            <div class="eyebrow">Panel interactivo de prospección · Looker Studio</div>
+            <h1 class="page-title">Explorador de Localizaciones de Campo</h1>
+            <p class="page-lead">
+              Cuadro de mando interactivo que cruza los <strong>460 establecimientos y espacios de encuentro</strong> mapeados en los 23 barrios candidatos con sus oleadas de prospección, arquetipos territoriales, familias de la taxonomía, franjas horarias y modos operativos.
+            </p>
+          </div>
+          <div style="flex-shrink: 0;">
+            <a class="btn btn-primary" href="https://lookerstudio.google.com/reporting/836ba059-1ef8-4d86-a72f-70c7425c219b/" target="_blank" rel="noopener noreferrer">
+              Abrir en Looker Studio ↗
+            </a>
+          </div>
+        </div>
+        <div class="page-stat-strip">
+          <span class="stat-pill"><strong>460</strong> localizaciones mapeadas</span>
+          <span class="stat-pill"><strong>23</strong> barrios · <strong>6</strong> oleadas</span>
+          <span class="stat-pill"><strong>7</strong> familias taxonómicas</span>
+          <span class="stat-pill"><strong>3</strong> franjas (Alba · Mañana · Tarde)</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 2rem;">
+      <div class="container">
+        <div class="embed-shell">
+          <div class="embed-toolbar">
+            <div class="small">
+              <strong>Panel interactivo en vivo</strong>
+              <span class="muted"> · Usa los selectores internos del informe para filtrar por barrio, oleada, familia o turno.</span>
+            </div>
+            <div class="flex-wrap-gap">
+              <button id="toggle-height" class="btn btn-outline btn-sm" type="button">Ampliar altura</button>
+              <a class="btn btn-outline btn-sm" href="https://lookerstudio.google.com/reporting/836ba059-1ef8-4d86-a72f-70c7425c219b/" target="_blank" rel="noopener noreferrer">Pantalla completa ↗</a>
+            </div>
+          </div>
+
+          <div id="embed-wrap" class="embed-frame-wrap">
+            <iframe
+              title="Márgenes — Explorador de prospección territorial en Looker Studio"
+              src="https://lookerstudio.google.com/embed/reporting/836ba059-1ef8-4d86-a72f-70c7425c219b"
+              allowfullscreen
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox">
+            </iframe>
+          </div>
+        </div>
+
+        <div class="grid-3 mt-3">
+          <article class="card card-warm">
+            <div class="card-kicker">Cómo leer los códigos</div>
+            <h3 class="card-title-sans">Taxonomía <span class="mono">FAMILIA_SUBTIPO</span></h3>
+            <p class="small muted">Cada punto del mapa y tabla corresponde a un subtipo codificado (<span class="code-pill">HOS_BAR_ALBA</span>, <span class="code-pill">ABA_GALERIA</span>, <span class="code-pill">OFI_CALZADO_LLAVES</span>…). Puedes consultar su significado y técnica en la página de <a href="taxonomia.html">Taxonomía</a>.</p>
+          </article>
+
+          <article class="card card-warm">
+            <div class="card-kicker">Cruce territorial</div>
+            <h3 class="card-title-sans">De la prospección a la caminata</h3>
+            <p class="small muted">Las 460 paradas están organizadas en 6 oleadas comparables por arquetipo para las primeras salidas exteriores con Leica M11. Consulta el marco completo en <a href="arquetipos.html">Arquetipos y Barrios</a>.</p>
+          </article>
+
+          <article class="card card-warm">
+            <div class="card-kicker">Nota de visualización</div>
+            <h3 class="card-title-sans">Si el panel no carga en el navegador</h3>
+            <p class="small muted">Algunos navegadores con bloqueo estricto de cookies de terceros restringen los informes incrustados de Google. En ese caso, utiliza el botón superior <strong>Abrir en Looker Studio ↗</strong> para verlo directamente.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">Márgenes</div>
+        <p class="small" style="margin:0; max-width: 34rem;">
+          Proyecto fotográfico documental de <strong>Juan Ramón de Torre</strong> (LENS Escuela). Descubrir el Madrid que se niega a perder su identidad.
+        </p>
+      </div>
+      <nav class="footer-links" aria-label="Enlaces del pie">
+        <a href="index.html">El Proyecto</a>
+        <a href="arquetipos.html">Arquetipos</a>
+        <a href="taxonomia.html">Taxonomía</a>
+        <a href="atlas.html">Atlas Madrid</a>
+        <a href="dashboard.html">Looker Studio</a>
+        <a href="referentes.html">Referentes</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="assets/site.js"></script>
+  <script>
+    const wrap = document.getElementById("embed-wrap");
+    const btn = document.getElementById("toggle-height");
+    btn.addEventListener("click", () => {
+      const tall = wrap.classList.toggle("tall");
+      btn.textContent = tall ? "Altura estándar" : "Ampliar altura";
+    });
+  </script>
+</body>
+</html>

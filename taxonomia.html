@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taxonomía de Espacios y Establecimientos — Márgenes</title>
+  <meta name="description" content="Taxonomía operativa de 7 familias y 38 subtipos de establecimientos, comercios, oficios y espacios de encuentro para el trabajo de campo de Márgenes en Madrid." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-title">Márgenes<span class="brand-dot" aria-hidden="true"></span></span>
+        <span class="brand-sub">Madrid · Proyecto fotográfico</span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-links">
+          <li><a href="index.html">El Proyecto</a></li>
+          <li><a href="arquetipos.html">Arquetipos</a></li>
+          <li><a href="taxonomia.html" aria-current="page">Taxonomía</a></li>
+          <li><a href="atlas.html">Atlas Madrid</a></li>
+          <li><a href="dashboard.html">Looker Studio</a></li>
+          <li><a href="referentes.html">Referentes</a></li>
+        </ul>
+      </nav>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="mobile-menu" role="navigation" aria-label="Menú móvil">
+      <a href="index.html">El Proyecto</a>
+      <a href="arquetipos.html">Arquetipos y 23 Barrios</a>
+      <a href="taxonomia.html" aria-current="page">Taxonomía de Espacios</a>
+      <a href="atlas.html">Atlas Estadístico de Madrid</a>
+      <a href="dashboard.html">Explorador Looker Studio</a>
+      <a href="referentes.html">Referentes y Bibliografía</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- CABECERA -->
+    <section class="page-header">
+      <div class="container">
+        <div class="eyebrow">Catálogo operativo de campo · Nomenclatura FAMILIA_SUBTIPO</div>
+        <h1 class="page-title">Taxonomía de Espacios y Establecimientos</h1>
+        <p class="page-lead">
+          Un catálogo estructurado en <strong>7 familias</strong> y <strong>38 subtipos</strong> que ordena los comercios, bares, talleres y espacios comunes donde late la vida cotidiana del barrio. Funciona como menú de referencia —no como lista rígida— para converger en <strong>10 a 14 localizaciones reales por barrio</strong> que permitan repetir visitas y construir confianza.
+        </p>
+        <div class="page-stat-strip">
+          <span class="stat-pill"><strong>7</strong> familias temáticas</span>
+          <span class="stat-pill"><strong>38</strong> subtipos codificados</span>
+          <span class="stat-pill"><strong>3</strong> niveles de prioridad</span>
+          <span class="stat-pill"><strong>10–14</strong> locales clave por barrio</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 NIVELES DE PRIORIDAD + 7 FAMILIAS -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-num">01 · Estructura de catalogación</span>
+          <h2 class="section-title">Tres niveles de prioridad y siete familias de ciudad</h2>
+        </div>
+
+        <div class="grid-3 mb-3">
+          <article class="card card-accent-top">
+            <span class="badge badge-accent mb-1">Ancla</span>
+            <h3 class="card-title-sans">Imprescindible en cada barrio</h3>
+            <p class="small">Concentra gran densidad humana, repetición natural de visitas y mezcla de perfiles (bares al alba, mercados, galerías, plazas, transporte y oficios troncales).</p>
+          </article>
+          <article class="card">
+            <span class="badge badge-slate mb-1">Oficio / Complementario</span>
+            <h3 class="card-title-sans">Textura material y memoria</h3>
+            <p class="small">Aporta diversidad generacional, oficios frente al «usar y tirar» y escenas de trato directo tras mostradores y talleres.</p>
+          </article>
+          <article class="card">
+            <span class="badge badge-ochre mb-1">Contraste</span>
+            <h3 class="card-title-sans">Tensión y relevo del barrio</h3>
+            <p class="small">Visibiliza el relevo demográfico migrante, la economía extractiva, la llegada de formatos <em>trendy</em> o la sustitución por autoservicios y cierres.</p>
+          </article>
+        </div>
+
+        <h3 class="card-title-sans mb-2" style="color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.78rem;">Pulsa una familia para filtrar el catálogo inferior</h3>
+        <div id="family-grid" class="grid-4"></div>
+      </div>
+    </section>
+
+    <!-- EXPLORADOR INTERACTIVO DE 38 SUBTIPOS -->
+    <section id="catalogo-taxonomia" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-num">02 · Catálogo completo (38 subtipos)</span>
+          <h2 class="section-title">Explorar subtipos, juego narrativo y técnica</h2>
+          <p class="section-desc">
+            Cada ficha detalla su papel en <em>Márgenes</em>, qué prejuicios permite desarmar ante el lector, su franja horaria óptima y la combinación de película y focales recomendada.
+          </p>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-row">
+            <input id="t-search" class="input-search" type="search" placeholder="Buscar por código, tipo de negocio, película o palabra clave (ej. zapatero, 500T, mercado, alba)..." />
+            <select id="t-fam" class="select-control" aria-label="Filtrar por familia">
+              <option value="ALL">Todas las familias (7)</option>
+            </select>
+            <select id="t-prio" class="select-control" aria-label="Filtrar por prioridad">
+              <option value="ALL">Todas las prioridades</option>
+              <option value="Ancla">Ancla</option>
+              <option value="Oficio/Compl.">Oficio / Complementario</option>
+              <option value="Contraste">Contraste</option>
+            </select>
+          </div>
+          <div class="filter-row">
+            <span class="small muted" style="font-weight:700;">Modo operativo:</span>
+            <div id="t-mode-chips" class="chip-group">
+              <button type="button" class="filter-chip active" data-mode="ALL" aria-pressed="true">Todos</button>
+              <button type="button" class="filter-chip" data-mode="1" aria-pressed="false">Modo 1</button>
+              <button type="button" class="filter-chip" data-mode="2" aria-pressed="false">Modo 2</button>
+              <button type="button" class="filter-chip" data-mode="3" aria-pressed="false">Modo 3</button>
+              <button type="button" class="filter-chip" data-mode="4" aria-pressed="false">Modo 4</button>
+              <button type="button" class="filter-chip" data-mode="5" aria-pressed="false">Modo 5</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="tax-count" class="results-count"></div>
+        <div id="tax-list" class="grid-2"></div>
+      </div>
+    </section>
+
+    <!-- CRITERIOS DE AUTENTICIDAD Y CALENDARIO SEMANAL -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-num">03 · Reglas de prospección y ritmo semanal</span>
+          <h2 class="section-title">Criterios de autenticidad vecinal y días clave en Madrid</h2>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-kicker">Filtrado en calle y mapas</div>
+            <h3 class="card-title">Cómo distinguir el comercio de barrio real</h3>
+            <ul class="small" style="padding-left: 1.15rem; margin: 0.65rem 0 0;">
+              <li style="margin-bottom:0.5rem;"><strong>Horario y trato:</strong> priorizar horario comercial partido (10:00–14:00 / 17:00–20:30) o apertura al alba (06:00–07:30), ausencia de web corporativa y reseñas que nombren al dueño por su nombre.</li>
+              <li style="margin-bottom:0.5rem;"><strong>Sin franquicias estandarizadas:</strong> descartar cadenas nacionales salvo cuando se registren de forma intencionada bajo <span class="code-pill">CON_AUTOSERVICIO_CIERRE</span>.</li>
+              <li style="margin-bottom:0.5rem;"><strong>Cooperativas de compra:</strong> en ferreterías u ópticas asociadas a grupos de compra locales, comprobar siempre el interior antes de descartar: muchas conservan estructura familiar intacta.</li>
+              <li><strong>Cuota manejable:</strong> converger en 10–14 locales por barrio (4–5 Ancla + 4–6 Oficios/Cuidados/Servicios + 2–3 de Contraste) para poder volver varias veces.</li>
+            </ul>
+          </article>
+
+          <article class="card card-warm">
+            <div class="card-kicker">Calendario semanal en Madrid</div>
+            <h3 class="card-title">Qué abre y qué cierra cada día</h3>
+            <div style="display:grid; gap:0.75rem; margin-top:0.65rem;" class="small">
+              <div style="padding:0.75rem; background:var(--card); border:1px solid var(--border); border-radius:var(--radius-sm);">
+                <strong>Lunes · Cierres frecuentes</strong>
+                <p class="muted" style="margin:0.2rem 0 0;">Descanso habitual en pescaderías, puestos de mercado (<span class="code-pill">ABA_MERCADO_MUN</span>), peluquerías y barberías tradicionales y cafés de especialidad.</p>
+              </div>
+              <div style="padding:0.75rem; background:var(--card); border:1px solid var(--border); border-radius:var(--radius-sm);">
+                <strong>Sábados mañana · Máxima vitalidad</strong>
+                <p class="muted" style="margin:0.2rem 0 0;">Pico de actividad en mercados, galerías, churrerías, mercadillos y plazas. Los sábados tarde y domingos cierran la mayoría de talleres y oficios (<span class="code-pill">OFI_*</span>).</p>
+              </div>
+              <div style="padding:0.75rem; background:var(--card); border:1px solid var(--border); border-radius:var(--radius-sm);">
+                <strong>Domingos · Otra atmósfera</strong>
+                <p class="muted" style="margin:0.2rem 0 0;">Jornada óptima para bares al alba, churrerías, lonjas, pistas de petanca, aperitivo vespertino y comercio migrante de horario amplio.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">Márgenes</div>
+        <p class="small" style="margin:0; max-width: 34rem;">
+          Proyecto fotográfico documental de <strong>Juan Ramón de Torre</strong> (LENS Escuela). Descubrir el Madrid que se niega a perder su identidad.
+        </p>
+      </div>
+      <nav class="footer-links" aria-label="Enlaces del pie">
+        <a href="index.html">El Proyecto</a>
+        <a href="arquetipos.html">Arquetipos</a>
+        <a href="taxonomia.html">Taxonomía</a>
+        <a href="atlas.html">Atlas Madrid</a>
+        <a href="dashboard.html">Looker Studio</a>
+        <a href="referentes.html">Referentes</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="assets/site.js"></script>
+  <script>
+    const FAMILIES = [
+      { code: "HOS", name: "Hostelería", scope: "Bares, cafeterías, casas de comidas y clubes sociales" },
+      { code: "ABA", name: "Abasto", scope: "Mercados, galerías y comercio de alimentación diaria" },
+      { code: "OFI", name: "Oficios", scope: "Reparación, mantenimiento y talleres frente al «usar y tirar»" },
+      { code: "CUI", name: "Cuidados", scope: "Cuidado personal clásico y salud de proximidad" },
+      { code: "SER", name: "Servicios", scope: "Cultura impresa, recados, hogar y servicios vecinales" },
+      { code: "ENC", name: "Encuentro", scope: "Espacios públicos, transporte cotidiano y lugares comunitarios" },
+      { code: "CON", name: "Contraste", scope: "Relevo demográfico, economía extractiva, locales trendy y cierres" }
+    ];
+
+    const SUBTYPES = [
+      { code:"HOS_BAR_ALBA", fam:"HOS", name:"Bar de apertura al alba", prio:"Ancla", modes:[1,2,4], franja:"06:30–09:00", tec:"500T · 35 / 50 mm",
+        papel:"Conviven soledad temprana, empleos por turnos, rutina firme de madrugada y trabajadores en tránsito, además de prosperidad discreta.",
+        narr:"La barra a las 7:00 provoca juicios rápidos sobre derrota o alcohol; detrás hay turnos de limpieza, reparto, obra, viudos buscando la primera voz del día o propietarios con décadas de madrugones.",
+        campo:"Muy alta viabilidad acudiendo sin cámara los primeros días para tomar café y leer el periódico en la barra; ritmo tranquilo hasta las 8:00." },
+      { code:"HOS_CHURRERIA", fam:"HOS", name:"Cafetería-churrería tradicional", prio:"Oficio/Compl.", modes:[2,3], franja:"06:30–09:00 / 17:00–20:30", tec:"500T / 250D · 35 / 50 mm",
+        papel:"Prolongación del espacio doméstico donde coinciden mayores tras la primera salida, trabajadores de mañana y familias del barrio.",
+        narr:"Una estampa amable puede ocultar turnos extenuantes de madrugada en el obrador familiar, relevos generacionales elegidos o clientes que salen de turnos nocturnos.",
+        campo:"Priorizar martes a viernes y evitar horas pico de domingo (10:00–11:30) para conversar con calma." },
+      { code:"HOS_BAR_MERCADO", fam:"HOS", name:"Bar de mercado o galería", prio:"Ancla", modes:[2,3,5], franja:"09:30–13:30", tec:"500T · 28 / 35 mm",
+        papel:"Corazón relacional del abasto de proximidad donde confluyen tenderos y clientela que compra por su nombre.",
+        narr:"Alguien apoyado en la barra con delantal o carro despierta conjeturas rápidas sobre ingresos o estudios; conviven autónomos históricos, universitarios que heredaron puesto y descansos breves.",
+        campo:"Viabilidad muy alta; abierto al pasillo, facilita hacerse habitual en varias visitas. Óptimo entre 10:30 y 12:30." },
+      { code:"HOS_MENU_DIARIO", fam:"HOS", name:"Bar de menú diario y casa de comidas", prio:"Oficio/Compl.", modes:[1,2,4], franja:"13:00–16:00", tec:"500T · 35 / 50 mm",
+        papel:"Guiso cotidiano accesible para trabajadores en ruta, empleos manuales y personas solas sin red doméstica.",
+        narr:"Una persona comiendo sola frente a un plato hondo invita a suponer desarraigo; puede ser un técnico en ruta, un viudo que evita cocinar o una dependienta del comercio vecino.",
+        campo:"Comer allí en día laborable y esperar al tramo 14:45–16:00 cuando baja el ritmo del servicio." },
+      { code:"HOS_TABERNA_TARDE", fam:"HOS", name:"Taberna y cervecería de tarde (lonja o plaza)", prio:"Ancla", modes:[2,3], franja:"17:00–20:30", tec:"250D / 500T · 28 / 50 mm",
+        papel:"Escenario clave de la vida peatonal sin coche, la permanencia elegida y la amistad vecinal de décadas.",
+        narr:"Una terraza animada a las siete suele leerse como ocio neutro; comparten mesa ingenieros, docentes o autónomos que eligieron quedarse junto a jubilados que sostienen la plaza.",
+        campo:"Viabilidad muy alta; ambiente distendido en lonjas, bulevares y soportales clásicos." },
+      { code:"HOS_CLUB_SOCIAL", fam:"HOS", name:"Bar de asociación, casa regional o centro de mayores", prio:"Oficio/Compl.", modes:[1,2,5], franja:"17:00–20:30", tec:"500T · 35 / 50 mm",
+        papel:"Memoria de la migración interior de los 60–70, envejecimiento acompañado, precios sociales y redes asociativas.",
+        narr:"La sobriedad de una sala con mesas de tapete verde sugiere aislamiento; dentro laten redes silenciosas de ayuda mutua y biografías de quienes levantaron el barrio.",
+        campo:"Conviene presentarse antes a la junta o acudir invitado por un socio; altísima apertura una vez autorizado." },
+
+      { code:"ABA_MERCADO_MUN", fam:"ABA", name:"Mercado municipal tradicional", prio:"Ancla", modes:[1,2,3,5], franja:"09:30–13:30", tec:"500T · 28 / 35 / 50 mm",
+        papel:"Columna vertebral del proyecto: sacrificio de madrugada, dignidad de oficio, compra consciente y aguante frente a cierres.",
+        narr:"Puede verse como reliquia del pasado; en realidad conviven puestos sin relevo, vecinos jóvenes que compran allí por convicción y tenderos migrantes que han tomado el testigo.",
+        campo:"Comprar habitualmente permite construir confianza paulatina. Verificar que sea mercado real y no recinto turístico." },
+      { code:"ABA_GALERIA", fam:"ABA", name:"Galería de alimentación de barrio", prio:"Ancla", modes:[2,3,5], franja:"09:30–13:30", tec:"500T · 28 / 35 / 50 mm",
+        papel:"Expresión pura de la periferia de los años 60–80 y del desarraigo in situ; más oculta y vulnerable que el mercado municipal.",
+        narr:"Pasillos con cierres bajados junto a seis o diez puestos activos evocan declive; quienes aguantan abiertos sostienen una clientela fiel de vecinas mayores y bloques cercanos.",
+        campo:"Presentarse pronto a algún tendero al ser espacios recogidos; gran fuerza lumínica bajo tubo fluorescente en 500T." },
+      { code:"ABA_ULTRAMARINOS", fam:"ABA", name:"Ultramarinos y despensa de esquina", prio:"Oficio/Compl.", modes:[1,2,3], franja:"09:30–13:30 / 17:00–20:30", tec:"500T / 250D · 50 mm",
+        papel:"Compra diaria fraccionada según el presupuesto del día, autonomía para mayores sin movilidad y confianza de esquina.",
+        narr:"Un mostrador abarrotado con carteles manuscritos parece improvisación; detrás hay memoria exacta de cada portal y jornadas largas frente al supermercado de descuento.",
+        campo:"Viabilidad muy alta entrando como cliente habitual; gran textura en básculas y estanterías con 50 mm." },
+      { code:"ABA_FRESCO_CALLE", fam:"ABA", name:"Especialista de producto fresco en calle", prio:"Ancla", modes:[2,3,5], franja:"09:30–13:30 / 17:00–20:30", tec:"250D / 500T · 35 / 50 mm",
+        papel:"Sostiene la acera viva y el corte a medida ajustado al presupuesto doméstico frente al envase cerrado.",
+        narr:"El esfuerzo físico del mostrador lleva a simplificar a quien atiende; conviven sagas familiares, reconvertidos de otros sectores y profesionales migrantes que aprendieron el oficio.",
+        campo:"Carnicerías, pescaderías, pollerías y fruterías en calle secundaria; conversación más fluida de 12:30 a 13:30." },
+      { code:"ABA_VARIANTES", fam:"ABA", name:"Variantes, encurtidos, bacalao y charcutería clásica", prio:"Oficio/Compl.", modes:[2,3], franja:"09:30–13:30 / 17:30–20:00", tec:"500T · 50 mm",
+        papel:"Venta al peso exacto sin desperdicio y cultura popular compartida en locales de conversación directa.",
+        narr:"Puede leerse como comercio pintoresco; refleja la economía doméstica exacta de comprar cien gramos para hoy y el orgullo de un género cuidado.",
+        campo:"Locales pequeños donde se conversa con naturalidad mientras se pesa el pedido." },
+      { code:"ABA_PANADERIA", fam:"ABA", name:"Panadería con obrador y pastelería tradicional", prio:"Oficio/Compl.", modes:[1,2,3,5], franja:"07:30–09:30 / 17:00–19:30", tec:"500T / 250D · 35 / 50 mm",
+        papel:"Primer trato del día para quien vive solo y defensa del pan de obrador frente al punto caliente industrial.",
+        narr:"La calidez del escaparate esconde madrugones nocturnos durísimos en el obrador o la resistencia diaria frente a franquicias en la misma avenida.",
+        campo:"Alta viabilidad en despacho; acceder al obrador tras varias visitas y permiso previo." },
+      { code:"ABA_BODEGA_GRANEL", fam:"ABA", name:"Bodega y despacho de vinos a granel", prio:"Oficio/Compl.", modes:[2,3], franja:"10:30–13:30 / 18:00–20:30", tec:"500T · 50 mm",
+        papel:"Envase reutilizable, trato pausado y cultura popular del vino previa a la enoteca de diseño.",
+        narr:"Quien acude con garrafa vacía despierta prejuicios rápidos sobre alcohol; con frecuencia son familias preparando comidas de domingo o vecinos con costumbre de décadas.",
+        campo:"Locales sosegados en penumbra, ideales para 500T a f/1.4–f/2 y conversación pausada." },
+
+      { code:"OFI_CALZADO_LLAVES", fam:"OFI", name:"Reparación de calzado y copia de llaves", prio:"Ancla", modes:[1,2,3,5], franja:"10:00–13:00 / 17:30–20:00", tec:"500T · 50 mm",
+        papel:"Símbolo directo frente al «usar y tirar»: reparar por necesidad material, por convicción sostenible o como resistencia de oficio.",
+        narr:"Un taller minúsculo parece un oficio extinguido; detrás hay artesanos independientes, reconvertidos tras cierres industriales o aprendices migrantes que tomaron el relevo.",
+        campo:"Viabilidad excelente; suelen trabajar solos en el banco con luz de flexo y agradecen la conversación." },
+      { code:"OFI_ARREGLOS_ROPA", fam:"OFI", name:"Arreglos de ropa, sastrería y modistería", prio:"Oficio/Compl.", modes:[1,2,3,4], franja:"10:00–13:30 / 17:00–19:30", tec:"500T · 35 / 50 mm",
+        papel:"Oficio históricamente femenino y sacrificado que alarga la vida de la ropa heredada o laboral.",
+        narr:"La costurera junto a su máquina suele reducirse a un trabajo menor; muchas veces sostiene sola su casa o proviene de antiguos talleres textiles con altísima cualificación.",
+        campo:"Alta viabilidad en tramos sin cola de pruebas; luz de ventana y flexo de máquina." },
+      { code:"OFI_TAPICERIA", fam:"OFI", name:"Tapicería, restauración de muebles y colchonería", prio:"Oficio/Compl.", modes:[2,3,5], franja:"10:00–13:30 / 17:00–19:30", tec:"500T · 35 / 50 mm",
+        papel:"Resistencia material frente al mobiliario desechable, con gran riqueza de texturas, herramientas y oficios técnicos.",
+        narr:"Un taller lleno de espuma y muelles parece decadente; esconde oficios muy cualificados y vecinos que recuperan sillones familiares por apego real.",
+        campo:"Pedir permiso en la puerta para conocer el taller; luz direccional muy agradecida desde el umbral." },
+      { code:"OFI_FERRETERIA", fam:"OFI", name:"Ferretería tradicional y droguería", prio:"Ancla", modes:[2,3,5], franja:"09:30–13:30 / 17:00–20:00", tec:"500T · 28 / 35 / 50 mm",
+        papel:"Contrapunto frente a la gran superficie de bricolaje y la compra online: venta unitaria de un tornillo y consejo técnico gratuito.",
+        narr:"El cliché del dependiente seco oculta una función social diaria: ayudar a mayores con pequeñas averías o asesorar a jóvenes que arreglan su primer piso.",
+        campo:"Viabilidad muy alta comprando piezas cotidianas; pasillos profundos con cajoneras etiquetadas a mano." },
+      { code:"OFI_MERCERIA", fam:"OFI", name:"Mercería, lanas y labores", prio:"Oficio/Compl.", modes:[2,3], franja:"10:00–13:30 / 17:30–20:00", tec:"500T · 50 mm",
+        papel:"Cuidado lento, memoria doméstica y encuentro intergeneracional entre abuelas, madres y gente joven que cose o teje.",
+        narr:"Desmonta el tópico de clientela exclusivamente anciana: conviven vecinas mayores con jóvenes que reparan ropa o tejen frente al consumo rápido.",
+        campo:"Ritmo pausado y muy conversacional; escaparates densos de hilos y botones." },
+      { code:"OFI_RELOJ_ELECTRO", fam:"OFI", name:"Relojería, afilado, cristalería y electrodomésticos", prio:"Oficio/Compl.", modes:[2,5], franja:"10:00–13:30 / 17:00–19:30", tec:"500T · 50 mm",
+        papel:"Últimos refugios de la mecánica reparable, desplazados de las zonas céntricas por el precio de los locales.",
+        narr:"La quietud de una mesa llena de piezas parece anacrónica; revela trayectorias técnicas de décadas y resistencia consciente frente a la obsolescencia programada.",
+        campo:"Alta viabilidad en visitas tranquilas; 50 mm para retrato y detalle de precisión bajo flexo." },
+      { code:"OFI_TALLER_MECANICO", fam:"OFI", name:"Taller mecánico, chapa o bicicletas", prio:"Oficio/Compl.", modes:[1,2,4], franja:"09:30–13:30 / 17:00–19:30", tec:"250D / 500T · 28 / 35 / 50 mm",
+        papel:"Trabajo manual productivo en planta baja residencial, combinando mecánicos veteranos con aprendices jóvenes y migrantes.",
+        narr:"El mono manchado de grasa encasilla rápido; conviven autónomos consolidados con clientela fiel, aprendices en formación y vecinos que reparan coches antiguos para ir a trabajar.",
+        campo:"Pedir permiso claro en el portón sin interferir con el trabajo; gran fuerza en el umbral entre calle e interior." },
+
+      { code:"CUI_PELUQUERIA_SEN", fam:"CUI", name:"Peluquería tradicional de señoras", prio:"Oficio/Compl.", modes:[1,2], franja:"09:30–13:30", tec:"500T · 35 / 50 mm",
+        papel:"Espacio semanal de confidencia y acompañamiento, especialmente para pensionistas solas.",
+        narr:"Bajo los secadores de casco parece haber solo rutina estética; se habla de cuidados familiares, trabajos pasados y soledad compartida.",
+        campo:"Especialmente jueves y viernes mañana; requiere acuerdo previo con la peluquera por la intimidad del espacio." },
+      { code:"CUI_BARBERIA_CLAS", fam:"CUI", name:"Barbería y peluquería clásica de caballeros", prio:"Oficio/Compl.", modes:[2,3], franja:"09:30–13:30 / 17:00–20:00", tec:"500T / 250D · 35 / 50 mm",
+        papel:"Rutina masculina serena y permanencia intergeneracional en locales de sillón clásico.",
+        narr:"El sillón hidráulico sugiere inmovilismo; hoy lo atienden tanto barberos veteranos como jóvenes migrantes que mantienen precios populares para jubilados y niños.",
+        campo:"Alta viabilidad; acudir como cliente facilita el vínculo natural." },
+      { code:"CUI_FARMACIA_ORT", fam:"CUI", name:"Farmacia, ortopedia y herbolario veterano", prio:"Oficio/Compl.", modes:[1,2,3], franja:"10:00–13:00 / 17:30–19:30", tec:"500T / 250D · 50 mm",
+        papel:"Termómetro diario de la salud, la cronicidad y la soledad; escucha no clínica para vecinos mayores.",
+        narr:"La bata blanca impone distancia; detrás hay profesionales que saben quién dejó de bajar a la calle o qué vecino necesita orientación diaria.",
+        campo:"Privacidad sanitaria estricta: centrarse en quienes atienden con su permiso sin exponer recetas ni datos sensibles." },
+      { code:"CUI_OPTICA", fam:"CUI", name:"Óptica independiente y centro auditivo", prio:"Oficio/Compl.", modes:[2,3], franja:"10:30–13:30 / 17:30–20:00", tec:"500T / 250D · 50 mm",
+        papel:"Servicio técnico de proximidad vinculado al envejecimiento digno en el barrio.",
+        narr:"Un escaparate sobrio parece estancado frente a cadenas; detrás hay ópticos que ajustan monturas sin cobrar a pensionistas y atienden a tres generaciones.",
+        campo:"Ritmo tranquilo; descartar cadenas nacionales." },
+
+      { code:"SER_PAPELERIA_QUIOSCO", fam:"SER", name:"Papelería, librería de barrio y quiosco", prio:"Oficio/Compl.", modes:[1,2,3], franja:"07:30–09:30 / 17:00–19:30", tec:"250D / 500T · 35 / 50 mm",
+        papel:"Mantiene el pulso impreso y ayuda con gestiones en papel a quien carece de impresora o competencias digitales.",
+        narr:"Un quiosco o papelería modesta parece condenado a cerrar; detrás hay libreros vocacionales o quiosqueros que conocen la hora de paso de cada vecino.",
+        campo:"Viabilidad muy alta: prensa al alba (07:30–09:30) o salida escolar (17:00–19:30)." },
+      { code:"SER_ESTANCO_LOTERIA", fam:"SER", name:"Estanco y administración de loterías", prio:"Oficio/Compl.", modes:[1,2,3], franja:"09:30–13:30 / 17:30–20:00", tec:"250D / 500T · 35 / 50 mm",
+        papel:"Micro-rutinas diarias transversales con cruce constante de todo el vecindario.",
+        narr:"Comprar un décimo o tabaco despierta juicios rápidos sobre hábito o gasto; el mostrador revela esperanza humilde y el saludo fijo de quienes viven solos.",
+        campo:"Espacios reducidos o con mampara; trabajar umbral/acera o retratos pactados en horas valle." },
+      { code:"SER_TINTORERIA", fam:"SER", name:"Tintorería y lavandería atendida", prio:"Oficio/Compl.", modes:[2,3], franja:"10:00–13:30 / 17:30–20:00", tec:"500T · 35 / 50 mm",
+        papel:"Cuidado doméstico atendido con trato directo frente al autoservicio sin rostro.",
+        narr:"Entre vapor y fundas suelen trabajar autónomas con maquinaria de décadas que conocen el ritmo de las casas y la ropa laboral del entorno.",
+        campo:"Alta viabilidad en visita tranquila; 35 mm para percheros y vapor, 50 mm para retrato." },
+      { code:"SER_MENAJE_HOGAR", fam:"SER", name:"Cacharrería, bazar tradicional y muebles de barrio", prio:"Oficio/Compl.", modes:[2,3], franja:"10:30–13:30 / 17:30–20:00", tec:"250D / 500T · 28 / 35 / 50 mm",
+        papel:"Equipamiento doméstico popular previo a la gran superficie periférica.",
+        narr:"Escaparates recargados con hules, persianas y menaje parecen desordenados; esconden comerciantes veteranos ajustados al bolsillo real del barrio.",
+        campo:"Tiendas tranquilas y conversacionales; gran riqueza visual en escaparates." },
+      { code:"SER_ACADEMIA_FOTO", fam:"SER", name:"Autoescuela, academia y estudio de fotografía", prio:"Oficio/Compl.", modes:[2,3,4], franja:"17:00–20:30", tec:"500T / 250D · 35 / 50 mm",
+        papel:"Dimensión de aprendizaje, esfuerzo cotidiano y servicios profesionales que permanecen en el barrio.",
+        narr:"Una autoescuela o estudio de fotos de carné parece meramente burocrático; acompaña momentos decisivos como conseguir el carné para trabajar o trámites clave.",
+        campo:"Especial afinidad en estudios fotográficos tradicionales de barrio." },
+
+      { code:"ENC_PLAZA_LONJA", fam:"ENC", name:"Plaza vecinal, bulevar y lonja peatonal", prio:"Ancla", modes:[1,2,3,5], franja:"09:30–13:30 / 17:00–20:30", tec:"250D / 50D · 28 / 35 / 50 mm",
+        papel:"El salón de estar gratuito del barrio: punto de reunión sin consumo obligatorio, cuidados intergeneracionales y vida peatonal.",
+        narr:"Quien está sentado en un banco a media mañana despierta etiquetas de inactividad; conviven abuelos cuidando nietos, trabajadores entre turnos partidos y vecinos en compañía.",
+        campo:"Muy alta viabilidad; sentarse en el banco contiguo abre conversación sin forzar la escena." },
+      { code:"ENC_TRANSPORTE_ESPERA", fam:"ENC", name:"Paradas de autobús, bocas de metro y Cercanías", prio:"Ancla", modes:[1,2,3,4], franja:"06:30–09:00 / 17:30–20:30", tec:"250D / 500T · 28 / 35 / 50 mm",
+        papel:"La frontera diaria entre el barrio y el resto de la ciudad; escenario privilegiado del tránsito, el estudio y los habitantes diurnos.",
+        narr:"En una marquesina a las 6:45 todos parecen iguales bajo los abrigos; coinciden empleadas del hogar, estudiantes de primera generación, sanitarias, repartidores y directivos sin coche.",
+        campo:"500T al alba o crepúsculo bajo marquesina y 250D/50D de día; 28 mm para umbral urbano." },
+      { code:"ENC_MERCADILLO", fam:"ENC", name:"Mercadillo semanal al aire libre", prio:"Oficio/Compl.", modes:[1,2,3,4], franja:"09:30–13:30 (día fijo)", tec:"250D / 50D · 28 / 35 mm",
+        papel:"Economía popular viva, precios ajustados, plataforma asequible para vecinos en tránsito y cultura oral directa.",
+        narr:"El bullicio de la ropa o fruta barata invita a mirarlo solo como necesidad o folclore; detrás hay familias de vendedores ambulantes con oficios duros y compradores de todo perfil.",
+        campo:"Repetir semanas en un mismo puesto y comprar para retratos más profundos; atención al color bajo toldos." },
+      { code:"ENC_PARQUE_PETANCA", fam:"ENC", name:"Parque, pista de petanca, cancha y huerto urbano", prio:"Oficio/Compl.", modes:[2,3,5], franja:"10:00–12:30 / 17:30–20:30", tec:"250D / 50D · 28 / 50 mm",
+        papel:"Ocio gratuito y cuidado del espacio común; red diaria contra la soledad en mayores y comunidad activa en huertos.",
+        narr:"Una partida de petanca o un huerto entre bloques parece un pasatiempo menor; funcionan como red real de salud emocional y pertenencia frente al ocio de pago.",
+        campo:"Viabilidad muy alta; acercarse a mirar o preguntar por el cultivo abre diálogo natural." },
+      { code:"ENC_BIBLIOTECA_ASOC", fam:"ENC", name:"Biblioteca pública, centro cultural y sede vecinal", prio:"Oficio/Compl.", modes:[1,2,3,4,5], franja:"10:00–13:30 / 17:00–20:00", tec:"500T / 250D · 35 / 50 mm",
+        papel:"Refugio cívico, cultural y climático: prensa gratuita, estudio de primera generación y defensa asociativa del barrio.",
+        narr:"Una sala tranquila parece neutra; reúne buscadores de empleo en ordenadores públicos, mayores leyendo el diario y vecinos organizados sosteniendo la cultura local.",
+        campo:"Autorización previa en interior de bibliotecas; muy alta apertura en asociaciones vecinales tras contacto." },
+
+      { code:"CON_COMERCIO_MIGRANTE", fam:"CON", name:"Comercio y hostelería migrante de proximidad", prio:"Contraste", modes:[1,2,3,4], franja:"10:00–13:30 / 17:30–20:30", tec:"500T · 35 / 50 mm",
+        papel:"Clave del relevo vecinal (Ancla en Usera y Tetuán): desde recién llegados en trampolín hasta familias asentadas que sostienen el comercio atendido.",
+        narr:"Desmonta lecturas rápidas sobre el «negocio de paso»: tras el mostrador hay familias asentadas desde hace dos décadas, titulados superiores en origen o jóvenes nacidos en Madrid.",
+        campo:"Requiere visitas repetidas y explicación clara del proyecto para construir confianza real sin exotismo." },
+      { code:"CON_ORO_APUESTAS", fam:"CON", name:"Compraventa de oro, empeño y salón de juego", prio:"Contraste", modes:[1,5], franja:"08:30–10:00 / 18:30–20:30", tec:"250D / 500T · 28 mm (exterior)",
+        papel:"Visibiliza situaciones económicas marginales y la presión de la economía extractiva sobre ejes comerciales de clase trabajadora.",
+        narr:"Nunca exponer ni estigmatizar a clientes; trabajar el umbral urbano y la convivencia en la misma acera con mercerías o bares clásicos.",
+        campo:"Trabajar exclusivamente desde el exterior (28 mm) protegiendo de forma absoluta la dignidad de las personas." },
+      { code:"CON_TRENDY_ESPECIALIDAD", fam:"CON", name:"Cafés de especialidad y locales trendy de barrio", prio:"Contraste", modes:[3,4,5], franja:"09:30–13:00 / 17:00–20:00", tec:"250D / 500T · 28 / 35 / 50 mm",
+        papel:"Doble lectura esencial: creadores y nuevos vecinos atraídos por la escala humana frente a la fricción estética y de alquileres sobre el vecindario veterano.",
+        narr:"Desarma el maniqueísmo fácil: quien abre un obrador o estudio en un local industrial a menudo rechaza los centros comerciales y busca comunidad, aun generando presión involuntaria.",
+        campo:"Alta apertura para conversar; 28 mm exterior mostrando el rótulo nuevo bajo fachada clásica del bloque." },
+      { code:"CON_AUTOSERVICIO_CIERRE", fam:"CON", name:"Lavandería autoservicio, franquicia exprés y local en transformación", prio:"Contraste", modes:[1,2,4,5], franja:"18:30–20:30", tec:"500T · 35 / 50 mm",
+        papel:"Síntoma del reemplazo del trato humano por el local sin personal (trasteros, autoservicios) o el cierre comercial.",
+        narr:"Una lavandería bajo fluorescentes fríos transmite aislamiento; dentro aparecen historias concretas de pisos compartidos, trabajadores desplazados o mayores con averías domésticas.",
+        campo:"Contraste lumínico desde la acera al atardecer en 500T; 50 mm para cierres y carteles de traspaso." }
+    ];
+
+    const famGrid = document.getElementById("family-grid");
+    const famSel = document.getElementById("t-fam");
+    const prioSel = document.getElementById("t-prio");
+    const searchEl = document.getElementById("t-search");
+    const modeBtns = document.querySelectorAll("#t-mode-chips .filter-chip");
+    const taxCount = document.getElementById("tax-count");
+    const taxList = document.getElementById("tax-list");
+
+    let activeMode = "ALL";
+    const famCounts = {};
+    SUBTYPES.forEach(s => { famCounts[s.fam] = (famCounts[s.fam] || 0) + 1; });
+
+    FAMILIES.forEach(f => {
+      const opt = document.createElement("option");
+      opt.value = f.code;
+      opt.textContent = `${f.code} · ${f.name} (${famCounts[f.code]})`;
+      famSel.appendChild(opt);
+
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "card";
+      btn.style.textAlign = "left";
+      btn.style.cursor = "pointer";
+      btn.style.fontFamily = "inherit";
+      btn.style.padding = "1.1rem";
+      btn.dataset.famCard = f.code;
+      btn.innerHTML = `
+        <div class="flex-wrap-gap mb-1" style="justify-content: space-between; align-items: center;">
+          <span class="code-pill" style="font-weight:700; color:var(--accent);">${f.code}</span>
+          <span class="small muted mono">${famCounts[f.code]} subtipos</span>
+        </div>
+        <h3 class="card-title-sans" style="margin-bottom:0.25rem;">${f.name}</h3>
+        <p class="small muted" style="margin:0; font-size:0.82rem;">${f.scope}</p>
+      `;
+      btn.addEventListener("click", () => {
+        famSel.value = famSel.value === f.code ? "ALL" : f.code;
+        renderTax();
+        document.getElementById("catalogo-taxonomia").scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+      famGrid.appendChild(btn);
+    });
+
+    const PRIO_BADGE = {
+      "Ancla": "badge-accent",
+      "Oficio/Compl.": "badge-slate",
+      "Contraste": "badge-ochre"
+    };
+
+    function renderTax() {
+      const q = searchEl.value.trim().toLowerCase();
+      const fv = famSel.value;
+      const pv = prioSel.value;
+
+      document.querySelectorAll("[data-fam-card]").forEach(el => {
+        const on = el.dataset.famCard === fv;
+        el.style.borderColor = on ? "var(--accent)" : "";
+        el.style.boxShadow = on ? "0 0 0 2px var(--accent-soft)" : "";
+      });
+
+      const list = SUBTYPES.filter(s => {
+        if (fv !== "ALL" && s.fam !== fv) return false;
+        if (pv !== "ALL" && s.prio !== pv) return false;
+        if (activeMode !== "ALL" && !s.modes.includes(Number(activeMode))) return false;
+        if (q) {
+          const hay = [s.code, s.fam, s.name, s.papel, s.narr, s.campo, s.franja, s.tec].join(" ").toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      taxCount.textContent = `Mostrando ${list.length} de ${SUBTYPES.length} subtipos de la taxonomía.`;
+
+      if (!list.length) {
+        taxList.innerHTML = `<div class="card" style="grid-column: 1 / -1; text-align:center;"><p class="muted">Ningún subtipo coincide con los filtros seleccionados.</p></div>`;
+        return;
+      }
+
+      taxList.innerHTML = list.map(s => {
+        const famObj = FAMILIES.find(f => f.code === s.fam);
+        return `
+          <article class="card">
+            <div class="flex-wrap-gap mb-1" style="justify-content: space-between; align-items: center;">
+              <span class="code-pill" style="font-weight:700;">${s.code}</span>
+              <span class="badge ${PRIO_BADGE[s.prio] || "badge-neutral"}">${s.prio === "Oficio/Compl." ? "Oficio / Complementario" : s.prio}</span>
+            </div>
+            <h3 class="card-title" style="font-size:1.15rem; margin-bottom:0.2rem;">${s.name}</h3>
+            <p class="small muted mb-2">Familia ${famObj.name} · Modos ${s.modes.map(m => "M" + m).join(", ")}</p>
+
+            <p class="small" style="margin-bottom:0.6rem;"><strong>Papel en Márgenes:</strong> ${s.papel}</p>
+            <p class="small" style="margin-bottom:0.8rem;"><strong>Juego con el lector:</strong> ${s.narr}</p>
+
+            <div class="flex-wrap-gap">
+              <span class="badge badge-neutral">Horario: ${s.franja}</span>
+              <span class="badge badge-neutral mono">${s.tec}</span>
+            </div>
+
+            <details class="editorial-details">
+              <summary>Claves de prospección y viabilidad en campo</summary>
+              <div class="details-body">
+                <div>${s.campo}</div>
+              </div>
+            </details>
+          </article>
+        `;
+      }).join("");
+    }
+
+    searchEl.addEventListener("input", renderTax);
+    famSel.addEventListener("change", renderTax);
+    prioSel.addEventListener("change", renderTax);
+    modeBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeMode = btn.dataset.mode;
+        modeBtns.forEach(b => {
+          const on = b === btn;
+          b.classList.toggle("active", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        renderTax();
+      });
+    });
+
+    renderTax();
+  </script>
+</body>
+</html>

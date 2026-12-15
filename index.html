@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Márgenes — Proyecto fotográfico sobre los barrios populares de Madrid</title>
+  <meta name="description" content="Márgenes es un proyecto fotográfico analógico de Juan Ramón de Torre en LENS Escuela para descubrir el Madrid que se niega a perder su identidad: barrios populares, método de campo, arquetipos territoriales, taxonomía de espacios y atlas estadístico." />
+  <meta property="og:title" content="Márgenes — Descubrir el Madrid que se niega a perder su identidad" />
+  <meta property="og:description" content="Libro fotográfico en película sobre los barrios populares de Madrid. Propuesta editorial, trabajo de campo, arquetipos, taxonomía de espacios y atlas cuantitativo." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-title">Márgenes<span class="brand-dot" aria-hidden="true"></span></span>
+        <span class="brand-sub">Madrid · Proyecto fotográfico</span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-links">
+          <li><a href="index.html" aria-current="page">El Proyecto</a></li>
+          <li><a href="arquetipos.html">Arquetipos</a></li>
+          <li><a href="taxonomia.html">Taxonomía</a></li>
+          <li><a href="atlas.html">Atlas Madrid</a></li>
+          <li><a href="dashboard.html">Looker Studio</a></li>
+          <li><a href="referentes.html">Referentes</a></li>
+        </ul>
+      </nav>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="mobile-menu" role="navigation" aria-label="Menú móvil">
+      <a href="index.html" aria-current="page">El Proyecto</a>
+      <a href="arquetipos.html">Arquetipos y 23 Barrios</a>
+      <a href="taxonomia.html">Taxonomía de Espacios</a>
+      <a href="atlas.html">Atlas Estadístico de Madrid</a>
+      <a href="dashboard.html">Explorador Looker Studio</a>
+      <a href="referentes.html">Referentes y Bibliografía</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- PORTADA / HERO -->
+    <section class="hero-cover">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Proyecto fotográfico personal · LENS Escuela</div>
+          <h1 class="hero-title">Márgenes</h1>
+          <p class="hero-subtitle">Descubrir el Madrid que se niega a perder su identidad</p>
+          <p class="hero-meta">Juan Ramón de Torre · Barrios populares y periferia tradicional de Madrid</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#punto-de-partida">Leer el proyecto</a>
+            <a class="btn btn-ghost-dark" href="arquetipos.html">Arquetipos y barrios</a>
+            <a class="btn btn-ghost-dark" href="atlas.html">Atlas Estadístico</a>
+          </div>
+        </div>
+
+        <aside class="ratio-motif" aria-label="Formatos y sistema fotográfico">
+          <div class="ratio-pair">
+            <div class="ratio-box landscape">
+              <span class="ratio-num">3 : 2</span>
+              <span class="ratio-label">territorio · escena · detalle</span>
+            </div>
+            <div class="ratio-box portrait">
+              <span class="ratio-num">2 : 3</span>
+              <span class="ratio-label">retrato</span>
+            </div>
+          </div>
+          <div class="ratio-spec">Leica M · 28 / 35 / 50 mm · Película ECN-2</div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 01 · LA PREGUNTA Y EL PUNTO DE PARTIDA -->
+    <section id="punto-de-partida" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-num">01 · La pregunta y el punto de partida</span>
+          <h2 class="section-title">Descubrir desde la ignorancia asumida</h2>
+          <p class="section-desc">
+            <em>Márgenes</em> nace como un libro principalmente fotográfico para mirar, sin etiquetas cerradas, los barrios populares que resisten frente a la homogeneización comercial y el modelo de ciudad dormitorio.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card card-accent-top">
+            <div class="card-kicker">Primer sentido del título</div>
+            <h3 class="card-title">Estar en los márgenes</h3>
+            <p>
+              Situaciones laborales o económicas ajustadas que condicionan el día a día y estrechan las opciones vitales. Lo marginal describe condiciones materiales o laborales, <strong>nunca define ni encasilla a las personas</strong>.
+            </p>
+          </article>
+
+          <article class="card card-accent-top">
+            <div class="card-kicker">Segundo sentido del título</div>
+            <h3 class="card-title">Vivir al margen</h3>
+            <p>
+              Quienes sostienen o eligen el arraigo vecinal, la escala caminable y el comercio cercano frente a la homogeneización de las franquicias y la vida en urbanizaciones dormitorio a 20–30 km de la ciudad.
+            </p>
+          </article>
+        </div>
+
+        <div class="quote-band">
+          <div class="card-kicker" style="color: var(--accent-light);">Desde dónde miro</div>
+          <blockquote>
+            «Parto del desconocimiento real de quienes habitan estos barrios y asumo mi propio sesgo: el de alguien que decidió alejarse de esa opción de vida.»
+          </blockquote>
+          <p class="quote-note">
+            Ni postal nostálgica ni paternalismo: mirar con la máxima humildad desde esa ignorancia asumida y descubrir junto al lector el Madrid que se niega a perder su identidad.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · EL DISPOSITIVO DEL LIBRO -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-num">02 · El dispositivo del libro</span>
+          <h2 class="section-title">Imagen · Contexto · Preguntas</h2>
+          <p class="section-desc">
+            Cada parte del libro propone un juego activo con la polisemia fotográfica y con las etiquetas que proyectamos inconscientemente al mirar a un desconocido.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-kicker">01 · Imagen</div>
+            <h3 class="card-title">Primero, solo fotografías</h3>
+            <p>
+              Secuencia visual silenciosa, sin textos previos ni pies de foto que condicionen la mirada.
+            </p>
+            <p class="muted small">
+              El lector observa las fotografías e imagina la situación laboral, familiar y anímica de cada persona antes de recibir cualquier dato.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-kicker">02 · Contexto</div>
+            <h3 class="card-title">Solo al final de cada parte</h3>
+            <p>
+              Breve descripción del barrio y reseña de las personas retratadas con <strong>nombres ficticios</strong>, manteniendo sus <strong>profesiones reales y estado familiar real</strong>.
+            </p>
+            <p class="muted small">
+              Permite contrastar la primera impresión imaginada con la realidad cotidiana de cada biografía.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-kicker">03 · Preguntas</div>
+            <h3 class="card-title">Nunca explica las fotos</h3>
+            <p>
+              Ensayo literario breve de cierre que rehúye toda descripción literal de las imágenes.
+            </p>
+            <p class="muted small">
+              Formula preguntas sobre lo visto, abre dudas e invita al lector a <strong>volver atrás y mirar de nuevo las fotografías</strong>.
+            </p>
+          </article>
+        </div>
+
+        <div class="manifesto-strip">
+          La imagen propone · el dato real desarma el prejuicio · la pregunta obliga a releer.
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 · TRABAJO DE CAMPO Y TRATO HUMANO -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-num">03 · Trabajo de campo y trato humano</span>
+          <h2 class="section-title">Frecuentar antes de fotografiar</h2>
+          <p class="section-desc">
+            La investigación previa (censos de comercios, mercados, datos demográficos y bibliografía de Madrid) prepara la mirada para entrar sin tópicos, manteniendo siempre la escucha abierta para que la calle transforme la idea al empezar a disparar.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card card-warm">
+            <div class="card-kicker">Visita 1</div>
+            <h3 class="card-title">Localizar sin invadir</h3>
+            <p>
+              Exteriores y fachadas con <strong>Leica M11</strong> para medir la luz, la escala urbana y el pulso de cada calle desde la acera.
+            </p>
+            <p class="muted small">
+              Dentro de bares, mercados y comercios: cámara guardada, consumir con naturalidad y observar.
+            </p>
+          </article>
+
+          <article class="card card-warm">
+            <div class="card-kicker">Visita 2</div>
+            <h3 class="card-title">Conversar sin prisas</h3>
+            <p>
+              Volver como habitual, explicar el proyecto con claridad y escuchar sin cuestionarios rígidos.
+            </p>
+            <p class="muted small">
+              Si alguien duda o prefiere no aparecer fotografiado, se agradece el rato sin insistir jamás.
+            </p>
+          </article>
+
+          <article class="card card-warm">
+            <div class="card-kicker">Visita 3+</div>
+            <h3 class="card-title">Retratar y devolver</h3>
+            <p>
+              Rodaje pausado en película con luz ambiente, proximidad honesta y consentimiento expreso.
+            </p>
+            <p class="muted small">
+              El vínculo se cierra volviendo al barrio para entregar copias en papel a las personas retratadas.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · GRAMÁTICA VISUAL Y EQUIPO -->
+    <section class="section section-dark">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-num">04 · Gramática visual y equipo</span>
+          <h2 class="section-title">Un solo sistema y tres focales con función fija</h2>
+          <p class="section-desc muted">
+            Cada focal cumple un papel narrativo no intercambiable para mantener coherencia visual de principio a fin y garantizar el trato cercano.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card-dark">
+            <div class="flex-wrap-gap mb-1" style="justify-content: space-between; align-items: baseline;">
+              <span class="card-kicker" style="margin:0;">Focal fija · 3 : 2</span>
+              <span class="badge badge-accent">28 mm</span>
+            </div>
+            <h3 class="card-title">Territorio y escala urbana</h3>
+            <p>
+              Gran plano general de calle, arquitectura y fachadas; planos medios inmersivos puntuales en espacios angostos —pasillos de mercado o barra— para situar al lector dentro de la escena.
+            </p>
+          </article>
+
+          <article class="card-dark">
+            <div class="flex-wrap-gap mb-1" style="justify-content: space-between; align-items: baseline;">
+              <span class="card-kicker" style="margin:0;">Focal fija · 3 : 2</span>
+              <span class="badge badge-accent">35 mm</span>
+            </div>
+            <h3 class="card-title">Escena cotidiana y relación</h3>
+            <p>
+              Planos generales de acción, vida interior en establecimientos, interacción persona–entorno y retratos ambientales de cuerpo entero cuando el espacio es indisociable del retratado.
+            </p>
+          </article>
+
+          <article class="card-dark">
+            <div class="flex-wrap-gap mb-1" style="justify-content: space-between; align-items: baseline;">
+              <span class="card-kicker" style="margin:0;">Focal fija · 2:3 · 3:2</span>
+              <span class="badge badge-accent">50 mm</span>
+            </div>
+            <h3 class="card-title">La persona y la huella material</h3>
+            <p>
+              Retratos medios y cortos en vertical (2:3) a distancia honesta de conversación, junto a planos detalle cercanos en horizontal (3:2) de manos, herramientas, mostradores y rótulos.
+            </p>
+          </article>
+        </div>
+
+        <div class="grid-3 mt-3">
+          <div class="card-dark" style="border-left: 3px solid var(--accent-light);">
+            <h3 class="card-title-sans" style="color: var(--ink-on-dark);">Sin teleobjetivos</h3>
+            <p class="small">
+              Se descartan expresamente las focales largas (70/90 mm): fotografiar con 28/35/50 mm exige proximidad física real y consentimiento, descartando cualquier «robado» a distancia.
+            </p>
+          </div>
+
+          <div class="card-dark" style="border-left: 3px solid var(--accent-light);">
+            <h3 class="card-title-sans" style="color: var(--ink-on-dark);">Obra final en película</h3>
+            <p class="small">
+              <strong>Leica M3 y Leica M7</strong> con película <strong>Vision3 AHU</strong> revelada en casa en <strong>ECN-2</strong> (500T en interiores; 250D / 50D en exteriores), buscando una textura orgánica y contenida.
+            </p>
+          </div>
+
+          <div class="card-dark" style="border-left: 3px solid var(--accent-light);">
+            <h3 class="card-title-sans" style="color: var(--ink-on-dark);">Digital solo en localización</h3>
+            <p class="small">
+              <strong>Leica M11</strong> con las mismas ópticas M reservada exclusivamente para las caminatas iniciales de prospección exterior (fachadas, luz y escala), nunca para interiores ni retratos.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 · VIABILIDAD Y CALENDARIO -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-num">05 · Viabilidad y calendario</span>
+          <h2 class="section-title">Acotar para profundizar: dos horizontes</h2>
+          <p class="section-desc">
+            Un proyecto que depende de la confianza real en la calle necesita un recorte ambicioso en profundidad pero realista en alcance territorial.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card card-accent-top">
+            <div class="card-kicker">Etapa 1 · Proyecto Fin de Curso (LENS Escuela)</div>
+            <h3 class="card-title">Enero – Junio 2027 · Maqueta de libro</h3>
+            <p>
+              Recorte viable para llegar con profundidad a la maqueta (<em>dummy</em>): centrar estos meses en <strong>2–3 barrios contrastados</strong> (periferia tradicional, frontera urbana y barrio peatonal), elegidos tras las primeras caminatas exploratorias.
+            </p>
+            <div class="grid-3 mt-3" style="gap: 0.75rem;">
+              <div style="background: var(--bg-alt); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 0.85rem;">
+                <div class="card-kicker" style="margin-bottom:0.25rem;">Ene – Abr</div>
+                <strong class="small" style="display:block; margin-bottom:0.25rem;">Rodaje</strong>
+                <span class="muted" style="font-size:0.8rem; display:block; line-height:1.45;">Inmersión en 2–3 barrios, visitas de confianza, rodaje en película ECN-2 y tutorías.</span>
+              </div>
+              <div style="background: var(--bg-alt); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 0.85rem;">
+                <div class="card-kicker" style="margin-bottom:0.25rem;">Mayo</div>
+                <strong class="small" style="display:block; margin-bottom:0.25rem;">Edición y texto</strong>
+                <span class="muted" style="font-size:0.8rem; display:block; line-height:1.45;">Selección y secuencia visual por partes; redacción de contextos reales y preguntas.</span>
+              </div>
+              <div style="background: var(--bg-alt); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 0.85rem;">
+                <div class="card-kicker" style="margin-bottom:0.25rem;">Junio</div>
+                <strong class="small" style="display:block; margin-bottom:0.25rem;">Maqueta (Dummy)</strong>
+                <span class="muted" style="font-size:0.8rem; display:block; line-height:1.45;">Diseño editorial sobrio, pruebas en papel, cierre de la maqueta y defensa final.</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card card-warm">
+            <div class="card-kicker">Etapa 2 · Obra personal a largo plazo</div>
+            <h3 class="card-title">Tras junio 2027 · Recorrido abierto</h3>
+            <p>
+              Una vez cerrada y defendida la entrega del curso, <em>Márgenes</em> continúa como proyecto personal sin fecha límite, aprovechando toda la cartografía territorial y metodológica ya construida.
+            </p>
+            <ul class="small" style="padding-left: 1.15rem; margin: 0.85rem 0 0; color: var(--ink-soft);">
+              <li style="margin-bottom: 0.45rem;">Incorporación paulatina de nuevos barrios y arquetipos ya mapeados en Madrid.</li>
+              <li style="margin-bottom: 0.45rem;">Retornos periódicos al barrio para entregar copias impresas y seguir el paso del tiempo.</li>
+              <li>Desarrollo editorial definitivo del libro fotográfico completo.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 · EXPLORAR LA DOCUMENTACIÓN DEL PROYECTO -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-num">06 · Investigación previa y herramientas</span>
+          <h2 class="section-title">Explorar la cartografía completa del proyecto</h2>
+          <p class="section-desc">
+            Antes de disparar un solo fotograma en película, el proyecto cuenta con una base empírica, territorial y bibliográfica abierta para orientar las caminatas sin tópicos.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <a class="gateway-card" href="arquetipos.html">
+            <div>
+              <div class="card-kicker">7 Arquetipos · 23 Barrios</div>
+              <h3 class="card-title">Arquetipos y Barrios Candidatos</h3>
+              <p class="small muted">
+                Los 5 modos operativos en campo, las 4 alertas anti-cliché, las fichas de los 23 barrios agrupados por arquetipo urbano y el plan de 6 oleadas a pie.
+              </p>
+            </div>
+            <span class="arrow">Explorar arquetipos →</span>
+          </a>
+
+          <a class="gateway-card" href="taxonomia.html">
+            <div>
+              <div class="card-kicker">7 Familias · 38 Subtipos</div>
+              <h3 class="card-title">Taxonomía de Espacios</h3>
+              <p class="small muted">
+                Catálogo codificado de hostelería, abasto, oficios, cuidados, servicios, encuentro y contraste: potencial narrativo, franjas óptimas y técnica en película.
+              </p>
+            </div>
+            <span class="arrow">Consultar taxonomía →</span>
+          </a>
+
+          <a class="gateway-card" href="atlas.html">
+            <div>
+              <div class="card-kicker">21 Distritos · 131 Barrios</div>
+              <h3 class="card-title">Atlas Estadístico de Madrid</h3>
+              <p class="small muted">
+                Aplicación interactiva con Padrón 2026, renta disponible INE, densidad comercial, salarios, quintiles y resultados electorales para contrastar datos contra prejuicios.
+              </p>
+            </div>
+            <span class="arrow">Abrir Atlas interactivo →</span>
+          </a>
+
+          <a class="gateway-card" href="dashboard.html">
+            <div>
+              <div class="card-kicker">460 Localizaciones · Looker Studio</div>
+              <h3 class="card-title">Explorador de Prospección</h3>
+              <p class="small muted">
+                Panel interactivo de Looker Studio con los establecimientos y espacios mapeados por barrio, oleada, familia taxonómica, franja horaria y modo operativo.
+              </p>
+            </div>
+            <span class="arrow">Ver panel interactivo →</span>
+          </a>
+
+          <a class="gateway-card" href="referentes.html">
+            <div>
+              <div class="card-kicker">5 Bloques · 30 Obras</div>
+              <h3 class="card-title">Referentes y Bibliografía</h3>
+              <p class="small muted">
+                Fotolibros, documentales, archivos históricos y ensayos urbanos sobre Madrid y ética de la mirada documental, con ruta de lectura y enlaces verificados.
+              </p>
+            </div>
+            <span class="arrow">Revisar referentes →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">Márgenes</div>
+        <p class="small" style="margin:0; max-width: 34rem;">
+          Proyecto fotográfico documental de <strong>Juan Ramón de Torre</strong> (LENS Escuela). Descubrir el Madrid que se niega a perder su identidad.
+        </p>
+      </div>
+      <nav class="footer-links" aria-label="Enlaces del pie">
+        <a href="index.html">El Proyecto</a>
+        <a href="arquetipos.html">Arquetipos</a>
+        <a href="taxonomia.html">Taxonomía</a>
+        <a href="atlas.html">Atlas Madrid</a>
+        <a href="dashboard.html">Looker Studio</a>
+        <a href="referentes.html">Referentes</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="assets/site.js"></script>
+</body>
+</html>
